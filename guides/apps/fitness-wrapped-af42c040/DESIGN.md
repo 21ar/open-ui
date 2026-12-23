@@ -40,7 +40,7 @@ Upon loading, a large step counter rapidly cycles through numbers with a heavy v
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#030201` `#030202` `#192101` `#1D260B` `#171C0B` `#0C0A0C`. Median sampled brightness is 21/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#030201` `#030202` `#192101` `#0A0C01` `#101601` `#161F01`. Median sampled brightness is 21/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -53,4 +53,3 @@ Frequently sampled colors across the clips include `#030201` `#030202` `#192101`
 - [Shots 0915 · Fitness Wrapped Into Circle Icon Formation Animation](../../shots/0915/DESIGN.md) · [Video](../../../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/video.mp4)
 - [Shots 0909 · Fitness Wrapped Steps Count Up Animation](../../shots/0909/DESIGN.md) · [Video](../../../library/by-app/Fitness%20Wrapped/shots/0909-fitness-wrapped-steps-count-up-animation/video.mp4)
 - [Shots 0906 · Fitness Wrapped Minutes Count Up Animation](../../shots/0906/DESIGN.md) · [Video](../../../library/by-app/Fitness%20Wrapped/shots/0906-fitness-wrapped-minutes-count-up-animation/video.mp4)
-- [Storyboards 028 · Fitness Wrapped Into Circle Icon Formation Animation](../../storyboards/028/DESIGN.md) · [Video](../../../library/by-app/Fitness%20Wrapped/shots/0915-fitness-wrapped-into-circle-icon-formation-animation/video.mp4)

@@ -2,7 +2,7 @@
 
 # Shots
 
-[Shots](../browse/shots.md)　 ·　 [Apps](../APPS.md)　 ·　 [App Sites](../browse/appsites.md)　 ·　 [Motion](../browse/motion.md)　 ·　 [Snippets](../browse/snippets.md)　 ·　 [Storyboards](../browse/storyboards.md)　 ·　 [Tags](../browse/tags.md)
+[Shots](../browse/shots.md)　 ·　 [Apps](../APPS.md)　 ·　 [App Sites](../browse/appsites.md)　 ·　 [Motion](../browse/motion.md)　 ·　 [Tags](../browse/tags.md)
 
 [1](shots.md)　 [12](shots-12.md)　 [13](shots-13.md)　 [14](shots-14.md)　 **15**　 [16](shots-16.md)　 [17](shots-17.md)　 [18](shots-18.md)　 [91](shots-91.md)
 

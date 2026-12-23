@@ -49,4 +49,3 @@ Frequently sampled colors across the clips include `#000000` `#161618` `#090A0C`
 - [Shots 2018 · Oura Ring Connect Charger Animation](../../shots/2018/DESIGN.md) · [Video](../../../library/by-app/Oura/shots/2018-oura-ring-connect-charger-animation/video.mp4)
 - [Shots 1926 · Oura Splash Text Sweep Reveal Animation](../../shots/1926/DESIGN.md) · [Video](../../../library/by-app/Oura/shots/1926-oura-splash-text-sweep-reveal-animation/video.mp4)
 - [Shots 1921 · Oura Splash Morph to Intro Animation](../../shots/1921/DESIGN.md) · [Video](../../../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/video.mp4)
-- [Storyboards 061 · Oura Splash Morph to Intro Animation](../../storyboards/061/DESIGN.md) · [Video](../../../library/by-app/Oura/shots/1921-oura-splash-morph-to-intro-animation/video.mp4)

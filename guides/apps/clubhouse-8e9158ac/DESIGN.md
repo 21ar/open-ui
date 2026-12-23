@@ -46,4 +46,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FCFCFC` `#F9F7F1`
 
 - [Shots 0694 · Clubhouse Tab Icon Animation](../../shots/0694/DESIGN.md) · [Video](../../../library/by-app/Clubhouse/shots/0694-clubhouse-tab-icon-animation/video.mp4)
 - [Shots 0693 · Clubhouse Make Friends Card Swipe Interaction](../../shots/0693/DESIGN.md) · [Video](../../../library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/video.mp4)
-- [Storyboards 013 · Clubhouse Make Friends Card Swipe Interaction](../../storyboards/013/DESIGN.md) · [Video](../../../library/by-app/Clubhouse/shots/0693-clubhouse-make-friends-card-swipe-interaction/video.mp4)

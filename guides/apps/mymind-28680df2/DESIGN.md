@@ -43,7 +43,7 @@ This color picker interaction features a ring of small color swatches surroundin
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#EDEFF3` `#FDFDFD` `#FDFBFE` `#EFF1F6` `#F3A4BA` `#CBABF0`. Median sampled brightness is 209/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#EDEFF3` `#FDFDFD` `#FDFBFE` `#EFF1F6` `#F3F0F4` `#EEF0F6`. Median sampled brightness is 209/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -60,4 +60,3 @@ Frequently sampled colors across the clips include `#EDEFF3` `#FDFDFD` `#FDFBFE`
 - [Shots 0419 · Mymind Onboarding Story](../../shots/0419/DESIGN.md) · [Video](../../../library/by-app/Mymind/shots/0419-mymind-onboarding-story/video.mp4)
 - [Shots 0056 · Mymind Serendipity Waitlist](../../shots/0056/DESIGN.md) · [Video](../../../library/by-app/Mymind/shots/0056-mymind-serendipity-waitlist/video.mp4)
 - [Shots 0055 · Mymind Create New Note Sheet](../../shots/0055/DESIGN.md) · [Video](../../../library/by-app/Mymind/shots/0055-mymind-create-new-note-sheet/video.mp4)
-- [Storyboards 063 · Mymind Splash Intro Animation](../../storyboards/063/DESIGN.md) · [Video](../../../library/by-app/Mymind/shots/1718-mymind-splash-intro-animation/video.mp4)

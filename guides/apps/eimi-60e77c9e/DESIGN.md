@@ -10,16 +10,15 @@ Eimi delivers daily bite-sized topic cards for people who want to learn new subj
 
 ## Interaction vocabulary
 
-7 distinct recordings · median clip length 4.17 s
+6 distinct recordings · median clip length 3.72 s
 
-Card (7) · Color (6) · Fade (6) · Reveal (6) · Spring Physics (6) · Grow (5) · Morph (5) · Badge (4) · Button (4) · Sequence (4)
+Card (6) · Color (5) · Fade (5) · Grow (5) · Reveal (5) · Spring Physics (5) · Morph (4) · Badge (3) · Button (3) · Idle Animation (3)
 
 ## Input and response
 
-- [Shots 1853](../../shots/1853/DESIGN.md) · Pulling down on the quote card triggers a quick favorite action.
-- [Snippets 143](../../snippets/143/DESIGN.md) · Drag the sheet down or press Done; once the card settles, tap anywhere to put it back.
 - [Shots 1838](../../shots/1838/DESIGN.md) · The animation begins with kinetic text phrases cycling through user goals (&#x27;I WANT TO...&#x27;) before morphing into a single card.
 - [Shots 1851](../../shots/1851/DESIGN.md) · An onboarding tooltip is anchored above a content card, providing instructional text: &#x27;Drag the Card to&#x27; followed by a star icon and a share icon.
+- [Shots 1853](../../shots/1853/DESIGN.md) · Pulling down on the quote card triggers a quick favorite action.
 
 ## Patterns to study
 
@@ -43,7 +42,7 @@ Pulling down on the quote card triggers a quick favorite action. As the card is 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#292929` `#42BDD8` `#3DC1CD` `#171717` `#F58343`. Median sampled brightness is 133/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFDFD` `#171717` `#F58343` `#EF8143` `#42B3F5` `#1E1812`. Median sampled brightness is 124/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -59,5 +58,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#292929` `#42BDD8`
 - [Shots 1849 · Eimi Card Move from Sheet to Page Interaction](../../shots/1849/DESIGN.md) · [Video](../../../library/by-app/Eimi/shots/1849-eimi-card-move-from-sheet-to-page-interaction/video.mp4)
 - [Shots 1848 · Eimi Generating Card Preview Morph Pop Scale in Sheet Animation](../../shots/1848/DESIGN.md) · [Video](../../../library/by-app/Eimi/shots/1848-eimi-generating-card-preview-morph-pop-scale-in-sheet-animation/video.mp4)
 - [Shots 1838 · Eimi Intro Cards Morph Sequence Animation](../../shots/1838/DESIGN.md) · [Video](../../../library/by-app/Eimi/shots/1838-eimi-intro-cards-morph-sequence-animation/video.mp4)
-- [Snippets 143 · Card Lift From Sheet Interaction](../../snippets/143/DESIGN.md) · [Video](../../../library/by-app/Eimi/snippets/143-card-lift-from-sheet-interaction/video.mp4)
-- [Storyboards 057 · Eimi Card Pull Down to Star Favourite Interaction](../../storyboards/057/DESIGN.md) · [Video](../../../library/by-app/Eimi/shots/1853-eimi-card-pull-down-to-star-favourite-interaction/video.mp4)

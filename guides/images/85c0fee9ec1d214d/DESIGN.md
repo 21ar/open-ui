@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 1893 · Apple Find My Finding AirPods Case Gyroscope](../../shots/1893/DESIGN.md)
-- Poster · [Storyboards 059 · Apple Find My Finding AirPods Case Gyroscope](../../storyboards/059/DESIGN.md)
 
 The interface guides the user toward a lost AirPods case using a combination of spatial cues and visual feedback. A directional arrow rotates in real-time based on device orientation changes via the gyroscope, pointing the user toward the target. As the user approaches, the background fades from black to green, and distance text updates step-by-step (from 8 ft to 0.8 ft) to reflect proximity. Upon reaching the target, a small dot grows into a large pulsing circle, which then morphs into a 3D model of the AirPods case that spins to signal a successful find.
 

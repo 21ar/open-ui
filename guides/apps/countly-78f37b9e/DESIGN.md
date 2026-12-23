@@ -39,4 +39,3 @@ Frequently sampled colors across the clips include `#1885ED` `#C7DBEF` `#1E81DF`
 ## All examples
 
 - [Shots 0846 · Countly Intro Widget Card Stack Swipe Interaction](../../shots/0846/DESIGN.md) · [Video](../../../library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/video.mp4)
-- [Storyboards 029 · Countly Intro Widget Card Stack Swipe Interaction](../../storyboards/029/DESIGN.md) · [Video](../../../library/by-app/Countly/shots/0846-countly-intro-widget-card-stack-swipe-interaction/video.mp4)

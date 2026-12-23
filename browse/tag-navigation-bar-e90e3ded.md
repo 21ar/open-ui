@@ -30,5 +30,3 @@
 - Shots · [Family Buttons Icons Morph Between Sheet Screen Transition](shots-11.md#entry-1369)
 - Shots · [Family Top Navigation Icon Morph Between Screens](shots-4.md#entry-1360)
 - Shots · [Family Bottom Navigation Interaction](shots-11.md#entry-1356)
-- Snippets · [Toolbar Glass Buttons Morph Interaction](snippets-4.md#entry-087)
-- Snippets · [Backup Status Pill Spin Animation](snippets-5.md#entry-055)

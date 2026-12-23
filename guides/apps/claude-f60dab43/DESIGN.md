@@ -10,13 +10,12 @@ Claude is an artificial intelligence assistant for writing, coding, and problem 
 
 ## Interaction vocabulary
 
-4 distinct recordings · median clip length 14.14 s
+3 distinct recordings · median clip length 16.78 s
 
-AI (3) · Card (3) · Glow (3) · Grow (3) · Assistant (2) · Carousel (2) · Mascot (2) · Pulse (2) · Slide (2) · Sound (2)
+AI (2) · Card (2) · Glow (2) · Grow (2) · Mascot (2) · Assistant (1) · Bottom Sheet (1) · Carousel (1) · Chat (1) · Color (1)
 
 ## Input and response
 
-- [Snippets 038](../../snippets/038/DESIGN.md) · Swiping moves them with the finger, and on release they spring into place with almost no overshoot.
 - [Shots 2084](../../shots/2084/DESIGN.md) · When the user taps the Ultracode list item at the bottom of the effort options, the item morphs and expands in height using subtle spring physics.
 
 ## Patterns to study
@@ -27,11 +26,11 @@ AI (3) · Card (3) · Glow (3) · Grow (3) · Assistant (2) · Carousel (2) · M
 
 The interaction begins in the Effort picker bottom sheet, moves back to the main chat screen interface, and opens the Select Model sheet before navigating into the Effort option menu. When the user taps the Ultracode list item at the bottom of the effort options, the item morphs and expands in height using subtle spring physics. The simple white row transforms into a dark purple retro banner complete with pixelated text styling, a dynamic grid background, an animated pixel mascot, and glowing pixel particles.
 
-### [Voice Card Carousel Border Pulse Interaction](../../snippets/038/DESIGN.md)
+### [Claude Voice Selection Border Pulse Interaction](../../shots/2055/DESIGN.md)
 
-[<img src="../../../library/by-app/Claude/snippets/038-voice-card-carousel-border-pulse-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Claude/snippets/038-voice-card-carousel-border-pulse-interaction/video.mp4)
+[<img src="../../../library/by-app/Claude/shots/2055-claude-voice-selection-border-pulse-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Claude/shots/2055-claude-voice-selection-border-pulse-interaction/video.mp4)
 
-Square cards with rounded corners sit in a row, the middle one full size and the ones beside it smaller. Swiping moves them with the finger, and on release they spring into place with almost no overshoot. The new middle card then starts to glow: a small warm bloom rises at its bottom edge and spreads around the border in uneven lobes that swell and fade like a voice speaking, then settles after a few seconds. The dots below follow the choice. Swipe the cards left or right to pick another one.
+In the Claude voice settings screen, swiping through the voice options centers each card with smooth carousel snapping. As each voice plays its preview snippet, the active card&#x27;s border pulses with a warm, organic terracotta glow synchronized to the speech cadence. Paginated dots underneath track the carousel position.
 
 ### [Claude Code Empty State Mascot Illustration Animation](../../shots/1972/DESIGN.md)
 
@@ -41,7 +40,7 @@ An empty state screen features a retro pixel-art mascot that performs a subtle, 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#F4F4F2` `#F5F5F3` `#FCFCFC` `#E8E6E2` `#C9C9C8` `#F6F6F4`. Median sampled brightness is 219/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#F4F4F2` `#F5F5F3` `#FCFCFC` `#E8E6E2` `#C9C9C8` `#191919`. Median sampled brightness is 219/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -54,4 +53,3 @@ Frequently sampled colors across the clips include `#F4F4F2` `#F5F5F3` `#FCFCFC`
 - [Shots 2084 · Claude Ultracode Effort Selection Easter Egg Tap Interaction](../../shots/2084/DESIGN.md) · [Video](../../../library/by-app/Claude/shots/2084-claude-ultracode-effort-selection-easter-egg-tap-interaction/video.mp4)
 - [Shots 2055 · Claude Voice Selection Border Pulse Interaction](../../shots/2055/DESIGN.md) · [Video](../../../library/by-app/Claude/shots/2055-claude-voice-selection-border-pulse-interaction/video.mp4)
 - [Shots 1972 · Claude Code Empty State Mascot Illustration Animation](../../shots/1972/DESIGN.md) · [Video](../../../library/by-app/Claude/shots/1972-claude-code-empty-state-mascot-illustration-animation/video.mp4)
-- [Snippets 038 · Voice Card Carousel Border Pulse Interaction](../../snippets/038/DESIGN.md) · [Video](../../../library/by-app/Claude/snippets/038-voice-card-carousel-border-pulse-interaction/video.mp4)

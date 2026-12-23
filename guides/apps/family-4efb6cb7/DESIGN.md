@@ -10,16 +10,16 @@ Family is a self-custody wallet for managing and transferring Ethereum tokens an
 
 ## Interaction vocabulary
 
-71 distinct recordings · median clip length 5.42 s
+64 distinct recordings · median clip length 5.22 s
 
-Tap (57) · Button (55) · Spring Physics (54) · Fade (51) · Morph (47) · Slide (45) · Icon (34) · Bottom Sheet (33) · Card (33) · Grow (33)
+Tap (50) · Button (49) · Spring Physics (48) · Fade (45) · Morph (42) · Slide (40) · Card (31) · Bottom Sheet (30) · Grow (30) · Icon (30)
 
 ## Input and response
 
-- [Shots 1388](../../shots/1388/DESIGN.md) · Upon tapping the trash action in the bottom bar, a bottom-sheet modal slides up featuring a high-fidelity, skeuomorphic trash can illustration.
-- [Snippets 008](../../snippets/008/DESIGN.md) · Tap a range to morph the graph.
-- [Snippets 011](../../snippets/011/DESIGN.md) · Tapping it fades the number into five rounded gray stars, and the dollar change folds away so only the percentage stays.
-- [Snippets 017](../../snippets/017/DESIGN.md) · Tapping View Private Key grows the sheet upward as the rows fade out and a Private Key card fades in, with three warnings and Cancel and Reveal buttons.
+- [Shots 0548](../../shots/0548/DESIGN.md) · When tapped to favorite, the grey outline star icon scales up, rotates, and fills with a vibrant yellow color.
+- [Shots 0549](../../shots/0549/DESIGN.md) · Tapping it triggers a biometric FaceID simulation represented by a spinning green ring.
+- [Shots 0580](../../shots/0580/DESIGN.md) · During an onboarding flow, tapping the continue button triggers a smooth transition within the card illustration.
+- [Shots 0581](../../shots/0581/DESIGN.md) · This ambient loop runs continuously without user interaction, keeping the setup screen dynamic and engaging.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ The intro splash animation begins with three stylized gold coins falling down th
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#000000` `#FDFBFE` `#FCFCFC` `#000001` `#A8A8A8`. Median sampled brightness is 209/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFDFD` `#000000` `#FDFBFE` `#FCFCFC` `#000001` `#A8A8A8`. Median sampled brightness is 206/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -117,12 +117,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#000000` `#FDFBFE`
 - [Shots 0548 · Family Star Animation](../../shots/0548/DESIGN.md) · [Video](../../../library/by-app/Family/shots/0548-family-star-animation/video.mp4)
 - [Shots 0547 · Family Stripe Connection Animation](../../shots/0547/DESIGN.md) · [Video](../../../library/by-app/Family/shots/0547-family-stripe-connection-animation/video.mp4)
 - [Shots 0440 · Family Splash](../../shots/0440/DESIGN.md) · [Video](../../../library/by-app/Family/shots/0440-family-splash/video.mp4)
-- [Snippets 166 · Recovery Card Shrink to Lock Tile](../../snippets/166/DESIGN.md) · [Video](../../../library/by-app/Family/snippets/166-recovery-card-shrink-to-lock-tile-interaction/video.mp4)
-- [Snippets 140 · Confirm Button Spinner To Status Card Interaction](../../snippets/140/DESIGN.md) · [Video](../../../library/by-app/Family/snippets/140-confirm-button-spinner-to-status-card-interaction/video.mp4)
-- [Snippets 058 · Add To Added Wallet Card Interaction](../../snippets/058/DESIGN.md) · [Video](../../../library/by-app/Family/snippets/058-add-to-added-wallet-card-interaction/video.mp4)
-- [Snippets 028 · Comma Jump Number Input Interaction](../../snippets/028/DESIGN.md) · [Video](../../../library/by-app/Family/snippets/028-comma-jump-number-input-interaction/video.mp4)
-- [Snippets 017 · Bottom Sheet Detail Expansion Interaction](../../snippets/017/DESIGN.md) · [Video](../../../library/by-app/Family/snippets/017-bottom-sheet-detail-expansion-interaction/video.mp4)
-- [Snippets 011 · Hide Sensitive Number Interaction](../../snippets/011/DESIGN.md) · [Video](../../../library/by-app/Family/snippets/011-hide-sensitive-number-interaction/video.mp4)
-- [Snippets 008 · Line Graph Morph Interaction](../../snippets/008/DESIGN.md) · [Video](../../../library/by-app/Family/snippets/008-line-graph-morph-interaction/video.mp4)
-- [Storyboards 048 · Family Adding Tokens Collectibles to Trash Interaction](../../storyboards/048/DESIGN.md) · [Video](../../../library/by-app/Family/shots/1388-family-adding-tokens-collectibles-to-trash-interaction/video.mp4)
-- [Storyboards 032 · Family Intro Splash Animation](../../storyboards/032/DESIGN.md) · [Video](../../../library/by-app/Family/shots/1110-family-intro-splash-animation/video.mp4)

@@ -10,16 +10,16 @@ Sudoku a Day is a puzzle game for iPhone players who want a daily board and stre
 
 ## Interaction vocabulary
 
-10 distinct recordings · median clip length 7.56 s
+9 distinct recordings · median clip length 8.08 s
 
-Fade (9) · Onboarding (8) · Setup (7) · Tap (7) · Button (6) · Card (5) · Picker (5) · Reveal (5) · Spring Physics (5) · Shrink (4)
+Fade (8) · Onboarding (7) · Setup (6) · Tap (6) · Button (5) · Card (5) · Reveal (5) · Spring Physics (5) · Picker (4) · Shrink (4)
 
 ## Input and response
 
-- [Snippets 064](../../snippets/064/DESIGN.md) · A dark card holds a daily reminder row with a bell, a short description and a pill switch, above a rounded time picker.
 - [Shots 1218](../../shots/1218/DESIGN.md) · In this onboarding level selection screen, tapping any difficulty card triggers a fluid accordion transition.
 - [Shots 1221](../../shots/1221/DESIGN.md) · As the user scrolls the hour and minute wheels, the lock screen preview at the top of the screen updates instantly.
 - [Shots 1443](../../shots/1443/DESIGN.md) · The user initiates a downward drag on the Sudoku game board to dismiss the current session.
+- [Shots 2085](../../shots/2085/DESIGN.md) · Direct taps on the audio mode icons (Off, Effects Only, Simple, Dynamic) trigger the slider thumb to snap fluidly to the selected position with spring motion.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ The user initiates a downward drag on the Sudoku game board to dismiss the curre
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#222023` `#FDFDFD` `#2E2B2F` `#232326` `#333033` `#322F33`. Median sampled brightness is 67/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#222023` `#FDFDFD` `#2E2B2F` `#333033` `#322F33` `#272428`. Median sampled brightness is 67/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -62,4 +62,3 @@ Frequently sampled colors across the clips include `#222023` `#FDFDFD` `#2E2B2F`
 - [Shots 1216 · Sudoku Daily Reminder Toggle Interaction](../../shots/1216/DESIGN.md) · [Video](../../../library/by-app/Sudoku/shots/1216-sudoku-daily-reminder-toggle-interaction/video.mp4)
 - [Shots 1214 · Sudoku Learn to Play Onboarding Interaction](../../shots/1214/DESIGN.md) · [Video](../../../library/by-app/Sudoku/shots/1214-sudoku-learn-to-play-onboarding-interaction/video.mp4)
 - [Shots 1213 · Sudoku Board Intro Animation](../../shots/1213/DESIGN.md) · [Video](../../../library/by-app/Sudoku/shots/1213-sudoku-board-intro-animation/video.mp4)
-- [Snippets 064 · Reminder Toggle Time Wheel Interaction](../../snippets/064/DESIGN.md) · [Video](../../../library/by-app/Sudoku/snippets/064-reminder-toggle-time-wheel-interaction/video.mp4)

@@ -8,16 +8,16 @@
 
 ## Interaction vocabulary
 
-43 distinct recordings · median clip length 4.93 s
+42 distinct recordings · median clip length 4.89 s
 
-Apple (34) · Spring Physics (22) · Fade (19) · Card (16) · Grow (16) · Icon (13) · Slide (13) · Morph (12) · Reveal (12) · Button (11)
+Apple (33) · Spring Physics (21) · Fade (19) · Grow (16) · Card (15) · Icon (13) · Morph (12) · Reveal (12) · Slide (12) · Button (11)
 
 ## Input and response
 
-- [Snippets 109](../../snippets/109/DESIGN.md) · Each swipe settles with a quick spring, and the dark dot moves to the current page.
 - [App Sites 036](../../appsites/036/DESIGN.md) · Concurrently, a human hand slides upward from behind the floating &#x27;Buy&#x27; action button, gently pinching the phone along its thin edge to dramatize its slim form factor.
 - [App Sites 090](../../appsites/090/DESIGN.md) · Concurrently, a hand holding the Mac Mini slides downward out of frame, leaving the product render aligned with the logo text.
 - [App Sites 094](../../appsites/094/DESIGN.md) · As the user scrolls down the Apple HomeView webpage, a 3D model or high-resolution product render of the smart display device dynamically zooms, pans, and tilts.
+- [App Sites 096](../../appsites/096/DESIGN.md) · On Apple&#x27;s feature showcase section, scrolling directly scrubs a dynamic scale-down animation.
 
 ## Patterns to study
 
@@ -41,7 +41,7 @@ This interaction showcases the noise control selection bar at the bottom of the 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#010002` `#FDFBFE` `#EEEEF4` `#000001` `#FCFCFC`. Median sampled brightness is 135/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFDFD` `#010002` `#FDFBFE` `#EEEEF4` `#000001` `#FCFCFC`. Median sampled brightness is 122/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -93,5 +93,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#010002` `#FDFBFE`
 - [App Sites 049 · Apple iMac Morph Zoom Animation](../../appsites/049/DESIGN.md) · [Video](../../../library/by-app/Apple/appsites/049-apple-imac-morph-zoom-animation/video.mp4)
 - [App Sites 036 · Apple iPhone Air Hand Slide Hold Animation](../../appsites/036/DESIGN.md) · [Video](../../../library/by-app/Apple/appsites/036-apple-iphone-air-hand-slide-hold-animation/video.mp4)
 - [App Sites 025 · Apple Watch Morph Transition](../../appsites/025/DESIGN.md) · [Video](../../../library/by-app/Apple/appsites/025-apple-watch-morph-transition/video.mp4)
-- [Snippets 109 · Widget Size Carousel Swipe Interaction](../../snippets/109/DESIGN.md) · [Video](../../../library/by-app/Apple/snippets/109-widget-size-carousel-swipe-interaction/video.mp4)
-- [Storyboards 004 · Apple Arcade Splash Logo Animation](../../storyboards/004/DESIGN.md) · [Video](../../../library/by-app/Apple/shots/0781-apple-arcade-splash-logo-animation/video.mp4)

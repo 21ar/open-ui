@@ -10,16 +10,16 @@ Craft allows users to write notes, plan daily tasks, and organize documents in a
 
 ## Interaction vocabulary
 
-9 distinct recordings · median clip length 9.07 s
+8 distinct recordings · median clip length 8.58 s
 
-Fade (7) · Slide (7) · Button (6) · Tap (6) · Bottom Sheet (5) · Text (5) · Card (4) · Quick Actions (4) · Spring Physics (4) · Blur (3)
+Fade (6) · Slide (6) · Button (5) · Tap (5) · Text (5) · Bottom Sheet (4) · Card (4) · Drag (3) · Grow (3) · Quick Actions (3)
 
 ## Input and response
 
-- [Snippets 117](../../snippets/117/DESIGN.md) · Tapping it opens a floating menu with options for New Document, New Quick Note, and Reminder.
 - [Shots 0221](../../shots/0221/DESIGN.md) · Tapping the insert button triggers a bottom sheet that slides up from the bottom of the screen with a subtle spring bounce.
 - [Shots 0222](../../shots/0222/DESIGN.md) · Tapping the central action button opens a bottom-aligned floating menu with a background blur.
 - [Shots 0651](../../shots/0651/DESIGN.md) · When a user taps a preset card within the bottom sheet, the document background smoothly transitions to the selected theme.
+- [Shots 0652](../../shots/0652/DESIGN.md) · In the Craft document editor, tapping the zoom action reveals a horizontal slider composed of discrete dots representing text size levels.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ When a user taps a preset card within the bottom sheet, the document background 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#000000` `#FDFDFD` `#232326` `#141216` `#161317` `#FCFCFE`. Median sampled brightness is 46/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#000000` `#FDFDFD` `#FCFCFE` `#222023` `#242125` `#222225`. Median sampled brightness is 71/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -61,4 +61,3 @@ Frequently sampled colors across the clips include `#000000` `#FDFDFD` `#232326`
 - [Shots 0651 · Craft Background Preset Selection Sheet](../../shots/0651/DESIGN.md) · [Video](../../../library/by-app/Craft/shots/0651-craft-background-preset-selection-sheet/video.mp4)
 - [Shots 0222 · Craft Floating Menu](../../shots/0222/DESIGN.md) · [Video](../../../library/by-app/Craft/shots/0222-craft-floating-menu/video.mp4)
 - [Shots 0221 · Craft Insert Sheet](../../shots/0221/DESIGN.md) · [Video](../../../library/by-app/Craft/shots/0221-craft-insert-sheet/video.mp4)
-- [Snippets 117 · Plus Button Floating Rows Fan](../../snippets/117/DESIGN.md) · [Video](../../../library/by-app/Craft/snippets/117-plus-button-floating-rows-fan-interaction/video.mp4)

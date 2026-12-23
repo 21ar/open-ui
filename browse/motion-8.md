@@ -2,7 +2,7 @@
 
 # Motion
 
-[Shots](../browse/shots.md)　 ·　 [Apps](../APPS.md)　 ·　 [App Sites](../browse/appsites.md)　 ·　 [Motion](../browse/motion.md)　 ·　 [Snippets](../browse/snippets.md)　 ·　 [Storyboards](../browse/storyboards.md)　 ·　 [Tags](../browse/tags.md)
+[Shots](../browse/shots.md)　 ·　 [Apps](../APPS.md)　 ·　 [App Sites](../browse/appsites.md)　 ·　 [Motion](../browse/motion.md)　 ·　 [Tags](../browse/tags.md)
 
 [1](motion.md)　 [5](motion-5.md)　 [6](motion-6.md)　 [7](motion-7.md)　 **8**　 [9](motion-9.md)
 

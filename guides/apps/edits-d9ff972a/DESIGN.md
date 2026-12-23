@@ -10,40 +10,40 @@ Edits is a free video editor for creators to make clips right on their phone. Th
 
 ## Interaction vocabulary
 
-10 distinct recordings · median clip length 8.89 s
+6 distinct recordings · median clip length 7.51 s
 
-Tap (10) · Button (9) · Spring Physics (8) · Shrink (7) · Fade (6) · Menu (6) · Quick Actions (6) · Card (5) · Grow (5) · Picker (5)
+Tap (6) · Button (5) · Spring Physics (5) · Menu (4) · Quick Actions (4) · Shrink (4) · Card (3) · Fade (3) · Grow (3) · Picker (3)
 
 ## Input and response
 
-- [Snippets 079](../../snippets/079/DESIGN.md) · A user taps export to start the process.
-- [Snippets 108](../../snippets/108/DESIGN.md) · Tapping the badge makes a grey Discard pill with a pink trash icon spring up out of the thumbnail&#x27;s lower left corner, growing from half size with a slight overshoot.
-- [Snippets 133](../../snippets/133/DESIGN.md) · Tapping it fades in a dark rounded panel above it with three rows, Resolution, Frame Rate and Color, each a grey track holding a white pill.
-- [Snippets 153](../../snippets/153/DESIGN.md) · Dragging the handle left shrinks the outline and counts the seconds down to about 180s.
+- [Shots 1245](../../shots/1245/DESIGN.md) · Users can drag a custom ruler-style slider to adjust the clip length, with the numeric readout updating in real-time.
+- [Shots 1246](../../shots/1246/DESIGN.md) · Tapping different zoom levels (.5x, 1x, 2x, 5x) triggers a white pill-shaped indicator to slide along the curved path to the selected option.
+- [Shots 1247](../../shots/1247/DESIGN.md) · In this camera interface, tapping options within the resolution, frame rate, and color menu triggers a springy sliding selection pill that smoothly transitions between states.
+- [Shots 1248](../../shots/1248/DESIGN.md) · Tapping the bottom-right floating action button triggers a morphing transition that expands the button into a centered sticky note card.
 
 ## Patterns to study
 
-### [Export Gradient Border Progress Animation](../../snippets/079/DESIGN.md)
+### [Edits Share Video Progress Animation](../../shots/1537/DESIGN.md)
 
-[<img src="../../../library/by-app/Edits/snippets/079-export-gradient-border-progress-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Edits/snippets/079-export-gradient-border-progress-animation/video.mp4)
+[<img src="../../../library/by-app/Edits/shots/1537-edits-share-video-progress-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Edits/shots/1537-edits-share-video-progress-animation/video.mp4)
 
-A user taps export to start the process. A percentage counter updates from two to ninety eight percent on screen. A colorful border traces clockwise around the preview card. The video ends on a share menu with instructions on how to share videos. Tap Export and watch the border fill, then tap the cross to go back.
+During video export, a vivid gradient stroke progressively draws clockwise around the perimeter of the centered preview card, matching the real-time decimal percentage counter above. Upon hitting 100%, the export completes and smoothly transitions into a sharing screen: a bottom row of social export and download options slides up into view. Tapping download triggers the iOS system photo library permission modal, followed by a pill-shaped toast notification confirming that downloading is finished.
 
-### [Quality Readout Settings Menu](../../snippets/133/DESIGN.md)
+### [Edits Timer Slider Sheet Interaction](../../shots/1245/DESIGN.md)
 
-[<img src="../../../library/by-app/Edits/snippets/133-quality-readout-settings-menu-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Edits/snippets/133-quality-readout-settings-menu-interaction/video.mp4)
+[<img src="../../../library/by-app/Edits/shots/1245-edits-timer-slider-sheet-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Edits/shots/1245-edits-timer-slider-sheet-interaction/video.mp4)
 
-A small two line readout saying HD over 60 sits on a black screen. Tapping it fades in a dark rounded panel above it with three rows, Resolution, Frame Rate and Color, each a grey track holding a white pill. Picking 4K slides the pill across every segment on the way, and the readout updates to match. Frame rate and colour change the same way, and the panel fades out more slowly than it came in. Tap the readout to open the panel, pick any option, then tap the readout or outside to close it.
+This interaction showcases a camera timer setup inside a bottom sheet. Users can drag a custom ruler-style slider to adjust the clip length, with the numeric readout updating in real-time. Tapping the countdown options (None, 3s, 5s, 10s) triggers a smooth, springy sliding pill transition that highlights the selected state. Confirming the selection dismisses the sheet and initiates a bold, fullscreen countdown.
 
-### [Clip Length Ruler Countdown Segments Interaction](../../snippets/153/DESIGN.md)
+### [Edits Stickies Fab Morph Interaction](../../shots/1248/DESIGN.md)
 
-[<img src="../../../library/by-app/Edits/snippets/153-clip-length-ruler-countdown-segments-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Edits/snippets/153-clip-length-ruler-countdown-segments-interaction/video.mp4)
+[<img src="../../../library/by-app/Edits/shots/1248-edits-stickies-fab-morph-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Edits/shots/1248-edits-stickies-fab-morph-interaction/video.mp4)
 
-A dark panel titled Timer shows a Clip length reading of 600s above a long ruler of small grey ticks, outlined in white with a handle at its right end. Dragging the handle left shrinks the outline and counts the seconds down to about 180s. Below, a row reads None, 3s, 5s and 10s, and tapping a choice makes the white pill spring across to it. The ruler is dragged out again to about 450s and two more choices are picked. Drag along the ruler, then tap a countdown choice.
+Tapping the bottom-right floating action button triggers a morphing transition that expands the button into a centered sticky note card. Simultaneously, the background dims and the system keyboard slides up. Tapping the top-right color icon cycles the card&#x27;s background color with a quick, clean transition.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#000000` `#191B1F` `#0D1012` `#080D0F` `#181A1E` `#0D1013`. Median sampled brightness is 40/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#191B1F` `#0D1012` `#0D1013` `#0E1114` `#000002` `#23252A`. Median sampled brightness is 42/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -59,7 +59,3 @@ Frequently sampled colors across the clips include `#000000` `#191B1F` `#0D1012`
 - [Shots 1247 · Edits Resolution Menu Tab Interaction](../../shots/1247/DESIGN.md) · [Video](../../../library/by-app/Edits/shots/1247-edits-resolution-menu-tab-interaction/video.mp4)
 - [Shots 1246 · Edits Zoom Curve Tab Interaction](../../shots/1246/DESIGN.md) · [Video](../../../library/by-app/Edits/shots/1246-edits-zoom-curve-tab-interaction/video.mp4)
 - [Shots 1245 · Edits Timer Slider Sheet Interaction](../../shots/1245/DESIGN.md) · [Video](../../../library/by-app/Edits/shots/1245-edits-timer-slider-sheet-interaction/video.mp4)
-- [Snippets 153 · Clip Length Ruler Countdown Segments Interaction](../../snippets/153/DESIGN.md) · [Video](../../../library/by-app/Edits/snippets/153-clip-length-ruler-countdown-segments-interaction/video.mp4)
-- [Snippets 133 · Quality Readout Settings Menu](../../snippets/133/DESIGN.md) · [Video](../../../library/by-app/Edits/snippets/133-quality-readout-settings-menu-interaction/video.mp4)
-- [Snippets 108 · Clip Discard Pill Pop Interaction](../../snippets/108/DESIGN.md) · [Video](../../../library/by-app/Edits/snippets/108-clip-discard-pill-pop-interaction/video.mp4)
-- [Snippets 079 · Export Gradient Border Progress Animation](../../snippets/079/DESIGN.md) · [Video](../../../library/by-app/Edits/snippets/079-export-gradient-border-progress-animation/video.mp4)

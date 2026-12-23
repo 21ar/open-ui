@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 1947 · Avec Button Morph Scale to Video Interaction](../../shots/1947/DESIGN.md)
-- Poster · [Storyboards 065 · Avec Button Morph Scale to Video Interaction](../../storyboards/065/DESIGN.md)
 
 Upon tapping the &quot;Be here now&quot; button, it immediately begins to expand, morphing from a pill-shaped button into a rounded card containing a video preview. The card rapidly scales up to fill the entire screen, transitioning into a full-screen video of ocean waves. The reverse transition is equally smooth, shrinking the full-screen video back down into the original button state.
 

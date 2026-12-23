@@ -10,16 +10,16 @@ Polaroid is a photo and video app for capturing, scanning, and printing physical
 
 ## Interaction vocabulary
 
-6 distinct recordings · median clip length 5.82 s
+5 distinct recordings · median clip length 5.58 s
 
-Spring Physics (5) · Drag (4) · Picker (4) · Scrub (4) · Slider (4) · Skeuomorphic (3) · Text (3) · Slide (2) · Swipe (2) · Button (1)
+Spring Physics (4) · Drag (3) · Picker (3) · Scrub (3) · Slider (3) · Text (3) · Skeuomorphic (2) · Slide (2) · Swipe (2) · Button (1)
 
 ## Input and response
 
-- [Snippets 134](../../snippets/134/DESIGN.md) · Drag up or down inside either scale to move its marker through the stops.
 - [Shots 1180](../../shots/1180/DESIGN.md) · As the user drags the circular handle along the track, the white progress arc dynamically draws and retracts to match the handle&#x27;s position.
 - [Shots 1182](../../shots/1182/DESIGN.md) · Tapping the central button triggers a smooth transition between two states.
 - [Shots 1185](../../shots/1185/DESIGN.md) · Dragging the circular thumb along the curved track rotates the aperture values (such as f/11, f/16, f/22) along the same arc.
+- [Shots 1212](../../shots/1212/DESIGN.md) · Users drag or scrub vertically to adjust values.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ This interaction features a circular slider used to set a camera&#x27;s self-tim
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FD830C` `#2E609E` `#211E1F` `#312F2F` `#201D1D` `#2D2A2B`. Median sampled brightness is 103/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FD830C` `#2E609E` `#FDFBFE` `#F48B15` `#EA8312` `#206FB7`. Median sampled brightness is 159/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -58,4 +58,3 @@ Frequently sampled colors across the clips include `#FD830C` `#2E609E` `#211E1F`
 - [Shots 1182 · Polaroid Light Painting Flash On Off Interaction](../../shots/1182/DESIGN.md) · [Video](../../../library/by-app/Polaroid/shots/1182-polaroid-light-painting-flash-on-off-interaction/video.mp4)
 - [Shots 1180 · Polaroid Self Timer Circular Slider Interaction](../../shots/1180/DESIGN.md) · [Video](../../../library/by-app/Polaroid/shots/1180-polaroid-self-timer-circular-slider-interaction/video.mp4)
 - [Shots 1175 · Polaroid Select Film Double Navigation Interaction](../../shots/1175/DESIGN.md) · [Video](../../../library/by-app/Polaroid/shots/1175-polaroid-select-film-double-navigation-interaction/video.mp4)
-- [Snippets 134 · Exposure Stop Sliders](../../snippets/134/DESIGN.md) · [Video](../../../library/by-app/Polaroid/snippets/134-exposure-stop-sliders-interaction/video.mp4)

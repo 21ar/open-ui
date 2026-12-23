@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 1401 · Duolingo Ruby League Reveal Animation](../../shots/1401/DESIGN.md)
-- Poster · [Storyboards 038 · Duolingo Ruby League Reveal Animation](../../storyboards/038/DESIGN.md)
 
 Upon tapping the continue button on the weekly leaderboard summary screen, the UI transitions to a League promotion reveal screen. A central pedestal scales up with spring physics to reveal the shiny Ruby League trophy, while sparkling celebratory particles burst and pulse in the background as copy updates to announce the user&#x27;s league advancement.
 

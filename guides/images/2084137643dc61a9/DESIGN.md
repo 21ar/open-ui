@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 0244 · Tilt OTP Verified](../../shots/0244/DESIGN.md)
-- Poster · [Storyboards 009 · Tilt OTP Verified](../../storyboards/009/DESIGN.md)
 
 This OTP verification animation begins with floating digit badges that rapidly converge and morph into a detailed 3D metallic cube. The cube spins into place with a springy overshoot, and a bright green indicator light pulses on its front face to signal successful verification. After a brief pause to celebrate the success, the cube scales down and fades away, transitioning the user to the next screen.
 

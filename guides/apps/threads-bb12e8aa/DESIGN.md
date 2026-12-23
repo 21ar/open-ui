@@ -10,16 +10,16 @@ Threads connects people through text conversations, photos, and shared community
 
 ## Interaction vocabulary
 
-16 distinct recordings · median clip length 6.57 s
+15 distinct recordings · median clip length 6.20 s
 
-Button (8) · Card (7) · Reveal (7) · Spring Physics (7) · Icon (6) · Tap (6) · Grow (5) · Logo (5) · Scroll (4) · Slide (4)
+Button (8) · Reveal (7) · Spring Physics (7) · Card (6) · Icon (6) · Tap (6) · Grow (5) · Logo (4) · Scroll (4) · Slide (4)
 
 ## Input and response
 
-- [Snippets 161](../../snippets/161/DESIGN.md) · Dragging sideways turns it in 3D under your finger, and a faint rainbow foil shimmers across it.
 - [Shots 0195](../../shots/0195/DESIGN.md) · When the user taps the compose button, the &#x27;New thread&#x27; sheet slides up from the bottom of the screen, perfectly synchronized with the iOS keyboard.
 - [Shots 0204](../../shots/0204/DESIGN.md) · This interaction reimagines the standard pull-to-refresh spinner by using the brand&#x27;s logo.
 - [Shots 0609](../../shots/0609/DESIGN.md) · When the user taps the heart icon to like a post, the heart scales up and down with a bouncy spring animation while changing from an outline to a filled red state.
+- [Shots 0659](../../shots/0659/DESIGN.md) · As the user drags the card past a certain threshold, the heart icon scales up with an elastic spring animation, indicating the like action is primed.
 
 ## Patterns to study
 
@@ -35,15 +35,15 @@ Studio NARI&#x27;s identity for Threads showcases precision vector construction 
 
 When reaching the bottom of a thread, an overscroll gesture triggers a navigation shortcut. As the user pulls upward, a circular back-arrow icon emerges from the bottom edge. The icon&#x27;s scale and opacity are directly mapped to the scroll distance, creating a scrubbed animation. Once the pull reaches a specific threshold, the icon provides visual feedback to indicate that releasing will trigger the back navigation, which then executes with a snappy spring transition.
 
-### [Invite Ticket 3D Spin](../../snippets/161/DESIGN.md)
+### [Threads Invite Card 3D Spin Interaction](../../shots/0667/DESIGN.md)
 
-[<img src="../../../library/by-app/Threads/snippets/161-invite-ticket-3d-spin-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Threads/snippets/161-invite-ticket-3d-spin-interaction/video.mp4)
+[<img src="../../../library/by-app/Threads/shots/0667-threads-invite-card-3d-spin-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Threads/shots/0667-threads-invite-card-3d-spin-interaction/video.mp4)
 
-An off white ticket with two round notches sits on a black screen, turned slightly to one side. Its front lists a date, a time and a username above a small square code. Dragging sideways turns it in 3D under your finger, and a faint rainbow foil shimmers across it. A flick sends it round several times, showing a back with one large @, before it slows down and stops. Drag the ticket sideways to turn it, and flick it to send it spinning.
+A premium 3D ticket invite card rotates smoothly in 3D space. The front of the card features a holographic, iridescent texture with event details, a QR code, and user information, while the back displays a clean white surface with the Threads logo. The card spins on its vertical axis, reacting dynamically to user interaction such as dragging or device tilt via gyroscope, creating a tactile, physical feel with realistic perspective and depth.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#000000` `#FDFBFE` `#141414` `#F9F9FB` `#F6F7F9`. Median sampled brightness is 135/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#141414` `#000000` `#110F12` `#000001`. Median sampled brightness is 176/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -68,4 +68,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#000000` `#FDFBFE`
 - [Shots 0204 · Threads Logo Pull Down to Refresh](../../shots/0204/DESIGN.md) · [Video](../../../library/by-app/Threads/shots/0204-threads-logo-pull-down-to-refresh/video.mp4)
 - [Shots 0195 · Threads New Thread Sheet](../../shots/0195/DESIGN.md) · [Video](../../../library/by-app/Threads/shots/0195-threads-new-thread-sheet/video.mp4)
 - [Motion 030 · Threads by Studio NARI](../../motion/030/DESIGN.md) · [Video](../../../library/by-app/Threads/motion/030-threads-by-studio-nari/video.mp4)
-- [Snippets 161 · Invite Ticket 3D Spin](../../snippets/161/DESIGN.md) · [Video](../../../library/by-app/Threads/snippets/161-invite-ticket-3d-spin-interaction/video.mp4)

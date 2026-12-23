@@ -39,4 +39,3 @@ Frequently sampled colors across the clips include `#4661DE` `#5669DC` `#5662D5`
 ## All examples
 
 - [Shots 1882 · Lovi Splash Logo Animation](../../shots/1882/DESIGN.md) · [Video](../../../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4)
-- [Storyboards 064 · Lovi Splash Logo Animation](../../storyboards/064/DESIGN.md) · [Video](../../../library/by-app/Lovi/shots/1882-lovi-splash-logo-animation/video.mp4)

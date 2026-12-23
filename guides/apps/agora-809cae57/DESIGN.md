@@ -10,13 +10,12 @@ Agora is a news app that lets users read articles and listen to podcasts. The in
 
 ## Interaction vocabulary
 
-4 distinct recordings · median clip length 7.74 s
+3 distinct recordings · median clip length 8.85 s
 
-Fade (4) · Tap (4) · Button (3) · Player (3) · Reveal (3) · Scroll (3) · Text (3) · Card (2) · Color (2) · Grow (2)
+Fade (3) · Tap (3) · Button (2) · Color (2) · Menu (2) · Player (2) · Reveal (2) · Scroll (2) · Text (2) · Bottom Sheet (1)
 
 ## Input and response
 
-- [Snippets 115](../../snippets/115/DESIGN.md) · Tapping it turns the card white for a beat.
 - [Shots 0461](../../shots/0461/DESIGN.md) · Upon tapping the podcast card, it seamlessly morphs and expands to occupy the full screen.
 - [Shots 0462](../../shots/0462/DESIGN.md) · Upon tapping the settings button at the bottom of the screen, a bottom sheet slides up to reveal personalization options.
 - [Shots 0472](../../shots/0472/DESIGN.md) · The tooltip smoothly tracks the user&#x27;s horizontal drag gesture with a springy lag, fading out when released.
@@ -29,11 +28,11 @@ Fade (4) · Tap (4) · Button (3) · Player (3) · Reveal (3) · Scroll (3) · T
 
 This interaction showcases a podcast player interface where scrubbing anywhere on the lower screen area dynamically updates a floating timestamp tooltip. The tooltip smoothly tracks the user&#x27;s horizontal drag gesture with a springy lag, fading out when released. Tapping the menu icon on the right expands a row of quick action buttons (like sleep timer and speed controls) that slide up from behind the player bar with a crisp spring transition, while a contextual &#x27;Skip Intro&#x27; button also slides up and fades in when relevant.
 
-### [Episode Card Rise Controls Expand](../../snippets/115/DESIGN.md)
+### [Agora Podcast Card Details Expand](../../shots/0461/DESIGN.md)
 
-[<img src="../../../library/by-app/Agora/snippets/115-episode-card-rise-controls-expand-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Agora/snippets/115-episode-card-rise-controls-expand-interaction/video.mp4)
+[<img src="../../../library/by-app/Agora/shots/0461-agora-podcast-card-details-expand/image-0.png" width="184" alt="Reference">](../../../library/by-app/Agora/shots/0461-agora-podcast-card-details-expand/video.mp4)
 
-An orange episode card with a small cover, a title, a length and a date sits under an Updates filter on an orange screen. Tapping it turns the card white for a beat. Then the filter folds away, the card rises to the top and a white strip of five controls grows beneath it with a soft orange shadow. The episode notes slide up from the bottom and fade out toward the end. Tap the episode to open it, and tap it again to close it.
+Upon tapping the podcast card, it seamlessly morphs and expands to occupy the full screen. The transition uses a fluid spring animation that maintains visual continuity. As the card container grows, the inner content, including detailed show notes, links, and metadata, fades and slides up into view. The user can then scroll through the extensive text. Tapping the collapse button reverses the animation with the same springy physics, returning the card to its original position in the list.
 
 ### [Agora Theme Color Picker](../../shots/0462/DESIGN.md)
 
@@ -43,7 +42,7 @@ Upon tapping the settings button at the bottom of the screen, a bottom sheet sli
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FD9B37` `#FDA53A` `#FDFBFE` `#F69736` `#FD9E2F` `#E08C2B`. Median sampled brightness is 164/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FD9B37` `#FDFBFE` `#F69736` `#FD9B35` `#CA792E` `#F29436`. Median sampled brightness is 157/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -56,4 +55,3 @@ Frequently sampled colors across the clips include `#FD9B37` `#FDA53A` `#FDFBFE`
 - [Shots 0472 · Agora Podcast Player Interaction](../../shots/0472/DESIGN.md) · [Video](../../../library/by-app/Agora/shots/0472-agora-podcast-player-interaction/video.mp4)
 - [Shots 0462 · Agora Theme Color Picker](../../shots/0462/DESIGN.md) · [Video](../../../library/by-app/Agora/shots/0462-agora-theme-color-picker/video.mp4)
 - [Shots 0461 · Agora Podcast Card Details Expand](../../shots/0461/DESIGN.md) · [Video](../../../library/by-app/Agora/shots/0461-agora-podcast-card-details-expand/video.mp4)
-- [Snippets 115 · Episode Card Rise Controls Expand](../../snippets/115/DESIGN.md) · [Video](../../../library/by-app/Agora/snippets/115-episode-card-rise-controls-expand-interaction/video.mp4)

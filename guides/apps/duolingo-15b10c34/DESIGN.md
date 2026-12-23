@@ -10,16 +10,16 @@ Duolingo helps users learn languages and play chess through quick, bite-sized le
 
 ## Interaction vocabulary
 
-164 distinct recordings · median clip length 6.20 s
+159 distinct recordings · median clip length 6.20 s
 
-Gamification (157) · Illustration (144) · Spring Physics (125) · Mascot (116) · Button (115) · Bounce (112) · Reward (111) · Grow (106) · Success State (103) · Sequence (90)
+Gamification (153) · Illustration (140) · Spring Physics (121) · Button (112) · Mascot (112) · Reward (109) · Bounce (108) · Grow (104) · Success State (101) · Sequence (88)
 
 ## Input and response
 
-- [Shots 1401](../../shots/1401/DESIGN.md) · Upon tapping the continue button on the weekly leaderboard summary screen, the UI transitions to a League promotion reveal screen.
-- [Snippets 027](../../snippets/027/DESIGN.md) · Pressing it drops the face and its label down onto that strip in one step, so the edge disappears.
-- [Snippets 078](../../snippets/078/DESIGN.md) · Tapping it sends a small dark square hopping up from the bottom edge.
-- [Snippets 100](../../snippets/100/DESIGN.md) · It plays on its own, and a tap anywhere replays it.
+- [Shots 0265](../../shots/0265/DESIGN.md) · Upon tapping the Music course card, the app transitions to a dark loading screen.
+- [Shots 0266](../../shots/0266/DESIGN.md) · Upon tapping a course card, the app transitions to a dark loading screen.
+- [Shots 0267](../../shots/0267/DESIGN.md) · Immediately following this, the entire splash screen scales up rapidly from the center, creating a seamless zoom-in reveal that transitions the user directly into the dark-themed home screen.
+- [Shots 0268](../../shots/0268/DESIGN.md) · When the user scrolls down, the header elements slide up and out of view, revealing a secondary mascot illustration at the bottom that also bobs playfully.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ This onboarding transition begins with the Duolingo mascot, Duo, floating in the
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#13191B` `#111B1F` `#FD8A01` `#FCFCFC`. Median sampled brightness is 165/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#13191B` `#111B1F` `#FD8A01` `#FCFCFC`. Median sampled brightness is 164/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -212,11 +212,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#13191B`
 - [Shots 0267 · Duolingo Splash](../../shots/0267/DESIGN.md) · [Video](../../../library/by-app/Duolingo/shots/0267-duolingo-splash/video.mp4)
 - [Shots 0266 · Duolingo Loading Language](../../shots/0266/DESIGN.md) · [Video](../../../library/by-app/Duolingo/shots/0266-duolingo-loading-language/video.mp4)
 - [Shots 0265 · Duolingo Loading Music Course](../../shots/0265/DESIGN.md) · [Video](../../../library/by-app/Duolingo/shots/0265-duolingo-loading-music-course/video.mp4)
-- [Snippets 129 · Button Flip Trophy Morph](../../snippets/129/DESIGN.md) · [Video](../../../library/by-app/Duolingo/snippets/129-button-flip-trophy-morph-animation/video.mp4)
-- [Snippets 100 · Quest Progress Bar Fill Ring Pulse Animation](../../snippets/100/DESIGN.md) · [Video](../../../library/by-app/Duolingo/snippets/100-quest-progress-bar-fill-ring-pulse-animation/video.mp4)
-- [Snippets 078 · Copy Link Toast Bounce Interaction](../../snippets/078/DESIGN.md) · [Video](../../../library/by-app/Duolingo/snippets/078-copy-link-toast-bounce-interaction/video.mp4)
-- [Snippets 051 · Plan Comparison Checks Stagger Animation](../../snippets/051/DESIGN.md) · [Video](../../../library/by-app/Duolingo/snippets/051-plan-comparison-checks-stagger-animation/video.mp4)
-- [Snippets 027 · Tactile Button Interaction](../../snippets/027/DESIGN.md) · [Video](../../../library/by-app/Duolingo/snippets/027-tactile-button-interaction/video.mp4)
-- [Storyboards 038 · Duolingo Ruby League Reveal Animation](../../storyboards/038/DESIGN.md) · [Video](../../../library/by-app/Duolingo/shots/1401-duolingo-ruby-league-reveal-animation/video.mp4)
-- [Storyboards 015 · Duolingo 3 Day Streak Animation](../../storyboards/015/DESIGN.md) · [Video](../../../library/by-app/Duolingo/shots/0704-duolingo-3-day-streak-animation/video.mp4)
-- [Storyboards 002 · Duolingo 2 Day Streak Animation](../../storyboards/002/DESIGN.md) · [Video](../../../library/by-app/Duolingo/shots/0686-duolingo-2-day-streak-animation/video.mp4)

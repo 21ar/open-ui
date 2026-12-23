@@ -10,16 +10,16 @@ Instagram is a photo and video platform where people share stories, watch short 
 
 ## Interaction vocabulary
 
-23 distinct recordings · median clip length 6.32 s
+21 distinct recordings · median clip length 6.32 s
 
-Fade (19) · Tap (16) · Button (14) · Slide (14) · Grow (13) · Shrink (10) · Spring Physics (10) · Story (9) · Icon (8) · Reaction (8)
+Fade (17) · Tap (14) · Slide (13) · Button (12) · Grow (11) · Shrink (9) · Story (9) · Spring Physics (8) · Icon (7) · Reaction (7)
 
 ## Input and response
 
-- [Snippets 098](../../snippets/098/DESIGN.md) · A quiet dark page holds a single Share profile button.
-- [Snippets 144](../../snippets/144/DESIGN.md) · Tap the picture to send a heart; tap the small heart below to unlike.
 - [Shots 0010](../../shots/0010/DESIGN.md) · When a user long-presses on an Instagram Reel, a radial quick-actions menu springs to life around the touch point.
 - [Shots 0015](../../shots/0015/DESIGN.md) · In Instagram&#x27;s post gallery, users can hold and slide directly on the pagination dots (the carousel indicator) to rapidly scrub through images.
+- [Shots 0121](../../shots/0121/DESIGN.md) · The card features a looping vector illustration demonstrating the hold-and-drag gesture.
+- [Shots 0206](../../shots/0206/DESIGN.md) · Upon completing a task, the user returns to the setup checklist.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ Users customize music stickers by tapping style options. The interface transitio
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#000001` `#0C0F11` `#212326` `#0D1013` `#12130C`. Median sampled brightness is 66/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#000001` `#FDFDFD` `#0D1013` `#12130C` `#020002` `#0F1113`. Median sampled brightness is 66/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -74,5 +74,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#000001` `#0C0F11`
 - [Shots 0015 · Instagram Post Slide Interaction](../../shots/0015/DESIGN.md) · [Video](../../../library/by-app/Instagram/shots/0015-instagram-post-slide-interaction/video.mp4)
 - [Shots 0010 · Instagram Reels Long Press Quick Actions](../../shots/0010/DESIGN.md) · [Video](../../../library/by-app/Instagram/shots/0010-instagram-reels-long-press-quick-actions/video.mp4)
 - [Motion 121 · Instagram by Koto](../../motion/121/DESIGN.md) · [Video](../../../library/by-app/Instagram/motion/121-instagram-by-koto/video.mp4)
-- [Snippets 144 · Post Tap Heart Pop Float Interaction](../../snippets/144/DESIGN.md) · [Video](../../../library/by-app/Instagram/snippets/144-post-tap-heart-pop-float-interaction/video.mp4)
-- [Snippets 098 · Profile Card Rise Flip Interaction](../../snippets/098/DESIGN.md) · [Video](../../../library/by-app/Instagram/snippets/098-profile-card-rise-flip-interaction/video.mp4)

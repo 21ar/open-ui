@@ -26,21 +26,21 @@ Button (3) · Fade (3) · Grow (3) · Reveal (3) · Text (3) · Draw (2) · Get 
 
 The interaction begins with a splash screen where the green logo draws and morphs into a heart-shaped mascot. This logo then fades out to reveal a series of value propositions (&#x27;Stress Less&#x27;, &#x27;Sleep Better&#x27;, &#x27;Live Healthier&#x27;) that cycle inside a soft, expanding circular mask. Finally, the circular mask expands to fill the entire screen, smoothly transitioning into the onboarding screen. The onboarding screen features staggered text elements, a playful mascot illustration, and a spinning star icon in the top left corner, creating a delightful and welcoming first-time user experience.
 
-### [StressWatch Pricing Offer Animation](../../shots/0484/DESIGN.md)
-
-[<img src="../../../library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/video.mp4)
-
-Upon loading the paywall, a central green loading dot quickly scales up and transitions into a vibrant, multi-layered starburst badge displaying &#x27;25% OFF&#x27;. The badge enters with a pronounced springy overshoot. Simultaneously, the pricing details below update to show the discounted rate with a strikethrough of the original price, and a close button fades into the top-left corner. This sequence creates an engaging and celebratory presentation of a special offer.
-
 ### [StressWatch Value Prop Animation](../../shots/0481/DESIGN.md)
 
 [<img src="../../../library/by-app/StressWatch/shots/0481-stresswatch-value-prop-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/StressWatch/shots/0481-stresswatch-value-prop-animation/video.mp4)
 
 A multi-step onboarding flow explaining the app&#x27;s value. It features a playful star mascot scaling up with springy physics, list items sliding up in a staggered sequence, and an ECG line drawing dynamically alongside a pulsing heart.
 
+### [StressWatch Pricing Offer Animation](../../shots/0484/DESIGN.md)
+
+[<img src="../../../library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/video.mp4)
+
+Upon loading the paywall, a central green loading dot quickly scales up and transitions into a vibrant, multi-layered starburst badge displaying &#x27;25% OFF&#x27;. The badge enters with a pronounced springy overshoot. Simultaneously, the pricing details below update to show the discounted rate with a strikethrough of the original price, and a close button fades into the top-left corner. This sequence creates an engaging and celebratory presentation of a special offer.
+
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#F6F9F9` `#FDFBFE` `#C9E4D8` `#98B7A9` `#D8D2FB` `#8678CF`. Median sampled brightness is 237/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#F6F9F9` `#FDFBFE` `#C0BEC1` `#19191A` `#FDF9EB` `#B5BBB6`. Median sampled brightness is 237/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -53,4 +53,3 @@ Frequently sampled colors across the clips include `#F6F9F9` `#FDFBFE` `#C9E4D8`
 - [Shots 0484 · StressWatch Pricing Offer Animation](../../shots/0484/DESIGN.md) · [Video](../../../library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/video.mp4)
 - [Shots 0481 · StressWatch Value Prop Animation](../../shots/0481/DESIGN.md) · [Video](../../../library/by-app/StressWatch/shots/0481-stresswatch-value-prop-animation/video.mp4)
 - [Shots 0470 · StressWatch Splash to Get Started](../../shots/0470/DESIGN.md) · [Video](../../../library/by-app/StressWatch/shots/0470-stresswatch-splash-to-get-started/video.mp4)
-- [Storyboards 019 · StressWatch Pricing Offer Animation](../../storyboards/019/DESIGN.md) · [Video](../../../library/by-app/StressWatch/shots/0484-stresswatch-pricing-offer-animation/video.mp4)

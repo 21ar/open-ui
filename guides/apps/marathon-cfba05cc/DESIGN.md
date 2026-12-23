@@ -10,16 +10,16 @@ Marathon helps users connect with friends and track activities through social ne
 
 ## Interaction vocabulary
 
-7 distinct recordings · median clip length 7.77 s
+6 distinct recordings · median clip length 8.16 s
 
-Button (4) · Onboarding (4) · Text (4) · Fade (3) · Setup (3) · Slide (3) · Bottom Sheet (2) · Counter (2) · Drag (2) · Graph (2)
+Button (4) · Onboarding (4) · Fade (3) · Setup (3) · Slide (3) · Text (3) · Bottom Sheet (2) · Intro (2) · Permissions (2) · Reveal (2)
 
 ## Input and response
 
-- [Snippets 074](../../snippets/074/DESIGN.md) · Pressing the chart keeps the touched column bright and fades the rest, and the average rolls into that column&#x27;s number of reviews while the stars fill to match its half star rating.
 - [Shots 0662](../../shots/0662/DESIGN.md) · This staggered sequence simulates real-time activity to encourage the user to enable notifications.
 - [Shots 0663](../../shots/0663/DESIGN.md) · When pulling down at the top of the show detail page, the header banner image scales and stretches downwards with an elastic rubber-band effect, creating an immersive sense of depth.
 - [Shots 0664](../../shots/0664/DESIGN.md) · Tapping the &#x27;Get started&#x27; button triggers a bottom sheet to slide up from the bottom of the screen.
+- [Shots 0665](../../shots/0665/DESIGN.md) · When the user taps the &#x27;Continue&#x27; button, the background dims and the standard iOS system contacts permission dialog slides up, pausing the background animation.
 
 ## Patterns to study
 
@@ -29,11 +29,11 @@ Button (4) · Onboarding (4) · Text (4) · Fade (3) · Setup (3) · Slide (3) �
 
 This interaction demonstrates a notification permission prompt that visually previews incoming alerts. Upon opening, a green notification badge pops onto the title. Subsequently, four notification cards slide up and fade in one by one, pushing the previous cards upward with a subtle springy bounce. This staggered sequence simulates real-time activity to encourage the user to enable notifications.
 
-### [Rating Histogram Scrub Interaction](../../snippets/074/DESIGN.md)
+### [Marathon Ratings Hold Swipe Interaction](../../shots/0668/DESIGN.md)
 
-[<img src="../../../library/by-app/Marathon/snippets/074-rating-histogram-scrub-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Marathon/snippets/074-rating-histogram-scrub-interaction/video.mp4)
+[<img src="../../../library/by-app/Marathon/shots/0668-marathon-ratings-hold-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Marathon/shots/0668-marathon-ratings-hold-swipe-interaction/video.mp4)
 
-A small ratings summary sits on a soft grey page: a 4.7 average with five green stars beside a row of ten rounded green columns, tallest on the right. Pressing the chart keeps the touched column bright and fades the rest, and the average rolls into that column&#x27;s number of reviews while the stars fill to match its half star rating. Sliding along moves the highlight column by column. Letting go brings back the average and the full colour. Press the chart and slide across the columns, then let go.
+In the Marathon app, users can scrub horizontally across the ratings bar chart to view the exact number of reviews for each star rating. As the finger drags over a bar, the corresponding bar highlights in a vibrant green while the others dim. The text dynamically updates from the overall average rating (e.g., &#x27;4.7 stars&#x27;) to the specific count (e.g., &#x27;191 reviews&#x27;) with a smooth crossfade and layout transition. Upon releasing, the chart smoothly animates back to its default state, and the text reverts to the overall star rating.
 
 ### [Marathon Show Thumbnail Scroll Stretch Interaction](../../shots/0663/DESIGN.md)
 
@@ -43,7 +43,7 @@ When pulling down at the top of the show detail page, the header banner image sc
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#121414` `#EBEBEB` `#E9E9EC` `#ACD4C4` `#B5B9BB` `#A0A3A8`. Median sampled brightness is 50/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#121414` `#EBEBEB` `#B5B9BB` `#A0A3A8` `#E8E8E8` `#121917`. Median sampled brightness is 50/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -59,4 +59,3 @@ Frequently sampled colors across the clips include `#121414` `#EBEBEB` `#E9E9EC`
 - [Shots 0664 · Marathon Splash to Sign In Sheet](../../shots/0664/DESIGN.md) · [Video](../../../library/by-app/Marathon/shots/0664-marathon-splash-to-sign-in-sheet/video.mp4)
 - [Shots 0663 · Marathon Show Thumbnail Scroll Stretch Interaction](../../shots/0663/DESIGN.md) · [Video](../../../library/by-app/Marathon/shots/0663-marathon-show-thumbnail-scroll-stretch-interaction/video.mp4)
 - [Shots 0662 · Marathon Turn on Notifications Pop Up Interaction](../../shots/0662/DESIGN.md) · [Video](../../../library/by-app/Marathon/shots/0662-marathon-turn-on-notifications-pop-up-interaction/video.mp4)
-- [Snippets 074 · Rating Histogram Scrub Interaction](../../snippets/074/DESIGN.md) · [Video](../../../library/by-app/Marathon/snippets/074-rating-histogram-scrub-interaction/video.mp4)

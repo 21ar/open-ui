@@ -10,9 +10,9 @@ Mirror brings personality and astrology types into a single dashboard for anyone
 
 ## Interaction vocabulary
 
-6 distinct recordings · median clip length 7.96 s
+5 distinct recordings · median clip length 8.57 s
 
-Idle Animation (6) · Fade (4) · Button (3) · Loading (3) · Color (2) · Intro (2) · Invite (2) · Onboarding (2) · Particles (2) · Pulse (2)
+Idle Animation (5) · Button (3) · Fade (3) · Color (2) · Intro (2) · Invite (2) · Loading (2) · Onboarding (2) · Particles (2) · Video (2)
 
 ## Input and response
 
@@ -40,7 +40,7 @@ An idle animation applied to the background of an &#x27;Invite Friends&#x27; but
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#171717` `#000000` `#1A1818` `#181818` `#6D6D6D` `#191919`. Median sampled brightness is 41/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#171717` `#000000` `#1A1818` `#6D6D6D` `#2F2F2F` `#121112`. Median sampled brightness is 41/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -55,4 +55,3 @@ Frequently sampled colors across the clips include `#171717` `#000000` `#1A1818`
 - [Shots 1745 · Mirror Circle Pulse Loading Animation](../../shots/1745/DESIGN.md) · [Video](../../../library/by-app/Mirror/shots/1745-mirror-circle-pulse-loading-animation/video.mp4)
 - [Shots 1744 · Mirror Invite Friends Button Gradient Background Animation](../../shots/1744/DESIGN.md) · [Video](../../../library/by-app/Mirror/shots/1744-mirror-invite-friends-button-gradient-background-animation/video.mp4)
 - [Shots 1742 · Mirror Invite Friends Sheet Gradient Background Animation](../../shots/1742/DESIGN.md) · [Video](../../../library/by-app/Mirror/shots/1742-mirror-invite-friends-sheet-gradient-background-animation/video.mp4)
-- [Snippets 043 · Ring Pulse Loading Animation](../../snippets/043/DESIGN.md) · [Video](../../../library/by-app/Mirror/snippets/043-ring-pulse-loading-animation/video.mp4)

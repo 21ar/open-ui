@@ -10,16 +10,15 @@ Methods connects people to paid content opportunities from growing companies. It
 
 ## Interaction vocabulary
 
-7 distinct recordings · median clip length 8.40 s
+5 distinct recordings · median clip length 8.58 s
 
-Grow (7) · Onboarding (7) · Spring Physics (7) · Bounce (3) · Button (3) · Card (3) · Drag (3) · Goal (3) · Reveal (3) · Scrub (3)
+Grow (5) · Onboarding (5) · Spring Physics (5) · Bounce (2) · Button (2) · Card (2) · Drag (2) · Fade (2) · Goal (2) · Graph (2)
 
 ## Input and response
 
-- [Snippets 097](../../snippets/097/DESIGN.md) · Tap anywhere to play it again.
-- [Snippets 132](../../snippets/132/DESIGN.md) · Dragging left drops the count one tall mark at a time, and the dot follows with a short springy glide.
 - [Shots 1756](../../shots/1756/DESIGN.md) · In this onboarding screen, dragging the slider thumb across the custom tick-mark track dynamically updates both the central goal text and the primary action button&#x27;s label.
 - [Shots 1758](../../shots/1758/DESIGN.md) · As the user drags the purple slider thumb, the dollar amount text updates instantly to reflect the current value.
+- [Shots 1765](../../shots/1765/DESIGN.md) · This staggered reveal simulates real-time earnings activity to build excitement and reinforce the user&#x27;s financial goal.
 
 ## Patterns to study
 
@@ -29,21 +28,21 @@ Grow (7) · Onboarding (7) · Spring Physics (7) · Bounce (3) · Button (3) · 
 
 During the onboarding flow, a series of video cards automatically carousel from right to left. Shortly after each card settles, two stat badges representing payouts and views pop out from behind the card with a lively spring animation. The left badge appears first, followed closely by the right badge in a subtle staggered sequence. The badges scale and slide outwards, overshooting their final positions before settling, creating a playful and rewarding feel.
 
-### [Goal Count Ruler Slider](../../snippets/132/DESIGN.md)
+### [Methods Posts Slider Interaction](../../shots/1756/DESIGN.md)
 
-[<img src="../../../library/by-app/Methods/snippets/132-goal-count-ruler-slider-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Methods/snippets/132-goal-count-ruler-slider-interaction/video.mp4)
+[<img src="../../../library/by-app/Methods/shots/1756-methods-posts-slider-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Methods/shots/1756-methods-posts-slider-interaction/video.mp4)
 
-A large 12+ posts count sits above a ruler of tall and short marks, all pink but the last two short ticks. A glowing pink dot rests under the last tall mark. Dragging left drops the count one tall mark at a time, and the dot follows with a short springy glide. The marks left behind fade to gray in groups of three, and at the first mark the label reads 1 post. Dragging back to the right fills the marks with pink again. Drag left or right along the ruler to change the count.
+In this onboarding screen, dragging the slider thumb across the custom tick-mark track dynamically updates both the central goal text and the primary action button&#x27;s label. As the user scrubs, the numbers scale and spring into place, providing tactile feedback. The button text seamlessly morphs to reflect the selected commitment, creating a cohesive and interactive goal-setting experience.
 
-### [Notification Stack Pop Animation](../../snippets/097/DESIGN.md)
+### [Methods Payout Slider Interaction](../../shots/1758/DESIGN.md)
 
-[<img src="../../../library/by-app/Methods/snippets/097-notification-stack-pop-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Methods/snippets/097-notification-stack-pop-animation/video.mp4)
+[<img src="../../../library/by-app/Methods/shots/1758-methods-payout-slider-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Methods/shots/1758-methods-payout-slider-interaction/video.mp4)
 
-Three white notification cards stack in the middle of a clean white page, each with a small purple ring icon, a payout message, the amount credited and a faint time in the corner. A quarter of a second in, the first card grows out of a tiny point at its centre as it fades in. It swells just past its full size and then eases back into place. The second and third cards follow a third of a second apart, so the stack fills from top to bottom in a quick rhythm. Tap anywhere to play it again.
+This interaction features a custom slider used during onboarding to set a desired monthly payout. As the user drags the purple slider thumb, the dollar amount text updates instantly to reflect the current value. Simultaneously, a vertical bar graph above the slider track dynamically scales and colors in real-time, creating a fluid wave-like curve that visualizes the payout distribution. The motion is highly responsive, utilizing subtle spring physics that make the dragging experience feel tactile and engaging.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#FBFBFB` `#FCFCFC` `#FBF9FB` `#FAF9FA` `#F0EEF0`. Median sampled brightness is 239/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFDFD` `#F0EEF0` `#B97DB4` `#F1EFF1` `#DACCD9` `#D8CBD7`. Median sampled brightness is 238/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -58,5 +57,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FBFBFB` `#FCFCFC`
 - [Shots 1762 · Methods Intro Image Stats Pop Animation](../../shots/1762/DESIGN.md) · [Video](../../../library/by-app/Methods/shots/1762-methods-intro-image-stats-pop-animation/video.mp4)
 - [Shots 1758 · Methods Payout Slider Interaction](../../shots/1758/DESIGN.md) · [Video](../../../library/by-app/Methods/shots/1758-methods-payout-slider-interaction/video.mp4)
 - [Shots 1756 · Methods Posts Slider Interaction](../../shots/1756/DESIGN.md) · [Video](../../../library/by-app/Methods/shots/1756-methods-posts-slider-interaction/video.mp4)
-- [Snippets 132 · Goal Count Ruler Slider](../../snippets/132/DESIGN.md) · [Video](../../../library/by-app/Methods/snippets/132-goal-count-ruler-slider-interaction/video.mp4)
-- [Snippets 097 · Notification Stack Pop Animation](../../snippets/097/DESIGN.md) · [Video](../../../library/by-app/Methods/snippets/097-notification-stack-pop-animation/video.mp4)

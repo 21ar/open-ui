@@ -10,16 +10,16 @@ Unwind is a mindful breathing companion by Mystical Bits for users who want to m
 
 ## Interaction vocabulary
 
-11 distinct recordings · median clip length 5.62 s
+10 distinct recordings · median clip length 5.49 s
 
-Illustration (11) · Idle Animation (9) · Pulse (9) · Sequence (9) · Grow (7) · Shrink (6) · Fade (5) · Spin (4) · Slide (3) · Timer (3)
+Illustration (10) · Idle Animation (8) · Pulse (8) · Sequence (8) · Grow (6) · Fade (5) · Shrink (5) · Spin (4) · Slide (3) · Timer (3)
 
 ## Input and response
 
-- [Snippets 104](../../snippets/104/DESIGN.md) · It plays on its own, and a tap anywhere starts the breath again.
 - [Shots 0087](../../shots/0087/DESIGN.md) · A text carousel at the top smoothly slides and fades to highlight the current phase (Breathe in, Hold, Breathe out).
 - [Shots 0093](../../shots/0093/DESIGN.md) · This subtle motion creates a calming, atmospheric backdrop for the breathing exercise card, enhancing the app&#x27;s relaxing theme without distracting the user.
 - [Shots 0864](../../shots/0864/DESIGN.md) · During the contraction phase, the dots scale down and pull back toward the center.
+- [Shots 0865](../../shots/0865/DESIGN.md) · The transition is incredibly fluid, using an ease-in-out curve to mimic natural breathing patterns, creating a calming and immersive user experience.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ The interface features a stylized landscape with a sailboat floating on water ag
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDC851` `#FDCC5F` `#FDCC58` `#FDCD61` `#FDCB54` `#000001`. Median sampled brightness is 158/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDC851` `#FDCC5F` `#FDCD61` `#000001` `#11162C` `#020002`. Median sampled brightness is 158/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -63,4 +63,3 @@ Frequently sampled colors across the clips include `#FDC851` `#FDCC5F` `#FDCC58`
 - [Shots 0093 · Unwind Rain Drops Effect](../../shots/0093/DESIGN.md) · [Video](../../../library/by-app/Unwind/shots/0093-unwind-rain-drops-effect/video.mp4)
 - [Shots 0091 · Unwind Splash](../../shots/0091/DESIGN.md) · [Video](../../../library/by-app/Unwind/shots/0091-unwind-splash/video.mp4)
 - [Shots 0087 · Unwind Breath In Out Interaction](../../shots/0087/DESIGN.md) · [Video](../../../library/by-app/Unwind/shots/0087-unwind-breath-in-out-interaction/video.mp4)
-- [Snippets 104 · Breathing Circles Grow Shrink Animation](../../snippets/104/DESIGN.md) · [Video](../../../library/by-app/Unwind/snippets/104-breathing-circles-grow-shrink-animation/video.mp4)

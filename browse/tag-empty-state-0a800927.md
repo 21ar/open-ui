@@ -72,4 +72,3 @@
 - Shots · [Fold Empty State](shots-38.md#entry-0034)
 - Shots · [Five Cents Pull to Add Interaction](shots.md#entry-0027)
 - Shots · [Bevel Energy Bank Indicator](shots-29.md#entry-0012)
-- Storyboards · [Pico Cam Pull Down Notch Camera Interaction](storyboards-3.md#entry-052)

@@ -10,16 +10,16 @@ Smallcase is an investment app offering model portfolios built around specific t
 
 ## Interaction vocabulary
 
-11 distinct recordings · median clip length 7.32 s
+8 distinct recordings · median clip length 5.88 s
 
-Text (7) · Fade (5) · Icon (5) · Idle Animation (5) · Badge (4) · Glow (4) · Loading (4) · Morph (4) · Progress (4) · 3D (3)
+Text (5) · Fade (4) · Idle Animation (4) · 3D (3) · Glow (3) · Icon (3) · Loading (3) · Morph (3) · Progress (3) · Badge (2)
 
 ## Input and response
 
-- [Snippets 077](../../snippets/077/DESIGN.md) · Watch the seal appear; it plays again on its own, or tap to replay it.
-- [Snippets 151](../../snippets/151/DESIGN.md) · The gauge holds there for a couple of seconds and then plays again.
 - [Shots 0602](../../shots/0602/DESIGN.md) · Upon loading the investment score screen, the circular gauge animates to reflect the user&#x27;s score.
 - [Shots 0672](../../shots/0672/DESIGN.md) · This idle animation adds a premium, polished feel to the onboarding or informational screen without distracting the user.
+- [Shots 1199](../../shots/1199/DESIGN.md) · A soft, radial blue glow pulses gently behind the button, creating depth and drawing the user&#x27;s eye to the primary action without being overly distracting.
+- [Shots 1240](../../shots/1240/DESIGN.md) · Below this loop, contextual tips and trivia crossfade smoothly, keeping the user engaged while the app processes information in the background.
 
 ## Patterns to study
 
@@ -29,21 +29,21 @@ Text (7) · Fade (5) · Icon (5) · Idle Animation (5) · Badge (4) · Glow (4) 
 
 This onboarding completion animation begins with placeholder text centered inside faint concentric circles. The text fades out and slides downward, making way for a vibrant blue checkmark badge that scales up with a subtle springy overshoot. Immediately following the badge&#x27;s arrival, the final success messaging (&#x27;You are all set / Welcome to Wealth Office&#x27;) fades in and slides up from the bottom, creating a clear, satisfying, and structured sequence of completion.
 
-### [Sparkle Badge Turn Glow Animation](../../snippets/045/DESIGN.md)
+### [Smallcase Wealth Office AI Chat Icon Animation](../../shots/1883/DESIGN.md)
 
-[<img src="../../../library/by-app/Smallcase/snippets/045-sparkle-badge-turn-glow-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Smallcase/snippets/045-sparkle-badge-turn-glow-animation/video.mp4)
+[<img src="../../../library/by-app/Smallcase/shots/1883-smallcase-wealth-office-ai-chat-icon-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Smallcase/shots/1883-smallcase-wealth-office-ai-chat-icon-animation/video.mp4)
 
-A rounded blue hexagon sits on a faint field of dots, with a small Beta tag under it. Cyan light slides across its face while the white star in the middle glows brighter and dimmer. Near the end of each cycle the star winds back a touch, spins a quarter turn and settles with a tiny wobble. Watch the star glow and turn; it loops every five seconds.
+The AI assistant logo, a blue diamond with a central four-pointed star and a &#x27;BETA&#x27; tag, features a continuous ambient pulse. The central star gently scales up and down while the surrounding soft blue glow expands and contracts, creating a breathing effect that signals the assistant is active and ready to interact.
 
-### [Score Gauge Needle Sweep Count Animation](../../snippets/151/DESIGN.md)
+### [Smallcase Investment Score Meter](../../shots/0074/DESIGN.md)
 
-[<img src="../../../library/by-app/Smallcase/snippets/151-score-gauge-needle-sweep-count-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Smallcase/snippets/151-score-gauge-needle-sweep-count-animation/video.mp4)
+[<img src="../../../library/by-app/Smallcase/shots/0074-smallcase-investment-score-meter/image-0.png" width="184" alt="Reference">](../../../library/by-app/Smallcase/shots/0074-smallcase-investment-score-meter/video.mp4)
 
-A round gauge sits on a pale screen with a light green track, small ticks around its edge and 100 and 900 at the bottom corners. A green wedge and a dark needle start near the low end and sweep clockwise, quick at first and then slowing right down. The number in the white centre disc counts up with them and lands on 667. The gauge holds there for a couple of seconds and then plays again. It plays on its own; tap anywhere to start it again.
+Upon loading or triggering the investment score screen, the semi-circular gauge meter animates to reflect a new score. The colored arc draws itself forward from the initial score of 247 to the new score of 660, transitioning through yellow into the green zone. Simultaneously, the central text counter rapidly increments from 247 to 660, creating a synchronized and satisfying visual representation of financial progress.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#FCFAFD` `#FBFAFD` `#FBFBFD` `#F9F6FB`. Median sampled brightness is 233/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#FBFAFD` `#FCF9FD` `#F1FDE8` `#92A68B`. Median sampled brightness is 233/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -61,7 +61,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#FCFAFD`
 - [Shots 0672 · Smallcase Interest Rate Illustration Shimmer Animation](../../shots/0672/DESIGN.md) · [Video](../../../library/by-app/Smallcase/shots/0672-smallcase-interest-rate-illustration-shimmer-animation/video.mp4)
 - [Shots 0602 · Smallcase Investment Score Meter Animation](../../shots/0602/DESIGN.md) · [Video](../../../library/by-app/Smallcase/shots/0602-smallcase-investment-score-meter-animation/video.mp4)
 - [Shots 0074 · Smallcase Investment Score Meter](../../shots/0074/DESIGN.md) · [Video](../../../library/by-app/Smallcase/shots/0074-smallcase-investment-score-meter/video.mp4)
-- [Snippets 151 · Score Gauge Needle Sweep Count Animation](../../snippets/151/DESIGN.md) · [Video](../../../library/by-app/Smallcase/snippets/151-score-gauge-needle-sweep-count-animation/video.mp4)
-- [Snippets 077 · Success Seal Check Shine Animation](../../snippets/077/DESIGN.md) · [Video](../../../library/by-app/Smallcase/snippets/077-success-seal-check-shine-animation/video.mp4)
-- [Snippets 045 · Sparkle Badge Turn Glow Animation](../../snippets/045/DESIGN.md) · [Video](../../../library/by-app/Smallcase/snippets/045-sparkle-badge-turn-glow-animation/video.mp4)
-- [Storyboards 056 · Smallcase Wealth Office Setup Check Animation](../../storyboards/056/DESIGN.md) · [Video](../../../library/by-app/Smallcase/shots/1870-smallcase-wealth-office-setup-check-animation/video.mp4)

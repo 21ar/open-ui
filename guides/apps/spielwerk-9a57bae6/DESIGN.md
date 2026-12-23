@@ -43,7 +43,7 @@ On a dark notification permission onboarding screen, three outline icons represe
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#F4F2F5` `#000001` `#1E1B1F` `#1F1C20` `#040204` `#020002`. Median sampled brightness is 61/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#F4F2F5` `#000001` `#1E1B1F` `#1F1C20` `#020002` `#040204`. Median sampled brightness is 61/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -59,4 +59,3 @@ Frequently sampled colors across the clips include `#F4F2F5` `#000001` `#1E1B1F`
 - [Shots 1483 · Spielwerk Remix Game Sheet 3D Card Shimmer Animation](../../shots/1483/DESIGN.md) · [Video](../../../library/by-app/Spielwerk/shots/1483-spielwerk-remix-game-sheet-3d-card-shimmer-animation/video.mp4)
 - [Shots 1481 · Spielwerk Swipe to Play Games Interaction](../../shots/1481/DESIGN.md) · [Video](../../../library/by-app/Spielwerk/shots/1481-spielwerk-swipe-to-play-games-interaction/video.mp4)
 - [Shots 1478 · Spielwerk Game Template Gallery](../../shots/1478/DESIGN.md) · [Video](../../../library/by-app/Spielwerk/shots/1478-spielwerk-game-template-gallery/video.mp4)
-- [Storyboards 051 · Spielwerk Remix Game Sheet 3D Card Shimmer Animation](../../storyboards/051/DESIGN.md) · [Video](../../../library/by-app/Spielwerk/shots/1483-spielwerk-remix-game-sheet-3d-card-shimmer-animation/video.mp4)

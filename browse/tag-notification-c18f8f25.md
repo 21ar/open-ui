@@ -15,5 +15,3 @@
 - Shots · [Substack Enable Notification Video in Sheet](shots-26.md#entry-1454)
 - Shots · [Duolingo Pricing and Notification Page Animation](shots-27.md#entry-1426)
 - Shots · [Sudoku Daily Reminder Time Picker Interaction](shots-72.md#entry-1221)
-- Snippets · [Copy Link Toast Bounce Interaction](snippets-4.md#entry-078)
-- Snippets · [Checkbox Rows Square Pulse Interaction](snippets-6.md#entry-039)

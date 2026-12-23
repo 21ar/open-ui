@@ -78,8 +78,3 @@
 - Shots · [Sunlitt Scroll Time Tooltip](shots-2.md#entry-0123)
 - Shots · [Sunlitt Gyroscope Sun Position Onboarding](shots-39.md#entry-0122)
 - Shots · [Jupiter Splash](shots-90.md#entry-0060)
-- Storyboards · [Grok Connect Tools Logo Carousel Spin Animation](storyboards-3.md#entry-053)
-- Storyboards · [Honk Today&#x27;s Top Picks Sheet Icons Orbit Spin Animation](storyboards-2.md#entry-033)
-- Storyboards · [Shop Get Started Intro](storyboards-2.md#entry-030)
-- Storyboards · [Fitness Wrapped Into Circle Icon Formation Animation](storyboards-2.md#entry-028)
-- Storyboards · [BlueNote Pro Icon Galaxy Animation in Sheet](storyboards.md#entry-021)

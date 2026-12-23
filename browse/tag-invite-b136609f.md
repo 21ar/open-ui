@@ -32,5 +32,3 @@
 - Shots · [Spoil Me Invite Accept and Birthday](shots-43.md#entry-0229)
 - Shots · [Waterllama Invite Friends Sheet](shots-4.md#entry-0172)
 - Shots · [Luma Create Event Random Theme](shots-91.md#entry-0117)
-- Snippets · [Invite Ticket 3D Spin](snippets.md#entry-161)
-- Snippets · [Code Tiles Copied Letter Pop Interaction](snippets-5.md#entry-073)

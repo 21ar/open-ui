@@ -10,16 +10,16 @@ Elevate offers daily mental workouts and mini-games to help users practice math,
 
 ## Interaction vocabulary
 
-11 distinct recordings · median clip length 6.84 s
+10 distinct recordings · median clip length 7.13 s
 
-Gamification (11) · Fade (9) · Grow (9) · Color (8) · Shrink (8) · Tap (8) · Text (8) · Button (7) · Pulse (7) · Reward (7)
+Gamification (10) · Fade (8) · Grow (8) · Button (7) · Color (7) · Sequence (7) · Shrink (7) · Tap (7) · Text (7) · Pulse (6)
 
 ## Input and response
 
-- [Snippets 120](../../snippets/120/DESIGN.md) · Tapping SUBMIT swells the number into a mint circle while thin rings drift outward and fade.
 - [Shots 0358](../../shots/0358/DESIGN.md) · Upon tapping a workout card, the card morphs and expands to occupy the entire screen.
 - [Shots 0360](../../shots/0360/DESIGN.md) · Upon tapping submit on a correct answer, the input field flashes green before expanding into a full-screen green success state featuring a pulsing checkmark.
 - [Shots 0361](../../shots/0361/DESIGN.md) · Upon tapping the &#x27;Tell Me More&#x27; button, the dark purple game screen is replaced as a light grey full-screen chat interface expands to fill the viewport.
+- [Shots 0411](../../shots/0411/DESIGN.md) · In this vocabulary workout, players select answers by pulling down on elastic strings connected to three choices: wait, assign, and abandon.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ Upon tapping the &#x27;Tell Me More&#x27; button, the dark purple game screen is
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#E6DDE2` `#371737` `#01ABD2` `#73153C` `#69153D`. Median sampled brightness is 62/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#E6DDE2` `#371737` `#7B2245` `#652244` `#311431`. Median sampled brightness is 63/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -63,5 +63,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#E6DDE2` `#371737`
 - [Shots 0360 · Elevate Correct Animation](../../shots/0360/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0360-elevate-correct-animation/video.mp4)
 - [Shots 0359 · Elevate Math Workout Input](../../shots/0359/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0359-elevate-math-workout-input/video.mp4)
 - [Shots 0358 · Elevate Workout Detail Morph](../../shots/0358/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0358-elevate-workout-detail-morph/video.mp4)
-- [Snippets 120 · Percent Answer Badge Rings Keypad](../../snippets/120/DESIGN.md) · [Video](../../../library/by-app/Elevate/snippets/120-percent-answer-badge-rings-keypad-interaction/video.mp4)
-- [Storyboards 006 · Elevate Solved Tick Animation](../../storyboards/006/DESIGN.md) · [Video](../../../library/by-app/Elevate/shots/0410-elevate-solved-tick-animation/video.mp4)

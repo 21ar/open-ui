@@ -55,4 +55,3 @@ Frequently sampled colors across the clips include `#F2F2F3` `#000000` `#F2F3F3`
 - [Shots 1729 · Apple App Store Awards 2025 Video Animation](../../shots/1729/DESIGN.md) · [Video](../../../library/by-app/App%20Store/shots/1729-apple-app-store-awards-2025-video-animation/video.mp4)
 - [Shots 0331 · Apple App Store Featured Card Morph](../../shots/0331/DESIGN.md) · [Video](../../../library/by-app/App%20Store/shots/0331-apple-app-store-featured-card-morph/video.mp4)
 - [Shots 0296 · Apple App Store Arcade Previews](../../shots/0296/DESIGN.md) · [Video](../../../library/by-app/App%20Store/shots/0296-apple-app-store-arcade-previews/video.mp4)
-- [Storyboards 018 · Apple App Store Featured Card Morph](../../storyboards/018/DESIGN.md) · [Video](../../../library/by-app/App%20Store/shots/0331-apple-app-store-featured-card-morph/video.mp4)

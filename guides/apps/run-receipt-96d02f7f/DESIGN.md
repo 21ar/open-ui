@@ -57,4 +57,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FCFCFC` `#ECECEC`
 - [Shots 2001 · Run Receipt Connect Data Interaction](../../shots/2001/DESIGN.md) · [Video](../../../library/by-app/Run%20Receipt/shots/2001-run-receipt-connect-data-interaction/video.mp4)
 - [Shots 2000 · Run Receipt Image Pixel Effect Interaction](../../shots/2000/DESIGN.md) · [Video](../../../library/by-app/Run%20Receipt/shots/2000-run-receipt-image-pixel-effect-interaction/video.mp4)
 - [Shots 1968 · Run Receipt Scroll Animation](../../shots/1968/DESIGN.md) · [Video](../../../library/by-app/Run%20Receipt/shots/1968-run-receipt-scroll-animation/video.mp4)
-- [Storyboards 055 · Run Receipt Scroll Animation](../../storyboards/055/DESIGN.md) · [Video](../../../library/by-app/Run%20Receipt/shots/1968-run-receipt-scroll-animation/video.mp4)

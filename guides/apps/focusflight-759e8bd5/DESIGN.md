@@ -16,9 +16,9 @@ Map (5) · Slide (5) · Button (4) · Fade (4) · Reveal (4) · Sequence (4) · 
 
 ## Input and response
 
-- [Shots 1799](../../shots/1799/DESIGN.md) · Dragging or scrolling the card upwards smoothly expands it into a full boarding pass bottom sheet.
 - [Shots 1555](../../shots/1555/DESIGN.md) · When a user taps the primary action button, the current text content scales down and fades out, appearing to recede into the background.
 - [Shots 1705](../../shots/1705/DESIGN.md) · Horizontal drag interaction on a time duration ruler slider that dynamically expands a radar distance overlay on a satellite map.
+- [Shots 1799](../../shots/1799/DESIGN.md) · Dragging or scrolling the card upwards smoothly expands it into a full boarding pass bottom sheet.
 
 ## Patterns to study
 
@@ -57,4 +57,3 @@ Frequently sampled colors across the clips include `#000001` `#000000` `#141717`
 - [Shots 1689 · FocusFlight Animated Text and Video Background Onboarding](../../shots/1689/DESIGN.md) · [Video](../../../library/by-app/FocusFlight/shots/1689-focusflight-animated-text-and-video-background-onboarding/video.mp4)
 - [Shots 1569 · FocusFlight Get Started Map Zoom In Animation](../../shots/1569/DESIGN.md) · [Video](../../../library/by-app/FocusFlight/shots/1569-focusflight-get-started-map-zoom-in-animation/video.mp4)
 - [Shots 1555 · FocusFlight Onboarding Sequence Scale Back Interaction](../../shots/1555/DESIGN.md) · [Video](../../../library/by-app/FocusFlight/shots/1555-focusflight-onboarding-sequence-scale-back-interaction/video.mp4)
-- [Storyboards 060 · FocusFlight Boarding Pass Check in Scroll Interaction](../../storyboards/060/DESIGN.md) · [Video](../../../library/by-app/FocusFlight/shots/1799-focusflight-boarding-pass-check-in-scroll-interaction/video.mp4)

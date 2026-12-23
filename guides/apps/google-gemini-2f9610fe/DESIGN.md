@@ -10,13 +10,12 @@ Google Gemini is an AI assistant app for users to write code, analyze data, and 
 
 ## Interaction vocabulary
 
-7 distinct recordings · median clip length 8.22 s
+6 distinct recordings · median clip length 7.39 s
 
-AI (7) · Fade (7) · Google (7) · Assistant (6) · Color (5) · Glow (5) · Icon (4) · Button (3) · Chat (3) · Idle Animation (3)
+AI (6) · Fade (6) · Google (6) · Assistant (5) · Color (4) · Glow (4) · Icon (4) · Button (3) · Sequence (3) · Text (3)
 
 ## Input and response
 
-- [Snippets 095](../../snippets/095/DESIGN.md) · Tap anywhere to restart the pulse.
 - [Shots 0760](../../shots/0760/DESIGN.md) · Upon acceptance, the user enters a voice picker interface.
 - [Shots 0771](../../shots/0771/DESIGN.md) · Simultaneously, the UI controls (Hold and End buttons) and a top informational banner fade into place, establishing a clean, futuristic voice interface.
 - [Shots 1973](../../shots/1973/DESIGN.md) · When the user taps the input field, the keyboard slides up from the bottom, and the input bar moves upward to rest on top of it.
@@ -43,7 +42,7 @@ Upon launching the app, a single geometric icon undergoes a continuous morphing 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#131114` `#000000` `#E8EEF3` `#9B999D` `#EBF0FA` `#121214`. Median sampled brightness is 32/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#131114` `#000000` `#E8EEF3` `#9B999D` `#EBF0FA` `#121214`. Median sampled brightness is 33/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -59,4 +58,3 @@ Frequently sampled colors across the clips include `#131114` `#000000` `#E8EEF3`
 - [Shots 1416 · Google Gemini Share Camera Screen Feature Popup Animation](../../shots/1416/DESIGN.md) · [Video](../../../library/by-app/Google%20Gemini/shots/1416-google-gemini-share-camera-screen-feature-popup-animation/video.mp4)
 - [Shots 0771 · Google Gemini Logo Drop Animation](../../shots/0771/DESIGN.md) · [Video](../../../library/by-app/Google%20Gemini/shots/0771-google-gemini-logo-drop-animation/video.mp4)
 - [Shots 0760 · Google Gemini Voice Picker Interaction](../../shots/0760/DESIGN.md) · [Video](../../../library/by-app/Google%20Gemini/shots/0760-google-gemini-voice-picker-interaction/video.mp4)
-- [Snippets 095 · Input Bar Gradient Light Pulse Animation](../../snippets/095/DESIGN.md) · [Video](../../../library/by-app/Google%20Gemini/snippets/095-input-bar-gradient-light-pulse-animation/video.mp4)

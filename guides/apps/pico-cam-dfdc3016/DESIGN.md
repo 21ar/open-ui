@@ -16,8 +16,8 @@ Card (2) · Reveal (2) · Skeuomorphic (2) · Slide (2) · Bounce (1) · Button 
 
 ## Input and response
 
-- [Shots 2010](../../shots/2010/DESIGN.md) · In Pico Cam, dragging down or tapping the top header expands a skeuomorphic retro camera interface from the notch area.
 - [Shots 2007](../../shots/2007/DESIGN.md) · A newly captured polaroid develops in center screen while an illustrated hand wiggles side-to-side, prompting the user to shake the device.
+- [Shots 2010](../../shots/2010/DESIGN.md) · In Pico Cam, dragging down or tapping the top header expands a skeuomorphic retro camera interface from the notch area.
 
 ## Patterns to study
 
@@ -35,7 +35,7 @@ In Pico Cam, dragging down or tapping the top header expands a skeuomorphic retr
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#1A1318` `#2C1C26` `#D1D0D3` `#1A151A` `#D13330` `#39161D`. Median sampled brightness is 83/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#1A1318` `#2C1C26` `#D1D0D3` `#1A151A` `#EFEEEF` `#B0AFB1`. Median sampled brightness is 83/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -47,4 +47,3 @@ Frequently sampled colors across the clips include `#1A1318` `#2C1C26` `#D1D0D3`
 
 - [Shots 2010 · Pico Cam Pull Down Notch Camera Interaction](../../shots/2010/DESIGN.md) · [Video](../../../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/video.mp4)
 - [Shots 2007 · Pico Cam Shake and Swipe Coach Mark Animation](../../shots/2007/DESIGN.md) · [Video](../../../library/by-app/Pico%20Cam/shots/2007-pico-cam-shake-and-swipe-coach-mark-animation/video.mp4)
-- [Storyboards 052 · Pico Cam Pull Down Notch Camera Interaction](../../storyboards/052/DESIGN.md) · [Video](../../../library/by-app/Pico%20Cam/shots/2010-pico-cam-pull-down-notch-camera-interaction/video.mp4)

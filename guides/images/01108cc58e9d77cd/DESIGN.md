@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 1010 · Not Boring Habits Long Press Mark Habit Interaction](../../shots/1010/DESIGN.md)
-- Poster · [Storyboards 037 · Not Boring Habits Long Press Mark Habit Interaction](../../storyboards/037/DESIGN.md)
 
 When the user long-presses the central habit button, a segmented radial progress ring draws and rotates around it. Upon completion, a bold, full-screen geometric explosion bursts outward in vibrant colors. This energetic transition settles into a metallic 3D checkmark button that bounces into place with subtle particle sparks, while the calendar streak at the bottom simultaneously updates with a checked state.
 

@@ -10,16 +10,16 @@ Opal helps users manage screen time, block distracting apps, and build better da
 
 ## Interaction vocabulary
 
-15 distinct recordings · median clip length 4.42 s
+13 distinct recordings · median clip length 4.00 s
 
-Fade (9) · Glow (9) · Reveal (7) · Success State (7) · Text (7) · 3D (6) · Button (6) · Gamification (6) · Morph (6) · Reward (6)
+Fade (8) · Glow (8) · 3D (6) · Gamification (6) · Button (5) · Idle Animation (5) · Morph (5) · Reveal (5) · Reward (5) · Success State (5)
 
 ## Input and response
 
-- [Snippets 007](../../snippets/007/DESIGN.md) · The pill reads Hold to Commit.
-- [Snippets 073](../../snippets/073/DESIGN.md) · Tapping the code shrinks the tiles down and away, and six new tiles pop up one after another in a quick wave, each jumping a little high, tilting and settling, to spell COPIED.
 - [Shots 0585](../../shots/0585/DESIGN.md) · When the user taps the &#x27;Locked&#x27; button at the bottom of the screen, both the button itself and the central 3D gem illustration perform a rapid horizontal wiggle animation.
 - [Shots 0587](../../shots/0587/DESIGN.md) · Upon tapping, the rock dramatically cracks and shatters outward in a physics-based explosion, revealing a polished, glowing, multi-colored &#x27;Skilled Gem&#x27; inside.
+- [Shots 2034](../../shots/2034/DESIGN.md) · When quitting a focus session in Opal, a confirmation sheet asks the user if they want to leave early.
+- [Shots 2036](../../shots/2036/DESIGN.md) · In the Opal app screen, holding the bottom action button initiates a continuous progress fill across its background.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ This interaction demonstrates a negative state change in a gamification streak. 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#000000` `#141414` `#010101` `#000001` `#171717` `#060407`. Median sampled brightness is 22/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#000000` `#000001` `#060407` `#010002` `#101113` `#202525`. Median sampled brightness is 22/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -66,6 +66,3 @@ Frequently sampled colors across the clips include `#000000` `#141414` `#010101`
 - [Shots 0601 · Opal Splash](../../shots/0601/DESIGN.md) · [Video](../../../library/by-app/Opal/shots/0601-opal-splash/video.mp4)
 - [Shots 0587 · Opal Gem Unlocked Animation](../../shots/0587/DESIGN.md) · [Video](../../../library/by-app/Opal/shots/0587-opal-gem-unlocked-animation/video.mp4)
 - [Shots 0585 · Opal Gem Wiggle Interaction](../../shots/0585/DESIGN.md) · [Video](../../../library/by-app/Opal/shots/0585-opal-gem-wiggle-interaction/video.mp4)
-- [Snippets 073 · Code Tiles Copied Letter Pop Interaction](../../snippets/073/DESIGN.md) · [Video](../../../library/by-app/Opal/snippets/073-code-tiles-copied-letter-pop-interaction/video.mp4)
-- [Snippets 007 · Hold to Commit Button Interaction](../../snippets/007/DESIGN.md) · [Video](../../../library/by-app/Opal/snippets/007-hold-to-commit-button-interaction/video.mp4)
-- [Storyboards 010 · Opal Splash](../../storyboards/010/DESIGN.md) · [Video](../../../library/by-app/Opal/shots/0601-opal-splash/video.mp4)

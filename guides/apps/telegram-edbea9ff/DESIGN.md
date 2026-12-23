@@ -10,16 +10,16 @@ Telegram is an instant messaging app focused on speed, security, and cross-devic
 
 ## Interaction vocabulary
 
-16 distinct recordings · median clip length 5.76 s
+14 distinct recordings · median clip length 5.76 s
 
-Spring Physics (11) · Chat (10) · Icon (8) · Slide (8) · Tap (8) · Button (7) · Reveal (7) · Grow (6) · Illustration (6) · Menu (6)
+Spring Physics (9) · Chat (8) · Slide (7) · Icon (6) · Illustration (6) · Reveal (6) · Tap (6) · Button (5) · Grow (5) · Idle Animation (5)
 
 ## Input and response
 
-- [Snippets 005](../../snippets/005/DESIGN.md) · Below a chat message, tapping the round forward button brings up a dark toast reading Forward selected, just above the message bar.
-- [Snippets 075](../../snippets/075/DESIGN.md) · A dark rounded bar holds seven emoji and a small down arrow on a near black page.
 - [Shots 0075](../../shots/0075/DESIGN.md) · The animation sequence triggers automatically on load, guiding the user&#x27;s focus to the phone input field below.
 - [Shots 0291](../../shots/0291/DESIGN.md) · A long press on a message reveals the quick action menu and a single row of emoji reactions.
+- [Shots 0292](../../shots/0292/DESIGN.md) · When a user long-presses a chat message, the background dims and blurs while a context menu slides up from the bottom and a row of emoji reactions scales up above the message.
+- [Shots 0295](../../shots/0295/DESIGN.md) · Upon tapping &#x27;Copy Link&#x27; from the long-press context menu, the menu quickly dismisses while a dark toast notification slides up from the bottom of the screen.
 
 ## Patterns to study
 
@@ -29,11 +29,11 @@ Spring Physics (11) · Chat (10) · Icon (8) · Slide (8) · Tap (8) · Button (
 
 This feature-discovery sheet uses a simulated mobile interface to demonstrate real-time translation within a chat. The animation sequence shows a &#x27;Translate to English&#x27; bar appearing with a subtle shimmer effect, followed by the chat bubbles&#x27; text crossfading from the original language to English. The background features a soft, colorful gradient with floating multi-language greetings that move with a gentle parallax effect. A language selection menu also slides into view, demonstrating the UI&#x27;s flexibility. The entire interaction is designed to sell the Telegram Premium translation feature through a polished, automated walkthrough.
 
-### [Reaction Bar Expand Emoji Grid Interaction](../../snippets/075/DESIGN.md)
+### [Telegram Emoji Menu](../../shots/0291/DESIGN.md)
 
-[<img src="../../../library/by-app/Telegram/snippets/075-reaction-bar-expand-emoji-grid-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Telegram/snippets/075-reaction-bar-expand-emoji-grid-interaction/video.mp4)
+[<img src="../../../library/by-app/Telegram/shots/0291-telegram-emoji-menu/image-0.png" width="184" alt="Reference">](../../../library/by-app/Telegram/shots/0291-telegram-emoji-menu/video.mp4)
 
-A dark rounded bar holds seven emoji and a small down arrow on a near black page. Tapping the arrow grows the bar downward into a large panel while the seven emoji slide into the first row and dozens more spring in behind them, row by row, in a quick wave from the top right with a little bounce. Tapping an emoji or the page folds the panel back into the slim bar with the first seven in a line. Tap the arrow to open the grid, then tap an emoji to close it.
+This interaction showcases Telegram&#x27;s context menu and reaction system. A long press on a message reveals the quick action menu and a single row of emoji reactions. Tapping the expand icon at the end of the row triggers a playful, highly elastic transition where the single row morphs and expands into a comprehensive grid of emojis. The emojis scale up with a bouncy spring animation and a pronounced ripple-like stagger originating from the top-right, creating a delightful and responsive feel.
 
 ### [Telegram Clear Cache Animation](../../shots/0647/DESIGN.md)
 
@@ -43,7 +43,7 @@ This interaction showcases Telegram&#x27;s cache-clearing process. It begins wit
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#010002` `#FDFBFE` `#FCFCFC` `#ECECF2` `#252525`. Median sampled brightness is 117/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFDFD` `#010002` `#FDFBFE` `#FCFCFC` `#ECECF2` `#1A181B`. Median sampled brightness is 120/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -67,5 +67,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#010002` `#FDFBFE`
 - [Shots 0292 · Telegram Chat Emoji Reaction](../../shots/0292/DESIGN.md) · [Video](../../../library/by-app/Telegram/shots/0292-telegram-chat-emoji-reaction/video.mp4)
 - [Shots 0291 · Telegram Emoji Menu](../../shots/0291/DESIGN.md) · [Video](../../../library/by-app/Telegram/shots/0291-telegram-emoji-menu/video.mp4)
 - [Shots 0075 · Telegram Add Phone State](../../shots/0075/DESIGN.md) · [Video](../../../library/by-app/Telegram/shots/0075-telegram-add-phone-state/video.mp4)
-- [Snippets 075 · Reaction Bar Expand Emoji Grid Interaction](../../snippets/075/DESIGN.md) · [Video](../../../library/by-app/Telegram/snippets/075-reaction-bar-expand-emoji-grid-interaction/video.mp4)
-- [Snippets 005 · Forward Toast Icon Animation](../../snippets/005/DESIGN.md) · [Video](../../../library/by-app/Telegram/snippets/005-forward-toast-icon-animation/video.mp4)

@@ -10,13 +10,12 @@ Wise is a finance app for sending money abroad and converting between global cur
 
 ## Interaction vocabulary
 
-7 distinct recordings · median clip length 16.68 s
+6 distinct recordings · median clip length 21.26 s
 
-Grow (5) · Shrink (5) · Spring Physics (5) · Input (4) · Slide (4) · Stagger (4) · Bounce (3) · Counter (3) · Error State (3) · Fade (3)
+Grow (4) · Shrink (4) · Spring Physics (4) · Bounce (3) · Illustration (3) · Input (3) · Slide (3) · Stagger (3) · 3D (2) · Counter (2)
 
 ## Input and response
 
-- [Snippets 116](../../snippets/116/DESIGN.md) · The user types numbers into the upper field, and the text scales down to fit.
 - [Shots 1065](../../shots/1065/DESIGN.md) · When the user pulls down on the home screen card, a rich orange and red gradient background is revealed containing a spinning circular refresh icon.
 - [Shots 1442](../../shots/1442/DESIGN.md) · Tapping &#x27;Done&#x27; collapses the keypad, transitions the secondary converted amount, and reveals the breakdown summary cards below.
 - [Shots 1493](../../shots/1493/DESIGN.md) · This interaction features a responsive input system where numeric text dynamically scales down to fit the container as the user types.
@@ -43,7 +42,7 @@ The interaction begins on a vibrant green splash screen featuring the Wise logo.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#111311` `#142C00` `#0D130D` `#FDFDFD` `#272826` `#141D0D`. Median sampled brightness is 50/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#111311` `#142C00` `#FDFDFD` `#272826` `#141D0D` `#133100`. Median sampled brightness is 50/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -59,5 +58,3 @@ Frequently sampled colors across the clips include `#111311` `#142C00` `#0D130D`
 - [Shots 1065 · Wise Pull to Refresh Pattern Animation](../../shots/1065/DESIGN.md) · [Video](../../../library/by-app/Wise/shots/1065-wise-pull-to-refresh-pattern-animation/video.mp4)
 - [Shots 0220 · Wise Splash Value Prop](../../shots/0220/DESIGN.md) · [Video](../../../library/by-app/Wise/shots/0220-wise-splash-value-prop/video.mp4)
 - [Motion 079 · Wise by Ragged Edge](../../motion/079/DESIGN.md) · [Video](../../../library/by-app/Wise/motion/079-wise-by-ragged-edge/video.mp4)
-- [Snippets 116 · Amount Pair Focus Scale Swap](../../snippets/116/DESIGN.md) · [Video](../../../library/by-app/Wise/snippets/116-amount-pair-focus-scale-swap-interaction/video.mp4)
-- [Storyboards 039 · Wise Splash Value Prop](../../storyboards/039/DESIGN.md) · [Video](../../../library/by-app/Wise/shots/0220-wise-splash-value-prop/video.mp4)

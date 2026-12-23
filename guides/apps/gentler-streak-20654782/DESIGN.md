@@ -10,16 +10,16 @@ Gentler Streak is a fitness and wellbeing companion for Apple Watch and health t
 
 ## Interaction vocabulary
 
-21 distinct recordings · median clip length 5.22 s
+20 distinct recordings · median clip length 5.43 s
 
-Streak (21) · Workout (18) · Stats (15) · Fade (13) · Progress (12) · Illustration (11) · Recap (11) · Reveal (11) · Text (11) · Slide (10)
+Streak (20) · Workout (17) · Stats (14) · Fade (13) · Illustration (11) · Progress (11) · Recap (11) · Reveal (11) · Text (11) · Slide (10)
 
 ## Input and response
 
-- [Snippets 057](../../snippets/057/DESIGN.md) · Tapping it empties the orb and fills it again from the bottom up with a warm orange gradient.
 - [Shots 0077](../../shots/0077/DESIGN.md) · As the user drags or scrubs the slider handle to adjust their daily status, the icon inside the circular handle dynamically crossfades to reflect the selected state, transitioning from a heart icon in the center to a sleeping face emoji at the far left.
 - [Shots 0080](../../shots/0080/DESIGN.md) · Tapping on &#x27;Splits&#x27; or &#x27;Charts&#x27; triggers a fluid, spring-loaded expansion.
 - [Shots 0081](../../shots/0081/DESIGN.md) · When interacting with the Sleeping Heart Rate line graph, tapping or scrubbing across data points reveals a vertical dashed guide line and a floating pill-shaped tooltip displaying the specific value.
+- [Shots 0082](../../shots/0082/DESIGN.md) · Users drag a slider to log workout intensity.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ The outro sequence begins with a staggered text reveal of the main headline over
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#99FDD3` `#2E1B3F` `#FBF9FC` `#F0F0F6`. Median sampled brightness is 207/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#99FDD3` `#2E1B3F` `#FBF9FC` `#F0F0F6`. Median sampled brightness is 209/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -73,5 +73,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#99FDD3`
 - [Shots 0079 · Gentler Streak Activities Graph](../../shots/0079/DESIGN.md) · [Video](../../../library/by-app/Gentler%20Streak/shots/0079-gentler-streak-activities-graph/video.mp4)
 - [Shots 0078 · Gentler Streak Wellbeing Header](../../shots/0078/DESIGN.md) · [Video](../../../library/by-app/Gentler%20Streak/shots/0078-gentler-streak-wellbeing-header/video.mp4)
 - [Shots 0077 · Gentler Streak Daily Mood Slider](../../shots/0077/DESIGN.md) · [Video](../../../library/by-app/Gentler%20Streak/shots/0077-gentler-streak-daily-mood-slider/video.mp4)
-- [Snippets 057 · Steps Orb Fill Digit Drop Animation](../../snippets/057/DESIGN.md) · [Video](../../../library/by-app/Gentler%20Streak/snippets/057-steps-orb-fill-digit-drop-animation/video.mp4)
-- [Storyboards 044 · Gentler Streak Activity Recap Distance](../../storyboards/044/DESIGN.md) · [Video](../../../library/by-app/Gentler%20Streak/shots/1001-gentler-streak-activity-recap-distance/video.mp4)

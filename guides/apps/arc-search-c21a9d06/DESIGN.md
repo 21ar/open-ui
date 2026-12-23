@@ -10,16 +10,16 @@ Arc Search is a modern mobile browser that offers ad-free web browsing and advan
 
 ## Interaction vocabulary
 
-16 distinct recordings · median clip length 7.24 s
+14 distinct recordings · median clip length 7.37 s
 
-Search (12) · Fade (11) · Color (8) · Icon (8) · Button (7) · Logo (7) · Slide (7) · Tap (7) · Input (6) · Morph (6)
+Search (10) · Fade (9) · Color (7) · Icon (7) · Logo (7) · Button (6) · Slide (6) · Tap (6) · AI (5) · Assistant (5)
 
 ## Input and response
 
-- [Shots 0337](../../shots/0337/DESIGN.md) · When the user toggles incognito mode, the entire search interface fluidly transitions from a light, vibrant theme to a dark, private browsing theme.
-- [Snippets 037](../../snippets/037/DESIGN.md) · Dragging the list up lifts the next suggestion into the field as the old words slide out of its top edge, and the row below fades before it reaches the field.
-- [Snippets 094](../../snippets/094/DESIGN.md) · Tapping the eyes closes them, fades the microphone, and slides the word Incognito out to their left.
 - [Shots 0009](../../shots/0009/DESIGN.md) · Triggered by a long press, the web page content dims and blurs as a full-screen voice assistant overlay scales up and fades in.
+- [Shots 0064](../../shots/0064/DESIGN.md) · Users can flick or drag the logo in any direction to spin it.
+- [Shots 0065](../../shots/0065/DESIGN.md) · When the user taps the &#x27;Summarize&#x27; button in Arc Search, the active webpage smoothly shrinks and scales down into a floating card, set against a rich, dark magenta gradient background.
+- [Shots 0067](../../shots/0067/DESIGN.md) · Progress text (&#x27;Reading 6 web pages&#x27;) fades in, accompanied by a staggered list of source URLs that gently scroll and fade.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ On the empty home screen of Arc Search, the central &#x27;A&#x27; logo acts as a
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#261F28` `#0F0F0F` `#1C1929` `#261D27` `#1D1A29`. Median sampled brightness is 109/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#261F28` `#0F0F0F` `#1C1929` `#261D27` `#1D1A29`. Median sampled brightness is 99/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -67,6 +67,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#261F28` `#0F0F0F`
 - [Shots 0065 · Arc Search Summarize Interaction](../../shots/0065/DESIGN.md) · [Video](../../../library/by-app/Arc%20Search/shots/0065-arc-search-summarize-interaction/video.mp4)
 - [Shots 0064 · Arc Search Fidget Spinner](../../shots/0064/DESIGN.md) · [Video](../../../library/by-app/Arc%20Search/shots/0064-arc-search-fidget-spinner/video.mp4)
 - [Shots 0009 · Arc Search Long Press Assistant](../../shots/0009/DESIGN.md) · [Video](../../../library/by-app/Arc%20Search/shots/0009-arc-search-long-press-assistant/video.mp4)
-- [Snippets 094 · Search Bar Private Mode Eyes Toggle Interaction](../../snippets/094/DESIGN.md) · [Video](../../../library/by-app/Arc%20Search/snippets/094-search-bar-private-mode-eyes-toggle-interaction/video.mp4)
-- [Snippets 037 · Search Suggestion Scroll Into Field Interaction](../../snippets/037/DESIGN.md) · [Video](../../../library/by-app/Arc%20Search/snippets/037-search-suggestion-scroll-into-field-interaction/video.mp4)
-- [Storyboards 008 · Arc Search Incognito Toggle](../../storyboards/008/DESIGN.md) · [Video](../../../library/by-app/Arc%20Search/shots/0337-arc-search-incognito-toggle/video.mp4)

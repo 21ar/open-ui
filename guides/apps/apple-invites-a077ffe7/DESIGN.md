@@ -39,4 +39,3 @@ Frequently sampled colors across the clips include `#3B4539` `#323D29` `#3F3D2D`
 ## All examples
 
 - [Shots 1093 · Apple Invites Intro Carousel Animation](../../shots/1093/DESIGN.md) · [Video](../../../library/by-app/Apple%20Invites/shots/1093-apple-invites-intro-carousel-animation/video.mp4)
-- [Storyboards 036 · Apple Invites Intro Carousel Animation](../../storyboards/036/DESIGN.md) · [Video](../../../library/by-app/Apple%20Invites/shots/1093-apple-invites-intro-carousel-animation/video.mp4)

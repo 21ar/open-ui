@@ -10,13 +10,12 @@ Kann is an education app for intermediate and advanced learners who want to mast
 
 ## Interaction vocabulary
 
-3 distinct recordings · median clip length 9.42 s
+2 distinct recordings · median clip length 10.38 s
 
-Button (3) · Color (3) · Fade (3) · Bounce (2) · Grow (2) · Icon (2) · Morph (2) · Shrink (2) · Slide (2) · Spring Physics (2)
+Button (2) · Color (2) · Fade (2) · Badge (1) · Bounce (1) · Card (1) · Get Started (1) · Glow (1) · Grow (1) · Icon (1)
 
 ## Input and response
 
-- [Snippets 066](../../snippets/066/DESIGN.md) · Tapping another tab sends the marker&#x27;s leading end along the curve first, and its tail follows a beat later, so the marker stretches into a long arc and then gathers under the new tab.
 - [Shots 0998](../../shots/0998/DESIGN.md) · When the user taps different items in the floating bottom navigation bar, the active tab indicator (a dark circular capsule) slides horizontally to the new selection.
 
 ## Patterns to study
@@ -27,12 +26,6 @@ Button (3) · Color (3) · Fade (3) · Bounce (2) · Grow (2) · Icon (2) · Mor
 
 On this onboarding screen, the character card for &#x27;ne&#x27; (ね) features a &#x27;Mastered&#x27; badge in the top-right corner, represented by an &#x27;M&#x27; and a tiny star. To draw attention to this progress milestone, the star icon undergoes a continuous, gentle idle animation where it rotates and scales up and down, creating a delicate sparkling effect. This micro-interaction adds a touch of gamified delight to the learning progress explanation.
 
-### [Curved Tab Bar Stretch Interaction](../../snippets/066/DESIGN.md)
-
-[<img src="../../../library/by-app/Kann/snippets/066-curved-tab-bar-stretch-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Kann/snippets/066-curved-tab-bar-stretch-interaction/video.mp4)
-
-A white rail bends in a gentle smile with five icons tilted to follow it, and a gray marker sits under the first one. Tapping another tab sends the marker&#x27;s leading end along the curve first, and its tail follows a beat later, so the marker stretches into a long arc and then gathers under the new tab. The chosen icon grows a little and turns white while the last one fades back to gray. Tap the tabs to move the marker.
-
 ### [Kann Curvy Bottom Tab Interaction](../../shots/0998/DESIGN.md)
 
 [<img src="../../../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/video.mp4)
@@ -41,7 +34,7 @@ When the user taps different items in the floating bottom navigation bar, the ac
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#FCFCFC` `#EBEBED` `#ECEAEE` `#CBC9CC` `#E6E6E9`. Median sampled brightness is 235/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#ECEAEE` `#CBC9CC` `#E6E6E9` `#FCFCFE` `#FAF8FC`. Median sampled brightness is 238/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -53,4 +46,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FCFCFC` `#EBEBED`
 
 - [Shots 0998 · Kann Curvy Bottom Tab Interaction](../../shots/0998/DESIGN.md) · [Video](../../../library/by-app/Kann/shots/0998-kann-curvy-bottom-tab-interaction/video.mp4)
 - [Shots 0987 · Kann Track Progress Sparkle Animation](../../shots/0987/DESIGN.md) · [Video](../../../library/by-app/Kann/shots/0987-kann-track-progress-sparkle-animation/video.mp4)
-- [Snippets 066 · Curved Tab Bar Stretch Interaction](../../snippets/066/DESIGN.md) · [Video](../../../library/by-app/Kann/snippets/066-curved-tab-bar-stretch-interaction/video.mp4)

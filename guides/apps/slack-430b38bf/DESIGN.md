@@ -16,10 +16,10 @@ Fade (9) · Button (7) · Spring Physics (7) · Card (6) · Chat (6) · Grow (5)
 
 ## Input and response
 
-- [Shots 1967](../../shots/1967/DESIGN.md) · The cards start in a fanned out position and bounce, separate, and collapse back into a tight stack as the user interacts with the input field, creating a tactile spring effect.
 - [Shots 0313](../../shots/0313/DESIGN.md) · As the explanatory copy changes, the mockup smoothly pans, scrolls, and zooms to highlight specific features like channels and direct messages.
 - [Shots 0553](../../shots/0553/DESIGN.md) · When pulling down on the main channel list, the entire interface offsets downward to reveal a hidden area behind the status bar.
 - [Shots 1091](../../shots/1091/DESIGN.md) · Users can swipe right or tap &#x27;Mark as Read&#x27; to dismiss a card with a green checkmark overlay, or swipe left/tap &#x27;Keep Unread&#x27; to dismiss it with a blue arrow overlay.
+- [Shots 1469](../../shots/1469/DESIGN.md) · The pill scales down horizontally with spring physics, tucking away the text and badge to settle into a compact &#x27;Summarize&#x27; button alongside user avatars.
 
 ## Patterns to study
 
@@ -62,4 +62,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#3F1342` `#F2E9E1`
 - [Shots 0553 · Slack Pull Down Funny Quotes Interaction](../../shots/0553/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/0553-slack-pull-down-funny-quotes-interaction/video.mp4)
 - [Shots 0314 · Slack Intro Splash](../../shots/0314/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/0314-slack-intro-splash/video.mp4)
 - [Shots 0313 · Slack Intro Onboarding](../../shots/0313/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/0313-slack-intro-onboarding/video.mp4)
-- [Storyboards 054 · Slash Input Unfocus Cards Stack Animation](../../storyboards/054/DESIGN.md) · [Video](../../../library/by-app/Slack/shots/1967-slash-input-unfocus-cards-stack-animation/video.mp4)

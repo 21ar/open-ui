@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 1967 · Slash Input Unfocus Cards Stack Animation](../../shots/1967/DESIGN.md)
-- Poster · [Storyboards 054 · Slash Input Unfocus Cards Stack Animation](../../storyboards/054/DESIGN.md)
 
 On the Slash login screen, a layered stack of credit cards positioned at the top of the view reacts dynamically to input focus. The cards start in a fanned out position and bounce, separate, and collapse back into a tight stack as the user interacts with the input field, creating a tactile spring effect.
 

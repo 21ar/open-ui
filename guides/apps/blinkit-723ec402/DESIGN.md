@@ -10,16 +10,16 @@ Blinkit delivers groceries, fresh produce, and everyday household items in minut
 
 ## Interaction vocabulary
 
-18 distinct recordings · median clip length 8.73 s
+15 distinct recordings · median clip length 8.62 s
 
-Fade (12) · Button (11) · Illustration (11) · Reveal (11) · Sequence (10) · Slide (10) · Tap (10) · Text (10) · Theme (10) · Card (9)
+Fade (11) · Illustration (10) · Button (9) · Reveal (9) · Sequence (9) · Slide (9) · Text (9) · Theme (9) · Card (8) · Tap (8)
 
 ## Input and response
 
-- [Snippets 059](../../snippets/059/DESIGN.md) · Tapping an option checks its radio, and after a brief pause the new theme grows out of that button as a circle.
-- [Snippets 111](../../snippets/111/DESIGN.md) · It plays on its own and repeats, and a tap anywhere starts it again.
-- [Snippets 145](../../snippets/145/DESIGN.md) · Tapping Add to cart turns it into a quantity stepper, and the green pill widens as a third item appears inside.
 - [Shots 0479](../../shots/0479/DESIGN.md) · When the user taps on the small map preview card, it smoothly expands to occupy the top half of the screen.
+- [Shots 0495](../../shots/0495/DESIGN.md) · When a tab is tapped, its icon undergoes a unique, springy animation: the Home icon bounces with a yellow background reveal, the Order Again bag stretches and squishes, the Categories grid rotates and scales, and the Print icon ejects a tiny sheet of paper.
+- [Shots 0542](../../shots/0542/DESIGN.md) · When the user taps the minus button on the quantity selector, the button smoothly morphs back into the primary &#x27;Add to cart&#x27; state.
+- [Shots 0882](../../shots/0882/DESIGN.md) · Upon tapping the back button, the product listing page collapses.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ Upon tapping the back button, the product listing page collapses. The festive he
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#FCF9E2` `#F2F2F5` `#FCFCFC` `#931512`. Median sampled brightness is 117/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#FCFCFC` `#931512` `#94ABB9` `#FDFBEE` `#920D11`. Median sampled brightness is 107/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -68,6 +68,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#FCF9E2`
 - [Shots 0542 · Blinkit Add Remove Cart Animation](../../shots/0542/DESIGN.md) · [Video](../../../library/by-app/Blinkit/shots/0542-blinkit-add-remove-cart-animation/video.mp4)
 - [Shots 0495 · Blinkit Tab Icon Animation](../../shots/0495/DESIGN.md) · [Video](../../../library/by-app/Blinkit/shots/0495-blinkit-tab-icon-animation/video.mp4)
 - [Shots 0479 · Blinkit Map Expand](../../shots/0479/DESIGN.md) · [Video](../../../library/by-app/Blinkit/shots/0479-blinkit-map-expand/video.mp4)
-- [Snippets 145 · Add To Cart Stepper Cart Pill Interaction](../../snippets/145/DESIGN.md) · [Video](../../../library/by-app/Blinkit/snippets/145-add-to-cart-stepper-cart-pill-interaction/video.mp4)
-- [Snippets 111 · Gift Box Pop Card Confetti Animation](../../snippets/111/DESIGN.md) · [Video](../../../library/by-app/Blinkit/snippets/111-gift-box-pop-card-confetti-animation/video.mp4)
-- [Snippets 059 · Theme Picker Circle Reveal Interaction](../../snippets/059/DESIGN.md) · [Video](../../../library/by-app/Blinkit/snippets/059-theme-picker-circle-reveal-interaction/video.mp4)

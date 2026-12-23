@@ -10,16 +10,16 @@ Captions is a video editor that uses artificial intelligence to generate content
 
 ## Interaction vocabulary
 
-6 distinct recordings · median clip length 7.27 s
+5 distinct recordings · median clip length 7.72 s
 
-Button (6) · Fade (6) · Slide (5) · Tap (5) · Bottom Sheet (3) · Card (3) · AI (2) · Color (2) · Get Started (2) · Intro (2)
+Button (5) · Fade (5) · Slide (4) · Tap (4) · Card (3) · AI (2) · Bottom Sheet (2) · Color (2) · Get Started (2) · Intro (2)
 
 ## Input and response
 
-- [Snippets 014](../../snippets/014/DESIGN.md) · Tapping See all grows the panel upward.
 - [Shots 0611](../../shots/0611/DESIGN.md) · Upon tapping the &#x27;AI Twin&#x27; button, the interface transitions to a &#x27;Browse&#x27; screen using a standard iOS push animation, sliding the new screen in from the right while fading out the previous view.
 - [Shots 0612](../../shots/0612/DESIGN.md) · When the user taps the &#x27;Create&#x27; button, a bottom sheet slides up from the bottom of the screen while the background dims.
 - [Shots 0613](../../shots/0613/DESIGN.md) · Tapping a tab triggers a smooth sliding selector pill, while the accent colors of the primary button, background glow, badges, and text highlights morph simultaneously.
+- [Shots 1781](../../shots/1781/DESIGN.md) · Tapping the action button triggers a blurred video card with a circular loading spinner that smoothly resolves into a sharp video preview.
 
 ## Patterns to study
 
@@ -35,15 +35,15 @@ The onboarding sequence begins with a series of smooth text crossfades that intr
 
 When switching between pricing tiers (PRO, MAX, and SCALE), the entire screen&#x27;s theme color dynamically transitions. Tapping a tab triggers a smooth sliding selector pill, while the accent colors of the primary button, background glow, badges, and text highlights morph simultaneously. The content within the pricing card crossfades and slides horizontally, creating a highly polished and distinct visual identity for each subscription tier.
 
-### [See all Menu Expand Interaction](../../snippets/014/DESIGN.md)
+### [Captions Create Sheet Interaction](../../shots/0612/DESIGN.md)
 
-[<img src="../../../library/by-app/Captions/snippets/014-see-all-menu-expand-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Captions/snippets/014-see-all-menu-expand-interaction/video.mp4)
+[<img src="../../../library/by-app/Captions/shots/0612-captions-create-sheet-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Captions/shots/0612-captions-create-sheet-interaction/video.mp4)
 
-A dark panel shows three tiles in a row: AI Echo, Camera and See all. Tapping See all grows the panel upward. AI Echo and Camera rise to a new top row, Translate, Script and AI Shorts fade in, and the arrow tile turns into See less without moving. Tapping See less folds it back to one row. Tap See all to open the panel, and See less to close it.
+When the user taps the &#x27;Create&#x27; button, a bottom sheet slides up from the bottom of the screen while the background dims. Inside the sheet, tapping &#x27;See all&#x27; expands the top grid of quick actions, smoothly pushing the list items below it down. Tapping &#x27;See less&#x27; collapses the grid back, pulling the list items up. Tapping &#x27;Cancel&#x27; slides the bottom sheet back down and fades out the background overlay, returning to the initial empty state.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#0C0B0E` `#000001` `#051B21` `#252429` `#1C1B20` `#222126`. Median sampled brightness is 38/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#000001` `#051B21` `#202125` `#25252A` `#122730` `#27221B`. Median sampled brightness is 40/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -58,4 +58,3 @@ Frequently sampled colors across the clips include `#0C0B0E` `#000001` `#051B21`
 - [Shots 0613 · Captions Pricing Tabs Theme Change](../../shots/0613/DESIGN.md) · [Video](../../../library/by-app/Captions/shots/0613-captions-pricing-tabs-theme-change/video.mp4)
 - [Shots 0612 · Captions Create Sheet Interaction](../../shots/0612/DESIGN.md) · [Video](../../../library/by-app/Captions/shots/0612-captions-create-sheet-interaction/video.mp4)
 - [Shots 0611 · Captions AI Creators Intro Shuffle](../../shots/0611/DESIGN.md) · [Video](../../../library/by-app/Captions/shots/0611-captions-ai-creators-intro-shuffle/video.mp4)
-- [Snippets 014 · See all Menu Expand Interaction](../../snippets/014/DESIGN.md) · [Video](../../../library/by-app/Captions/snippets/014-see-all-menu-expand-interaction/video.mp4)

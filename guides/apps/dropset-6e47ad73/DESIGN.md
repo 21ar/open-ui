@@ -10,16 +10,16 @@ Dropset is a workout tracker for planning routines, sets, reps, and exercises wi
 
 ## Interaction vocabulary
 
-6 distinct recordings · median clip length 8.12 s
+5 distinct recordings · median clip length 8.13 s
 
-Slide (6) · Workout (6) · Fade (5) · Text (5) · Button (4) · Drag (4) · Scroll (4) · Picker (3) · Scrub (3) · Setup (3)
+Slide (5) · Workout (5) · Drag (4) · Fade (4) · Scroll (4) · Text (4) · Button (3) · Picker (3) · Scrub (3) · Setup (3)
 
 ## Input and response
 
-- [Snippets 047](../../snippets/047/DESIGN.md) · You can also drag the prices left or right, and pulling past the first or last plan meets soft resistance.
 - [Shots 0106](../../shots/0106/DESIGN.md) · Dragging or scrolling the numbers (Work, Rest, Intervals) triggers a smooth inertial scroll that snaps precisely to the selected value.
 - [Shots 0407](../../shots/0407/DESIGN.md) · A vertical scroll picker designed for selecting workout types.
 - [Shots 0416](../../shots/0416/DESIGN.md) · This onboarding flow features a vertical scroll picker for entering height, weight, and age.
+- [Shots 1601](../../shots/1601/DESIGN.md) · On the subscription screen of the Dropset app, tapping different billing cycles (Monthly, Yearly, Lifetime) triggers a fluid transition.
 
 ## Patterns to study
 
@@ -35,15 +35,15 @@ This onboarding flow features a vertical scroll picker for entering height, weig
 
 This interaction showcases a highly polished fitness analytics graph. Users can scrub horizontally across the line chart to inspect specific data points. A large, sticky tooltip at the top of the chart dynamically updates with the selected value and date, while a vertical guide line and highlighted dot snap to the active data point. When changing filters (such as time range or metric type) via dropdown menus, the entire graph line fluidly morphs and scales to the new dataset, providing a seamless and continuous visual experience.
 
-### [Plan Tabs Price Slide Interaction](../../snippets/047/DESIGN.md)
+### [Dropset Interval Slider Picker](../../shots/0106/DESIGN.md)
 
-[<img src="../../../library/by-app/Dropset/snippets/047-plan-tabs-price-slide-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Dropset/snippets/047-plan-tabs-price-slide-interaction/video.mp4)
+[<img src="../../../library/by-app/Dropset/shots/0106-dropset-interval-slider-picker/image-0.png" width="184" alt="Reference">](../../../library/by-app/Dropset/shots/0106-dropset-interval-slider-picker/video.mp4)
 
-Three tabs, Monthly, Yearly and Lifetime, sit above a large price with a short note and a white button. Picking a tab brightens its label at once, and the whole price block glides sideways to the next plan, slowing smoothly to a stop. You can also drag the prices left or right, and pulling past the first or last plan meets soft resistance. Tap a plan or swipe the price to switch.
+In the Dropset workout setup screen, users configure interval parameters using vertical wheel pickers. Dragging or scrolling the numbers (Work, Rest, Intervals) triggers a smooth inertial scroll that snaps precisely to the selected value. As values change, the text summary at the top dynamically recalculates and updates the total duration with a subtle fade transition. The picker elements use opacity and scale attenuation to emphasize the active, selected value in the center, creating a tactile, physical feel.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#0C0C0F` `#1C1C1F` `#0D0D10` `#0A0A0C` `#101013` `#1F1F22`. Median sampled brightness is 23/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#0C0C0F` `#1C1C1F` `#0D0D10` `#101013` `#1F1F22` `#161618`. Median sampled brightness is 22/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -58,4 +58,3 @@ Frequently sampled colors across the clips include `#0C0C0F` `#1C1C1F` `#0D0D10`
 - [Shots 0416 · Dropset Onboarding Scroll Picker](../../shots/0416/DESIGN.md) · [Video](../../../library/by-app/Dropset/shots/0416-dropset-onboarding-scroll-picker/video.mp4)
 - [Shots 0407 · Dropset Workout Scroll Picker](../../shots/0407/DESIGN.md) · [Video](../../../library/by-app/Dropset/shots/0407-dropset-workout-scroll-picker/video.mp4)
 - [Shots 0106 · Dropset Interval Slider Picker](../../shots/0106/DESIGN.md) · [Video](../../../library/by-app/Dropset/shots/0106-dropset-interval-slider-picker/video.mp4)
-- [Snippets 047 · Plan Tabs Price Slide Interaction](../../snippets/047/DESIGN.md) · [Video](../../../library/by-app/Dropset/snippets/047-plan-tabs-price-slide-interaction/video.mp4)

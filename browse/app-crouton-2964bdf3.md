@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/video.mp4"><img src="../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-crouton-2964bdf3.md"><strong>Crouton</strong></a><br><a href="../browse/shots-42.md#entry-0205">Crouton Pick Meal Type Menu</a></td><td width="33%" valign="top"><a href="../library/by-app/Crouton/snippets/164-plus-menu-section-expand-pill-insert-interaction/video.mp4"><img src="../library/by-app/Crouton/snippets/164-plus-menu-section-expand-pill-insert-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="../browse/app-crouton-2964bdf3.md"><strong>Crouton</strong></a><br><a href="../browse/snippets.md#entry-164">Plus Menu Section Expand</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/video.mp4"><img src="../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-crouton-2964bdf3.md"><strong>Crouton</strong></a><br><a href="../browse/shots-42.md#entry-0205">Crouton Pick Meal Type Menu</a></td></tr>
 </table>
 

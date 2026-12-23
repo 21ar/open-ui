@@ -46,6 +46,3 @@
 - Shots · [Airbnb Icons Countdown](shots-38.md#entry-0042)
 - Shots · [Pi Splash](shots-78.md#entry-0039)
 - Shots · [Perplexity Getting Started Options](shots-88.md#entry-0037)
-- Snippets · [Feature Carousel Page Swipe Interaction](snippets-4.md#entry-086)
-- Storyboards · [Airbnb Rare Find Pop Animation](storyboards-2.md#entry-027)
-- Storyboards · [Apple App Store Featured Card Morph](storyboards.md#entry-018)

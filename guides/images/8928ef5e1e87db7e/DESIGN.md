@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 1269 · Airbnb Quality Seal Animation](../../shots/1269/DESIGN.md)
-- Poster · [Storyboards 042 · Airbnb Quality Seal Animation](../../storyboards/042/DESIGN.md)
 
 Upon opening the bottom sheet, a small golden sphere positioned in the center rapidly scales up and morphs into a detailed, skeuomorphic 3D golden wax seal badge featuring the Airbnb logo. The transition is incredibly smooth, utilizing spring physics to overshoot and settle into its final state, creating a premium and trustworthy feel that reinforces the quality message.
 

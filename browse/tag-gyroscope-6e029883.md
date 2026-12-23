@@ -38,6 +38,3 @@
 - Shots · [Sunlitt Gyroscope Sun Position Onboarding](shots-39.md#entry-0122)
 - Shots · [Netflix Gyroscope Card Interaction](shots-91.md#entry-0105)
 - Shots · [Apple Measure Level Interaction](shots-78.md#entry-0070)
-- Snippets · [Invite Ticket 3D Spin](snippets.md#entry-161)
-- Storyboards · [Apple Find My Finding AirPods Case Gyroscope](storyboards-3.md#entry-059)
-- Storyboards · [Spielwerk Remix Game Sheet 3D Card Shimmer Animation](storyboards-3.md#entry-051)

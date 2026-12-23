@@ -10,16 +10,16 @@ Grok is an AI assistant built to answer questions, write code, and generate imag
 
 ## Interaction vocabulary
 
-13 distinct recordings · median clip length 6.95 s
+12 distinct recordings · median clip length 6.56 s
 
-AI (13) · Fade (11) · Bottom Sheet (7) · Button (7) · Chat (6) · Icon (6) · Slide (6) · Idle Animation (5) · Input (5) · Onboarding (5)
+AI (12) · Fade (10) · Button (7) · Bottom Sheet (6) · Chat (6) · Slide (6) · Icon (5) · Input (5) · Text (5) · Assistant (4)
 
 ## Input and response
 
-- [Shots 1021](../../shots/1021/DESIGN.md) · This staggered entrance keeps the initial layout clean and focuses the user&#x27;s attention on the primary interactive elements first, before presenting the required legal agreement.
-- [Snippets 131](../../snippets/131/DESIGN.md) · It plays on its own; tap anywhere to start it again.
 - [Shots 1015](../../shots/1015/DESIGN.md) · When the user taps the plus icon next to the chat input, the keyboard smoothly slides down out of view while the main chat interface blurs into the background.
+- [Shots 1021](../../shots/1021/DESIGN.md) · This staggered entrance keeps the initial layout clean and focuses the user&#x27;s attention on the primary interactive elements first, before presenting the required legal agreement.
 - [Shots 1025](../../shots/1025/DESIGN.md) · This subtle vertical translation combined with a soft crossfade keeps the interface dynamic and engaging without distracting the user from typing.
+- [Shots 1029](../../shots/1029/DESIGN.md) · Immediately following, the subtitle &#x27;Understand the universe_&#x27; is revealed character-by-character, mimicking a terminal typing effect with a trailing underscore cursor.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ Within a voice settings bottom sheet layered over an animated 3D companion masco
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#F7F5F6` `#111111` `#ECECEC` `#0F0C10` `#010101` `#E6E5E8`. Median sampled brightness is 206/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#F7F5F6` `#111111` `#0F0C10` `#E6E5E8` `#B7B8C0` `#0C0A0D`. Median sampled brightness is 168/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -65,6 +65,3 @@ Frequently sampled colors across the clips include `#F7F5F6` `#111111` `#ECECEC`
 - [Shots 1025 · Grok New Chat Suggestions Pop Interaction](../../shots/1025/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1025-grok-new-chat-suggestions-pop-interaction/video.mp4)
 - [Shots 1021 · Grok App Launch Fade Interaction](../../shots/1021/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/video.mp4)
 - [Shots 1015 · Grok Chat Menu Interaction](../../shots/1015/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1015-grok-chat-menu-interaction/video.mp4)
-- [Snippets 131 · Icon Tile Arc Carousel](../../snippets/131/DESIGN.md) · [Video](../../../library/by-app/Grok/snippets/131-icon-tile-arc-carousel-animation/video.mp4)
-- [Storyboards 053 · Grok Connect Tools Logo Carousel Spin Animation](../../storyboards/053/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1990-grok-connect-tools-logo-carousel-spin-animation/video.mp4)
-- [Storyboards 049 · Grok App Launch Fade Interaction](../../storyboards/049/DESIGN.md) · [Video](../../../library/by-app/Grok/shots/1021-grok-app-launch-fade-interaction/video.mp4)

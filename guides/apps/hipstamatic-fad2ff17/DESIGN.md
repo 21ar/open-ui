@@ -39,4 +39,3 @@ Frequently sampled colors across the clips include `#010002` `#000000` `#010101`
 ## All examples
 
 - [Shots 0447 · Hipstamatic Permissions Sequence](../../shots/0447/DESIGN.md) · [Video](../../../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/video.mp4)
-- [Storyboards 026 · Hipstamatic Permissions Sequence](../../storyboards/026/DESIGN.md) · [Video](../../../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/video.mp4)

@@ -10,16 +10,16 @@ Circle by CRED is a members-only app for one-to-one conversations with experts a
 
 ## Interaction vocabulary
 
-5 distinct recordings · median clip length 12.20 s
+4 distinct recordings · median clip length 12.38 s
 
-Fade (5) · Button (4) · Card (4) · Grow (3) · Onboarding (3) · Shrink (3) · Spring Physics (3) · Stagger (3) · Tap (3) · Intro (2)
+Fade (4) · Button (3) · Card (3) · Onboarding (3) · Grow (2) · Intro (2) · Sequence (2) · Shrink (2) · Spring Physics (2) · Stagger (2)
 
 ## Input and response
 
-- [Snippets 030](../../snippets/030/DESIGN.md) · Tapping a chip grows that same surface into a large rounded menu while the screen behind it dims.
 - [Shots 2093](../../shots/2093/DESIGN.md) · vertical chat feedback cards scroll and shift, followed by a radial expansion mask that reveals a horizontal dynamic 3D carousel.
 - [Shots 2094](../../shots/2094/DESIGN.md) · Tapping a topic pill in the top category bar smoothly expands and morphs the pill into a centered floating modal card.
 - [Shots 2123](../../shots/2123/DESIGN.md) · On an onboarding screen for Circle wallet, the user taps the &#x27;Claim welcome balance&#x27; button.
+- [Shots 2131](../../shots/2131/DESIGN.md) · On the splash screen of Circle, a cluster of circular user avatar bubbles and accompanying topic speech bubbles animates in an ongoing sequence.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ vertical chat feedback cards scroll and shift, followed by a radial expansion ma
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#ECECEC` `#F8F8F8` `#F6F6F6` `#FBFBFB` `#F4F4F4`. Median sampled brightness is 204/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFDFD` `#ECECEC` `#FBFBFB` `#F6F6F6` `#F4F4F4` `#F4F4F3`. Median sampled brightness is 206/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -57,4 +57,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#ECECEC` `#F8F8F8`
 - [Shots 2123 · Circle New Wallet Claim Balance Interaction](../../shots/2123/DESIGN.md) · [Video](../../../library/by-app/Circle/shots/2123-circle-new-wallet-claim-balance-interaction/video.mp4)
 - [Shots 2094 · Circle Menu Dropdown Morph Interaction](../../shots/2094/DESIGN.md) · [Video](../../../library/by-app/Circle/shots/2094-circle-menu-dropdown-morph-interaction/video.mp4)
 - [Shots 2093 · Circle Intro Feature Animation](../../shots/2093/DESIGN.md) · [Video](../../../library/by-app/Circle/shots/2093-circle-intro-feature-animation/video.mp4)
-- [Snippets 030 · Dropdown Menu Expand Morph Interaction](../../snippets/030/DESIGN.md) · [Video](../../../library/by-app/Circle/snippets/030-dropdown-menu-expand-morph-interaction/video.mp4)

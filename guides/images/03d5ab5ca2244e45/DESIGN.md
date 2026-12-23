@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 0484 · StressWatch Pricing Offer Animation](../../shots/0484/DESIGN.md)
-- Poster · [Storyboards 019 · StressWatch Pricing Offer Animation](../../storyboards/019/DESIGN.md)
 
 Upon loading the paywall, a central green loading dot quickly scales up and transitions into a vibrant, multi-layered starburst badge displaying &#x27;25% OFF&#x27;. The badge enters with a pronounced springy overshoot. Simultaneously, the pricing details below update to show the discounted rate with a strikethrough of the original price, and a close button fades into the top-left corner. This sequence creates an engaging and celebratory presentation of a special offer.
 

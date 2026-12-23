@@ -55,4 +55,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FCFCFE` `#E4E2E5`
 - [Shots 1278 · Clocks Card Screen Morph Interaction](../../shots/1278/DESIGN.md) · [Video](../../../library/by-app/Clocks/shots/1278-clocks-card-screen-morph-interaction/video.mp4)
 - [Shots 1264 · Clocks Get Started Page Transition](../../shots/1264/DESIGN.md) · [Video](../../../library/by-app/Clocks/shots/1264-clocks-get-started-page-transition/video.mp4)
 - [Shots 1263 · Clocks Splash Get Started](../../shots/1263/DESIGN.md) · [Video](../../../library/by-app/Clocks/shots/1263-clocks-splash-get-started/video.mp4)
-- [Storyboards 050 · Clocks Splash Get Started](../../storyboards/050/DESIGN.md) · [Video](../../../library/by-app/Clocks/shots/1263-clocks-splash-get-started/video.mp4)

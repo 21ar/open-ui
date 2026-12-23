@@ -10,22 +10,15 @@ Nike Training Club offers free workouts, expert programming, and coaching for al
 
 ## Interaction vocabulary
 
-2 distinct recordings · median clip length 4.51 s
+1 distinct recordings · median clip length 2.67 s
 
-3D (2) · Badge (2) · Button (2) · Card (2) · Fade (2) · Gamification (2) · Grow (2) · Reward (2) · Shared Element (2) · Showcase (2)
+3D (1) · Badge (1) · Button (1) · Card (1) · Fade (1) · Gamification (1) · Grow (1) · Reward (1) · Shared Element (1) · Showcase (1)
 
 ## Input and response
 
-- [Snippets 118](../../snippets/118/DESIGN.md) · Tapping it sends a silver backdrop with soft light bands sweeping up from the bottom in a quick, easing slide.
 - [Shots 0378](../../shots/0378/DESIGN.md) · When the user taps an achievement badge card, it transitions into a full-screen showcase.
 
 ## Patterns to study
-
-### [Achievement Gem Rise Reveal](../../snippets/118/DESIGN.md)
-
-[<img src="../../../library/by-app/Nike%20Training%20Club/snippets/118-achievement-gem-rise-reveal-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Nike%20Training%20Club/snippets/118-achievement-gem-rise-reveal-animation/video.mp4)
-
-A small silver card with a faceted gem and a New tag sits on a pale page. Tapping it sends a silver backdrop with soft light bands sweeping up from the bottom in a quick, easing slide. After a short pause the large gem fades in while rising gently into place. A moment later the words Happy Anniversary, a thank you line and a Share pill fade up beneath it. Tap the card to open the badge, and tap the close button to reset.
 
 ### [Nike Training Club Achievement Badge Showcase](../../shots/0378/DESIGN.md)
 
@@ -35,7 +28,7 @@ When the user taps an achievement badge card, it transitions into a full-screen 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#ACB9C3` `#FBFCFC` `#BEC8CF` `#FCFCFE` `#C2CAD0` `#DADFE1`. Median sampled brightness is 219/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#ECEAEE` `#C5C5C9` `#D9DDE1` `#939EA6` `#ACB8BF`. Median sampled brightness is 219/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -46,4 +39,3 @@ Frequently sampled colors across the clips include `#ACB9C3` `#FBFCFC` `#BEC8CF`
 ## All examples
 
 - [Shots 0378 · Nike Training Club Achievement Badge Showcase](../../shots/0378/DESIGN.md) · [Video](../../../library/by-app/Nike%20Training%20Club/shots/0378-nike-training-club-achievement-badge-showcase/video.mp4)
-- [Snippets 118 · Achievement Gem Rise Reveal](../../snippets/118/DESIGN.md) · [Video](../../../library/by-app/Nike%20Training%20Club/snippets/118-achievement-gem-rise-reveal-animation/video.mp4)

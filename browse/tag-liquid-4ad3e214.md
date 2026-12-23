@@ -29,5 +29,3 @@
 - Shots · [Waterllama Add Water Slider](shots-35.md#entry-0171)
 - Shots · [Waterllama Pick Animals](shots-41.md#entry-0170)
 - Shots · [Bevel Log Caffeine Slider](shots-37.md#entry-0014)
-- Snippets · [Steps Orb Fill Digit Drop Animation](snippets-5.md#entry-057)
-- Snippets · [Tap to Hold Button Pulse Morph Interaction](snippets-7.md#entry-024)

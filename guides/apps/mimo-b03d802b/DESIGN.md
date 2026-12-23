@@ -54,4 +54,3 @@ Frequently sampled colors across the clips include `#F6F6FC` `#DAD0F0` `#F6F6FA`
 - [Shots 0458 · Mimo Experience Slider](../../shots/0458/DESIGN.md) · [Video](../../../library/by-app/Mimo/shots/0458-mimo-experience-slider/video.mp4)
 - [Shots 0456 · Mimo End of Chapter Reward Unlock Streak](../../shots/0456/DESIGN.md) · [Video](../../../library/by-app/Mimo/shots/0456-mimo-end-of-chapter-reward-unlock-streak/video.mp4)
 - [Shots 0455 · Mimo Onboarding Step Progress Animation](../../shots/0455/DESIGN.md) · [Video](../../../library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/video.mp4)
-- [Storyboards 012 · Mimo Onboarding Step Progress Animation](../../storyboards/012/DESIGN.md) · [Video](../../../library/by-app/Mimo/shots/0455-mimo-onboarding-step-progress-animation/video.mp4)

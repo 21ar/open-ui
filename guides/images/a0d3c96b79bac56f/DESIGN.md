@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 0455 · Mimo Onboarding Step Progress Animation](../../shots/0455/DESIGN.md)
-- Poster · [Storyboards 012 · Mimo Onboarding Step Progress Animation](../../storyboards/012/DESIGN.md)
 
 Upon entering the onboarding screen, a curved progress line dynamically draws itself from left to right. As the line reaches specific coordinates, milestone nodes (a play button, a step &#x27;1&#x27; badge, and a code badge) scale up with a springy bounce. Accompanying text descriptions and timeline markers below fade in sequentially, aligning with the progress of the drawing line. The animation culminates in an arrow head at the end of the curve and the activation of the primary action button at the bottom.
 

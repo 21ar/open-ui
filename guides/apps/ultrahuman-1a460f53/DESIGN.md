@@ -10,24 +10,23 @@ Ultrahuman helps you track your health performance and daily fitness metrics in 
 
 ## Interaction vocabulary
 
-13 distinct recordings · median clip length 5.53 s
+12 distinct recordings · median clip length 5.42 s
 
-Card (9) · Fade (8) · Idle Animation (8) · 3D (6) · Illustration (6) · Sequence (6) · Stats (6) · Text (6) · Color (5) · Counter (5)
+Card (8) · Idle Animation (8) · Fade (7) · 3D (6) · Illustration (6) · Sequence (6) · Stats (6) · Color (5) · Glow (5) · Pulse (5)
 
 ## Input and response
 
-- [Snippets 105](../../snippets/105/DESIGN.md) · A dark clock dial with small tick marks and curved labels holds a purple countdown in its centre, under the words ends in.
 - [Shots 1074](../../shots/1074/DESIGN.md) · The rotation is smooth, slowing down gracefully as it completes the spin to face the user directly.
 - [Shots 1076](../../shots/1076/DESIGN.md) · A dark error screen features a 3D cat mascot holding a server block.
 - [Shots 1086](../../shots/1086/DESIGN.md) · A breathing blue glow expands and fades outward from an &#x27;Add +&#x27; button, gently drawing user attention to a detected nap event.
 
 ## Patterns to study
 
-### [Ultrahuman Sleep Analysis Pulse Animation](../../shots/1090/DESIGN.md)
+### [Ultrahuman Room Score Ring Animation](../../shots/1084/DESIGN.md)
 
-[<img src="../../../library/by-app/Ultrahuman/shots/1090-ultrahuman-sleep-analysis-pulse-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Ultrahuman/shots/1090-ultrahuman-sleep-analysis-pulse-animation/video.mp4)
+[<img src="../../../library/by-app/Ultrahuman/shots/1084-ultrahuman-room-score-ring-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Ultrahuman/shots/1084-ultrahuman-room-score-ring-animation/video.mp4)
 
-The loading state features a circular outline that pulses and morphs into a solid glowing orb. This orb expands outward with a heavy blur, acting as a transition mask that fades to reveal the dashboard settling into view.
+The circular progress ring and central score counter transition from green (91) to orange (79). The background radial glow shifts color in sync, and a status message fades in below the score.
 
 ### [Ultrahuman Present Unlock Animation](../../shots/1083/DESIGN.md)
 
@@ -43,7 +42,7 @@ Upon loading the X Benefits Store screen, the central 3D metallic &#x27;X&#x27; 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#000000` `#1B152D` `#4D5260` `#010101` `#0A0517` `#0C071E`. Median sampled brightness is 24/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#000000` `#4D5260` `#010101` `#2F3447` `#000001` `#010002`. Median sampled brightness is 24/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -65,5 +64,3 @@ Frequently sampled colors across the clips include `#000000` `#1B152D` `#4D5260`
 - [Shots 1072 · Ultrahuman Winding Down Timer Text Animation](../../shots/1072/DESIGN.md) · [Video](../../../library/by-app/Ultrahuman/shots/1072-ultrahuman-winding-down-timer-text-animation/video.mp4)
 - [Shots 1071 · Ultrahuman Late Sleeper Mascot Animation](../../shots/1071/DESIGN.md) · [Video](../../../library/by-app/Ultrahuman/shots/1071-ultrahuman-late-sleeper-mascot-animation/video.mp4)
 - [Shots 1070 · Ultrahuman Consistent Sleeper Mascot Animation](../../shots/1070/DESIGN.md) · [Video](../../../library/by-app/Ultrahuman/shots/1070-ultrahuman-consistent-sleeper-mascot-animation/video.mp4)
-- [Snippets 105 · Countdown Digit Fall Replace Animation](../../snippets/105/DESIGN.md) · [Video](../../../library/by-app/Ultrahuman/snippets/105-countdown-digit-fall-replace-animation/video.mp4)
-- [Storyboards 035 · Ultrahuman Sleep Analysis Pulse Animation](../../storyboards/035/DESIGN.md) · [Video](../../../library/by-app/Ultrahuman/shots/1090-ultrahuman-sleep-analysis-pulse-animation/video.mp4)

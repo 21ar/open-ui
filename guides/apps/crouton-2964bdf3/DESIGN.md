@@ -10,22 +10,15 @@ Crouton is a recipe manager and meal planner app for users to organize recipes f
 
 ## Interaction vocabulary
 
-2 distinct recordings · median clip length 7.33 s
+1 distinct recordings · median clip length 6.70 s
 
-Apple (2) · Button (2) · Card (2) · Fade (2) · Grow (2) · Menu (2) · Picker (2) · Quick Actions (2) · Reveal (2) · Show/Hide (2)
+Apple (1) · Button (1) · Card (1) · Fade (1) · Grow (1) · Menu (1) · Picker (1) · Quick Actions (1) · Reveal (1) · Show/Hide (1)
 
 ## Input and response
 
-- [Snippets 164](../../snippets/164/DESIGN.md) · Tapping Monday&#x27;s plus grows a dark menu with Recipe, Note, Random Recipe and Section.
 - [Shots 0205](../../shots/0205/DESIGN.md) · When the user taps the plus button on a meal plan day, a custom context menu appears.
 
 ## Patterns to study
-
-### [Plus Menu Section Expand](../../snippets/164/DESIGN.md)
-
-[<img src="../../../library/by-app/Crouton/snippets/164-plus-menu-section-expand-pill-insert-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Crouton/snippets/164-plus-menu-section-expand-pill-insert-interaction/video.mp4)
-
-Two dark day cards for Monday and Tuesday each say No recipes under a header with a blue plus. Tapping Monday&#x27;s plus grows a dark menu with Recipe, Note, Random Recipe and Section. Tapping Section unfolds Breakfast, Lunch, Dinner and Dessert while the rows above shrink and dim. Picking Breakfast folds the menu back into the plus and a Breakfast pill slides into Monday. Adding another meal makes Monday taller and pushes Tuesday down. Tap the plus, tap Section, then pick a meal type; repeat to add another.
 
 ### [Crouton Pick Meal Type Menu](../../shots/0205/DESIGN.md)
 
@@ -35,7 +28,7 @@ When the user taps the plus button on a meal plan day, a custom context menu app
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#000000` `#232326` `#010001` `#29292D` `#1A1A1E` `#111113`. Median sampled brightness is 27/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#010001` `#252327` `#18181A` `#020001` `#232326` `#272629`. Median sampled brightness is 27/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -46,4 +39,3 @@ Frequently sampled colors across the clips include `#000000` `#232326` `#010001`
 ## All examples
 
 - [Shots 0205 · Crouton Pick Meal Type Menu](../../shots/0205/DESIGN.md) · [Video](../../../library/by-app/Crouton/shots/0205-crouton-pick-meal-type-menu/video.mp4)
-- [Snippets 164 · Plus Menu Section Expand](../../snippets/164/DESIGN.md) · [Video](../../../library/by-app/Crouton/snippets/164-plus-menu-section-expand-pill-insert-interaction/video.mp4)

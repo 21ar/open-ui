@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 0601 · Opal Splash](../../shots/0601/DESIGN.md)
-- Poster · [Storyboards 010 · Opal Splash](../../storyboards/010/DESIGN.md)
 
 The app launches into a minimalist dark splash screen featuring a central white emblem. Circular brand text smoothly rotates and reveals itself around the emblem. Once loaded, the splash screen elements scale up and fade out, seamlessly transitioning into the main dashboard where the central iridescent 3D gem and statistics slide up into place with a subtle, premium ease.
 

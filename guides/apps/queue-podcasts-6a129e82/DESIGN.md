@@ -10,24 +10,24 @@ Queue is a simple podcast app that organizes new episodes from your subscription
 
 ## Interaction vocabulary
 
-15 distinct recordings · median clip length 5.53 s
+12 distinct recordings · median clip length 4.06 s
 
-Button (13) · Fade (13) · Spring Physics (10) · Color (9) · Slide (8) · Tap (8) · Text (8) · Blur (7) · Card (7) · Grow (7)
+Button (10) · Fade (10) · Spring Physics (8) · Card (6) · Color (6) · Slide (6) · Tap (6) · Text (6) · Blur (5) · Grow (5)
 
 ## Input and response
 
-- [Snippets 032](../../snippets/032/DESIGN.md) · Tapping it washes the pill to bright yellow, it narrows a little, and the trailing d slips down and fades so it reads Subscribe.
-- [Snippets 076](../../snippets/076/DESIGN.md) · Tapping the arrow on the right fills the bar to the start of the next chapter at once and updates both times, while the old title drifts left and blurs out as the new one slides in from the right and sharpens.
-- [Snippets 135](../../snippets/135/DESIGN.md) · It plays on its own; tap anywhere to start it again.
 - [Shots 0717](../../shots/0717/DESIGN.md) · This staggered reveal creates a polished, premium feel that guides the user&#x27;s eye naturally down the page.
+- [Shots 0718](../../shots/0718/DESIGN.md) · Tapping the chapter title opens a bottom-sheet style menu listing all chapters.
+- [Shots 0724](../../shots/0724/DESIGN.md) · When the user taps the green &#x27;Subscribe&#x27; button, it transitions into a light gray &#x27;Subscribed&#x27; state.
+- [Shots 0725](../../shots/0725/DESIGN.md) · As the user scrolls through the page, the header containing the logo and navigation tabs remains sticky at the top of the sheet.
 
 ## Patterns to study
 
-### [Chapter Title Dissolve Progress Bar Interaction](../../snippets/076/DESIGN.md)
+### [Queue Chapter Switch Interaction](../../shots/0718/DESIGN.md)
 
-[<img src="../../../library/by-app/Queue/snippets/076-chapter-title-dissolve-progress-bar-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Queue/snippets/076-chapter-title-dissolve-progress-bar-interaction/video.mp4)
+[<img src="../../../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/video.mp4)
 
-A chapter title with a tiny triangle sits above a thin progress bar split into ten segments of different lengths, with the time played and the time left underneath, on a pale page. Tapping the arrow on the right fills the bar to the start of the next chapter at once and updates both times, while the old title drifts left and blurs out as the new one slides in from the right and sharpens. The clock keeps ticking from there. Tap the arrow to skip to the next chapter.
+This interaction showcases a refined podcast player interface. Users can skip chapters inline using forward/backward arrows, which triggers a smooth horizontal slide-and-fade transition of the chapter title while updating the segmented progress bar. Tapping the chapter title opens a bottom-sheet style menu listing all chapters. The menu slides up with a subtle spring, allowing users to scroll and select a chapter, which instantly updates the player state and progress indicator.
 
 ### [Queue Subscribed Logo Flip Animation](../../shots/1099/DESIGN.md)
 
@@ -43,7 +43,7 @@ The onboarding sequence begins with a dynamic stream of blurred podcast artwork 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#F6F4F7` `#EFEDF0` `#F9F4F7` `#F7F5F9` `#F7F3F6` `#F4F2F6`. Median sampled brightness is 225/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#F6F4F7` `#EFEDF0` `#F9F4F7` `#F7F5F9` `#F7F3F6` `#F3F0F4`. Median sampled brightness is 224/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -65,6 +65,3 @@ Frequently sampled colors across the clips include `#F6F4F7` `#EFEDF0` `#F9F4F7`
 - [Shots 0719 · Queue Emoji Pop Animation](../../shots/0719/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0719-queue-emoji-pop-animation/video.mp4)
 - [Shots 0718 · Queue Chapter Switch Interaction](../../shots/0718/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0718-queue-chapter-switch-interaction/video.mp4)
 - [Shots 0717 · Queue Podcast Detail Sheet](../../shots/0717/DESIGN.md) · [Video](../../../library/by-app/Queue/shots/0717-queue-podcast-detail-sheet/video.mp4)
-- [Snippets 135 · Update Button Shimmer Sweep](../../snippets/135/DESIGN.md) · [Video](../../../library/by-app/Queue/snippets/135-update-button-shimmer-sweep-animation/video.mp4)
-- [Snippets 076 · Chapter Title Dissolve Progress Bar Interaction](../../snippets/076/DESIGN.md) · [Video](../../../library/by-app/Queue/snippets/076-chapter-title-dissolve-progress-bar-interaction/video.mp4)
-- [Snippets 032 · Subscribe Button Change Interaction](../../snippets/032/DESIGN.md) · [Video](../../../library/by-app/Queue/snippets/032-subscribe-button-change-interaction/video.mp4)

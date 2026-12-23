@@ -10,13 +10,12 @@ SeatGeek lets fans buy, sell, and transfer event tickets for concerts and sports
 
 ## Interaction vocabulary
 
-3 distinct recordings · median clip length 8.80 s
+2 distinct recordings · median clip length 7.15 s
 
-Button (3) · Fade (3) · Grow (3) · Reveal (3) · Badge (2) · Bottom Sheet (2) · Card (2) · Map (2) · Picker (2) · Slide (2)
+Button (2) · Fade (2) · Grow (2) · Reveal (2) · Badge (1) · Bottom Sheet (1) · Card (1) · Color (1) · Get Started (1) · Illustration (1)
 
 ## Input and response
 
-- [Snippets 114](../../snippets/114/DESIGN.md) · Tapping a section tints it, grows its dot and pops a black price pin up from the dot with a quick, slightly bouncy rise.
 - [Shots 0310](../../shots/0310/DESIGN.md) · Tapping a ticket quantity updates the map with green availability indicators.
 
 ## Patterns to study
@@ -27,12 +26,6 @@ Button (3) · Fade (3) · Grow (3) · Reveal (3) · Badge (2) · Bottom Sheet (2
 
 Upon app launch, the full-screen red splash screen with the SeatGeek logo smoothly scales down and morphs into a stadium scoreboard. Simultaneously, a dark, detailed stadium illustration scales up and fades in around it, creating a seamless sense of depth. Below the illustration, the onboarding text and action buttons (&quot;Sign up&quot; and &quot;Log in&quot;) slide up from the bottom with a subtle stagger, completing the transition from splash to onboarding.
 
-### [Seat Map Section Price Pin](../../snippets/114/DESIGN.md)
-
-[<img src="../../../library/by-app/SeatGeek/snippets/114-seat-map-section-price-pin-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/SeatGeek/snippets/114-seat-map-section-price-pin-interaction/video.mp4)
-
-A grey venue map sits on a pale screen, with a dark stage at the top and four curved rings of numbered seating sections below it. Each section shows a small green dot, and one red dot marks the priciest seats near the stage. Tapping a section tints it, grows its dot and pops a black price pin up from the dot with a quick, slightly bouncy rise. Tapping another section moves the tint and the pin there. Tap a section to see its price, and tap the space around the map to clear it.
-
 ### [SeatGeek Ticket and Section Picker](../../shots/0310/DESIGN.md)
 
 [<img src="../../../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/image-0.png" width="184" alt="Reference">](../../../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/video.mp4)
@@ -41,7 +34,7 @@ The interaction begins with a smooth transition from an event listing to a skele
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#E7E9EF` `#FDFBFE` `#B7C0B1` `#E5E5E7` `#DFEAD8` `#DFEBD9`. Median sampled brightness is 216/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#E5E5E7` `#292420` `#8E8375` `#EAECF0` `#E8EBF0`. Median sampled brightness is 200/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -53,4 +46,3 @@ Frequently sampled colors across the clips include `#E7E9EF` `#FDFBFE` `#B7C0B1`
 
 - [Shots 0311 · SeatGeek Splash](../../shots/0311/DESIGN.md) · [Video](../../../library/by-app/SeatGeek/shots/0311-seatgeek-splash/video.mp4)
 - [Shots 0310 · SeatGeek Ticket and Section Picker](../../shots/0310/DESIGN.md) · [Video](../../../library/by-app/SeatGeek/shots/0310-seatgeek-ticket-and-section-picker/video.mp4)
-- [Snippets 114 · Seat Map Section Price Pin](../../snippets/114/DESIGN.md) · [Video](../../../library/by-app/SeatGeek/snippets/114-seat-map-section-price-pin-interaction/video.mp4)

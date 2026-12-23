@@ -10,16 +10,16 @@ Bevel is a health and fitness tracker that turns daily biometric data into perso
 
 ## Interaction vocabulary
 
-13 distinct recordings · median clip length 6.55 s
+12 distinct recordings · median clip length 9.19 s
 
-Fade (11) · Button (9) · Tap (9) · Card (7) · Slide (7) · Illustration (6) · Spring Physics (6) · Bottom Sheet (5) · Icon (5) · Onboarding (5)
+Fade (10) · Button (8) · Tap (8) · Card (7) · Slide (7) · Illustration (6) · Onboarding (5) · Progress (5) · Spring Physics (5) · Bottom Sheet (4)
 
 ## Input and response
 
-- [Snippets 040](../../snippets/040/DESIGN.md) · Pressing it swells it by about a fifth and fills it lavender, and on release the plus turns into a cross.
 - [Shots 0014](../../shots/0014/DESIGN.md) · Tapping the minus and plus buttons adjusts the caffeine dosage, which is represented visually by a cup illustration.
 - [Shots 0016](../../shots/0016/DESIGN.md) · Tapping the &#x27;Next&#x27; button triggers a horizontal slide transition to the next screen.
 - [Shots 0453](../../shots/0453/DESIGN.md) · Tapping a circular metric ring on the dashboard smoothly transitions to a detailed view.
+- [Shots 1100](../../shots/1100/DESIGN.md) · When the user taps the &#x27;Continue&#x27; button, the onboarding flow transitions to the next step.
 
 ## Patterns to study
 
@@ -35,15 +35,15 @@ In the Bevel app, selecting an AI intelligence personality presents a modal caro
 
 The onboarding experience guides users through key health metrics (Strain, Recovery, and Sleep) using a linear step-by-step structure. Tapping the &#x27;Next&#x27; button triggers a horizontal slide transition to the next screen. Upon arrival, the main circular progress ring animates by drawing itself with a subtle springy overshoot. Simultaneously, the informational list items below fade and slide up in a staggered sequence, creating a polished, premium feel that keeps the user engaged without overwhelming them.
 
-### [Plus Button Menu Pop Interaction](../../snippets/040/DESIGN.md)
+### [Bevel Energy Bank Indicator](../../shots/0012/DESIGN.md)
 
-[<img src="../../../library/by-app/Bevel/snippets/040-plus-button-menu-pop-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Bevel/snippets/040-plus-button-menu-pop-interaction/video.mp4)
+[<img src="../../../library/by-app/Bevel/shots/0012-bevel-energy-bank-indicator/image-0.png" width="184" alt="Reference">](../../../library/by-app/Bevel/shots/0012-bevel-energy-bank-indicator/video.mp4)
 
-A round dark button with a plus sits at the bottom right. Pressing it swells it by about a fifth and fills it lavender, and on release the plus turns into a cross. At the same time a dark rounded panel above it comes into focus, growing slightly from a blur into a grid of nine round actions with short labels. Tapping again turns the cross back and the menu fades away into a blur. Tap the plus to open the menu, and tap it again to close it.
+The interaction begins with a minimal loading state featuring a grayed-out battery outline and a spinning loading indicator. Once the data loads, the battery icon smoothly fills with a vibrant green gradient and a bold percentage readout. Simultaneously, the background behind the battery glows with a soft green light. Below, the loading card is replaced by detailed stat cards (&#x27;Total Charged&#x27; and &#x27;Total Drained&#x27;) and a coaching card, which fade and slide up into place with a subtle staggered spring motion.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#17191B` `#131618` `#F0F0F4` `#1A1C1F`. Median sampled brightness is 84/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#17191B` `#F0F0F4` `#1A1C1F` `#DDD8DD`. Median sampled brightness is 123/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -65,4 +65,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#17191B`
 - [Shots 0016 · Bevel Onboarding](../../shots/0016/DESIGN.md) · [Video](../../../library/by-app/Bevel/shots/0016-bevel-onboarding/video.mp4)
 - [Shots 0014 · Bevel Log Caffeine Slider](../../shots/0014/DESIGN.md) · [Video](../../../library/by-app/Bevel/shots/0014-bevel-log-caffeine-slider/video.mp4)
 - [Shots 0012 · Bevel Energy Bank Indicator](../../shots/0012/DESIGN.md) · [Video](../../../library/by-app/Bevel/shots/0012-bevel-energy-bank-indicator/video.mp4)
-- [Snippets 040 · Plus Button Menu Pop Interaction](../../snippets/040/DESIGN.md) · [Video](../../../library/by-app/Bevel/snippets/040-plus-button-menu-pop-interaction/video.mp4)

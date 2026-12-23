@@ -16,10 +16,10 @@ Workout (5) · Button (4) · Fade (4) · Tap (4) · Morph (3) · Slide (3) · St
 
 ## Input and response
 
-- [Shots 0861](../../shots/0861/DESIGN.md) · Upon tapping the &#x27;Get started&#x27; button, the bottom sheet dynamically expands its height to accommodate new content.
 - [Shots 0510](../../shots/0510/DESIGN.md) · Tapping individual bars in the weekly graph highlights them in red and updates the daily metrics above using a combination of vertical slide and directional blur.
 - [Shots 0856](../../shots/0856/DESIGN.md) · Tapping the &#x27;stop&#x27; button smoothly splits it into two secondary actions: &#x27;resume&#x27; and &#x27;finish&#x27;.
 - [Shots 0858](../../shots/0858/DESIGN.md) · Upon tapping the &#x27;Done&#x27; button, the onboarding bottom sheet slides downwards off-screen, revealing the main activity tracking dashboard underneath.
+- [Shots 0861](../../shots/0861/DESIGN.md) · Upon tapping the &#x27;Get started&#x27; button, the bottom sheet dynamically expands its height to accommodate new content.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ This interaction showcases a highly polished stats view in a running app. Tappin
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#A7A5AC` `#FBF9FD` `#FBF8FD` `#16131A` `#ECE9F3` `#2C2834`. Median sampled brightness is 199/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FBF9FD` `#A7A5AC` `#FBF8FD` `#16131A` `#ECE9F3` `#FBF9FC`. Median sampled brightness is 199/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -58,4 +58,3 @@ Frequently sampled colors across the clips include `#A7A5AC` `#FBF9FD` `#FBF8FD`
 - [Shots 0857 · Miles Numbers Countdown Flip Animation](../../shots/0857/DESIGN.md) · [Video](../../../library/by-app/Miles/shots/0857-miles-numbers-countdown-flip-animation/video.mp4)
 - [Shots 0856 · Miles Hold to Finish Interaction](../../shots/0856/DESIGN.md) · [Video](../../../library/by-app/Miles/shots/0856-miles-hold-to-finish-interaction/video.mp4)
 - [Shots 0510 · Miles Graph Scroll Interaction](../../shots/0510/DESIGN.md) · [Video](../../../library/by-app/Miles/shots/0510-miles-graph-scroll-interaction/video.mp4)
-- [Storyboards 001 · Miles Permission Sheet Morph Interaction](../../storyboards/001/DESIGN.md) · [Video](../../../library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/video.mp4)

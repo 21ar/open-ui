@@ -10,23 +10,22 @@ Google Photos stores, backs up, and edits pictures and videos using automated to
 
 ## Interaction vocabulary
 
-7 distinct recordings · median clip length 6.03 s
+6 distinct recordings · median clip length 6.68 s
 
-Google (7) · Card (6) · Icon (4) · Loading (4) · Morph (4) · Progress (4) · Sequence (4) · Spin (4) · Fade (3) · Gallery (3)
+Google (6) · Card (5) · Morph (4) · Fade (3) · Icon (3) · Loading (3) · Progress (3) · Sequence (3) · Spin (3) · AI (2)
 
 ## Input and response
 
-- [Snippets 055](../../snippets/055/DESIGN.md) · Tap to watch the mark turn into the status again.
 - [Shots 0019](../../shots/0019/DESIGN.md) · Once stacked, the grid scrolls vertically to reveal the next set of photos (e.g., dogs, tropical landscapes), which repeat the stacking sequence.
 - [Shots 0157](../../shots/0157/DESIGN.md) · Tapping the top toggle switch transitions the app between the standard Google Search feed and the Gemini AI assistant interface.
 
 ## Patterns to study
 
-### [Backup Status Pill Spin Animation](../../snippets/055/DESIGN.md)
+### [Google Photos Logo Spin to Backup Loader Animation](../../shots/1441/DESIGN.md)
 
-[<img src="../../../library/by-app/Google%20Photos/snippets/055-backup-status-pill-spin-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Google%20Photos/snippets/055-backup-status-pill-spin-animation/video.mp4)
+[<img src="../../../library/by-app/Google%20Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Google%20Photos/shots/1441-google-photos-logo-spin-to-backup-loader-animation/video.mp4)
 
-A small four petal mark gives a quick quarter turn and fades out. In its place a dark capsule grows out to the right, a thin loader starts spinning at its start, and the words Preparing backup fade in. They soon swap for Backing up photos while the loader keeps turning. Tap to watch the mark turn into the status again.
+In the Google Photos header, a small dark status pill displays backup status accompanied by a spinning circular loader icon. When interacted with, the compact pill animates smoothly downwards, expanding into a full-width card container that reveals details such as photo count, an animated progress ring, and remaining time. The main view header slides down to accommodate the newly opened status card.
 
 ### [Google Photos Feature Intro Bottom Sheet](../../shots/0019/DESIGN.md)
 
@@ -42,7 +41,7 @@ Tapping the top toggle switch transitions the app between the standard Google Se
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#000001` `#111114` `#232326` `#202020` `#FDFBFE` `#1A191B`. Median sampled brightness is 30/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#000001` `#232326` `#FDFBFE` `#1A191B` `#161417` `#2B2B2E`. Median sampled brightness is 22/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -58,4 +57,3 @@ Frequently sampled colors across the clips include `#000001` `#111114` `#232326`
 - [Shots 1370 · Google Photos Wiggly Circular Progress](../../shots/1370/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/1370-google-photos-wiggly-circular-progress/video.mp4)
 - [Shots 0157 · Google Search Gemini Toggle](../../shots/0157/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/0157-google-search-gemini-toggle/video.mp4)
 - [Shots 0019 · Google Photos Feature Intro Bottom Sheet](../../shots/0019/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/shots/0019-google-photos-feature-intro-bottom-sheet/video.mp4)
-- [Snippets 055 · Backup Status Pill Spin Animation](../../snippets/055/DESIGN.md) · [Video](../../../library/by-app/Google%20Photos/snippets/055-backup-status-pill-spin-animation/video.mp4)

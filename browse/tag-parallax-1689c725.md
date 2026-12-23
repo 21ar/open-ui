@@ -56,4 +56,3 @@
 - Shots · [Sunlitt Gyroscope Sun Position Onboarding](shots-39.md#entry-0122)
 - Shots · [Citymapper Scroll to View Hidden Art](shots-39.md#entry-0111)
 - Shots · [Netflix Gyroscope Card Interaction](shots-91.md#entry-0105)
-- Storyboards · [Apple Invites Intro Carousel Animation](storyboards-2.md#entry-036)

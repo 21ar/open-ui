@@ -26,7 +26,3 @@
 - Shots · [Waterllama Add Water Slider](shots-35.md#entry-0171)
 - Shots · [Retro Get Started](shots-2.md#entry-0141)
 - Shots · [Mymind Serendipity Waitlist](shots-76.md#entry-0056)
-- Snippets · [Voice Button Thinking Pill Shimmer Interaction](snippets-2.md#entry-138)
-- Snippets · [Glass Orb Create Button Gradient Animation](snippets-6.md#entry-041)
-- Snippets · [Checkbox Rows Square Pulse Interaction](snippets-6.md#entry-039)
-- Storyboards · [Fuse Intro Value Prop Cycle Animation](storyboards-2.md#entry-047)

@@ -10,16 +10,16 @@ Quartr is a finance app for professionals and investors to monitor live earnings
 
 ## Interaction vocabulary
 
-7 distinct recordings · median clip length 7.80 s
+6 distinct recordings · median clip length 10.36 s
 
-Fade (5) · Tap (5) · Bottom Sheet (4) · Button (4) · Checkmark (4) · Icon (4) · Spring Physics (4) · Card (3) · Grow (3) · Notification (3)
+Fade (4) · Tap (4) · Bottom Sheet (3) · Button (3) · Checkmark (3) · Icon (3) · Progress (3) · Slide (3) · Spring Physics (3) · Card (2)
 
 ## Input and response
 
-- [Snippets 039](../../snippets/039/DESIGN.md) · A dark rounded card holds four rows, each with a small gray icon, a name and a rounded square box on the right, all filled.
 - [Shots 1704](../../shots/1704/DESIGN.md) · Tapping on notification category toggles triggers a springy micro-interaction.
 - [Shots 1748](../../shots/1748/DESIGN.md) · The slider thumb responds to the drag gesture, gliding fluidly across the segmented timeline bar.
 - [Shots 1819](../../shots/1819/DESIGN.md) · During the onboarding flow, a bottom sheet prompts the user to personalize their experience.
+- [Shots 1820](../../shots/1820/DESIGN.md) · When a user taps a list item to select it, the checkbox icon performs a quick pulse animation with a subtle spring overshoot.
 
 ## Patterns to study
 
@@ -29,11 +29,11 @@ Fade (5) · Tap (5) · Bottom Sheet (4) · Button (4) · Checkmark (4) · Icon (
 
 During onboarding, the user selects companies from a 4-column logo grid. Tapping a card crossfades the logo to a checkmark icon while an accordion-style row of contextual suggestions smoothly slides open underneath, pushing subsequent grid rows downward. A brief circular spinner appears before new suggestion cards fade into view. Simultaneously, the bottom sticky action bar updates its primary action button from &#x27;Skip&#x27; to &#x27;Continue&#x27; and increments the &#x27;Following X companies&#x27; counter dynamically with each selected card.
 
-### [Checkbox Rows Square Pulse Interaction](../../snippets/039/DESIGN.md)
+### [Quartr Selection Liquid Glass Pulse Interaction](../../shots/1820/DESIGN.md)
 
-[<img src="../../../library/by-app/Quartr/snippets/039-checkbox-rows-square-pulse-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Quartr/snippets/039-checkbox-rows-square-pulse-interaction/video.mp4)
+[<img src="../../../library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Quartr/shots/1820-quartr-selection-liquid-glass-pulse-interaction/video.mp4)
 
-A dark rounded card holds four rows, each with a small gray icon, a name and a rounded square box on the right, all filled. Tapping a row shrinks the inner square to nothing in a blink and dims the outline. Tapping again grows it back with a short spring, so it overshoots a little and settles, like a small pulse. Each row keeps its own state. Tap any row to clear or fill its square.
+When a user taps a list item to select it, the checkbox icon performs a quick pulse animation with a subtle spring overshoot. Simultaneously, a liquid glass effect, a soft, blurred glow, appears behind the selected row, providing high-end visual feedback. The interaction is fast and responsive, using subtle spring physics to make the selection feel tactile and premium within a dark-themed bottom sheet.
 
 ### [Quartr Scrub Timeline Chapter Text Interaction](../../shots/1748/DESIGN.md)
 
@@ -43,7 +43,7 @@ While scrubbing the audio playback timeline, the current timestamp and chapter t
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#121212` `#000000` `#2A2A2D` `#101010` `#191919` `#151515`. Median sampled brightness is 45/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#121212` `#000000` `#2A2A2D` `#101010` `#151515` `#141414`. Median sampled brightness is 53/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -59,4 +59,3 @@ Frequently sampled colors across the clips include `#121212` `#000000` `#2A2A2D`
 - [Shots 1819 · Quartr Logo Auto Carousel in Sheet Animation](../../shots/1819/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1819-quartr-logo-auto-carousel-in-sheet-animation/video.mp4)
 - [Shots 1748 · Quartr Scrub Timeline Chapter Text Interaction](../../shots/1748/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1748-quartr-scrub-timeline-chapter-text-interaction/video.mp4)
 - [Shots 1704 · Quartr Preferences Checkbox Pulse Interaction](../../shots/1704/DESIGN.md) · [Video](../../../library/by-app/Quartr/shots/1704-quartr-preferences-checkbox-pulse-interaction/video.mp4)
-- [Snippets 039 · Checkbox Rows Square Pulse Interaction](../../snippets/039/DESIGN.md) · [Video](../../../library/by-app/Quartr/snippets/039-checkbox-rows-square-pulse-interaction/video.mp4)

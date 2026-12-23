@@ -10,24 +10,23 @@ I am is a daily affirmation app designed to build self-esteem and reduce negativ
 
 ## Interaction vocabulary
 
-6 distinct recordings · median clip length 7.83 s
+5 distinct recordings · median clip length 6.80 s
 
-Fade (5) · Grow (5) · Illustration (5) · Button (4) · Onboarding (4) · Pulse (4) · Progress (3) · Reveal (3) · Sequence (3) · Shrink (3)
+Fade (4) · Grow (4) · Illustration (4) · Onboarding (4) · Button (3) · Pulse (3) · Sequence (3) · Get Started (2) · Idle Animation (2) · Intro (2)
 
 ## Input and response
 
-- [Snippets 070](../../snippets/070/DESIGN.md) · Tap anywhere to play it again.
 - [Shots 1329](../../shots/1329/DESIGN.md) · This idle animation features a delicate line-art illustration of a hand holding a bell.
 - [Shots 1619](../../shots/1619/DESIGN.md) · The line-art illustration of hands holding a book features floating elements like stars and a crescent moon that gently fade in, scale, and rotate.
 - [Shots 1624](../../shots/1624/DESIGN.md) · A subtle &#x27;Swipe up&#x27; indicator guides the user.
 
 ## Patterns to study
 
-### [Streak Plant Line Drawing Animation](../../snippets/070/DESIGN.md)
+### [I am Daily Habit Sheet Check and Illustration Animation](../../shots/1617/DESIGN.md)
 
-[<img src="../../../library/by-app/I%20am/snippets/070-streak-plant-line-drawing-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/I%20am/snippets/070-streak-plant-line-drawing-animation/video.mp4)
+[<img src="../../../library/by-app/I%20am/shots/1617-i-am-daily-habit-sheet-check-and-illustration-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/I%20am/shots/1617-i-am-daily-habit-sheet-check-and-illustration-animation/video.mp4)
 
-A large serif 1 pops up from small on a soft paper background while the first circle in a row of weekdays fills coral, gets a white tick and wobbles before settling. Thin ink lines then draw a plant from the ground up: the trunk, a long lower blade, a small inner leaf, the rising stem and finally the top blade, over about six seconds. Tiny four point sparkles flash around it and throw out a ring of fine marks as they fade. Tap anywhere to play it again.
+When the habit sheet loads, a minimalist line-art leaf dynamically draws its paths from the base. Delicate sparkle accents scale and fade in around the growing leaf, while the calendar streak below highlights the active day.
 
 ### [I am Set Up Lock Screen Widgets Animation](../../shots/1330/DESIGN.md)
 
@@ -43,7 +42,7 @@ The interaction begins with a peaceful, sunlit background and a centered welcome
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FAF8F9` `#F5F0EF` `#F2D5C6` `#F0DED5` `#F3EEED` `#E7D5CC`. Median sampled brightness is 210/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#F5F0EF` `#F2D5C6` `#F0DED5` `#FAF8F9` `#E7D5CC` `#F2D6C5`. Median sampled brightness is 209/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -58,4 +57,3 @@ Frequently sampled colors across the clips include `#FAF8F9` `#F5F0EF` `#F2D5C6`
 - [Shots 1617 · I am Daily Habit Sheet Check and Illustration Animation](../../shots/1617/DESIGN.md) · [Video](../../../library/by-app/I%20am/shots/1617-i-am-daily-habit-sheet-check-and-illustration-animation/video.mp4)
 - [Shots 1330 · I am Set Up Lock Screen Widgets Animation](../../shots/1330/DESIGN.md) · [Video](../../../library/by-app/I%20am/shots/1330-i-am-set-up-lock-screen-widgets-animation/video.mp4)
 - [Shots 1329 · I am Allow Notifications Bell Animation](../../shots/1329/DESIGN.md) · [Video](../../../library/by-app/I%20am/shots/1329-i-am-allow-notifications-bell-animation/video.mp4)
-- [Snippets 070 · Streak Plant Line Drawing Animation](../../snippets/070/DESIGN.md) · [Video](../../../library/by-app/I%20am/snippets/070-streak-plant-line-drawing-animation/video.mp4)

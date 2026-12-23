@@ -35,4 +35,3 @@ Frequently sampled colors across the clips include `#030305` `#020204` `#030104`
 ## All examples
 
 - [Shots 1464 · Nike Jordan Logo Scale Splash](../../shots/1464/DESIGN.md) · [Video](../../../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4)
-- [Storyboards 041 · Nike Jordan Logo Scale Splash](../../storyboards/041/DESIGN.md) · [Video](../../../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4)

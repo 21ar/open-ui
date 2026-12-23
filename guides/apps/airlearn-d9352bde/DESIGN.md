@@ -10,16 +10,16 @@ Airlearn is a language learning app that teaches vocabulary and cultural context
 
 ## Interaction vocabulary
 
-10 distinct recordings · median clip length 5.58 s
+9 distinct recordings · median clip length 4.10 s
 
-Gamification (8) · Illustration (8) · Reward (7) · Sound (6) · Idle Animation (5) · Mascot (5) · Text (5) · Button (4) · Counter (4) · Particles (4)
+Illustration (8) · Gamification (7) · Reward (6) · Idle Animation (5) · Mascot (5) · Sound (5) · Button (4) · Particles (4) · Sequence (4) · Text (4)
 
 ## Input and response
 
-- [Snippets 071](../../snippets/071/DESIGN.md) · Just as it nears the end, the total ticks up from 300 XP to 500 XP and holds.
 - [Shots 0809](../../shots/0809/DESIGN.md) · Starting from a profile edge-on view, it spins 90 degrees to face the user.
 - [Shots 0811](../../shots/0811/DESIGN.md) · The interactive elements, including the &#x27;Next lesson&#x27; button and progress indicators, remain static but clear, ensuring the user&#x27;s achievement is the central focus before they proceed.
 - [Shots 0812](../../shots/0812/DESIGN.md) · The rotation is snappy with a subtle springy bounce upon settling, drawing attention to a seasonal promotion without disrupting the user experience.
+- [Shots 0813](../../shots/0813/DESIGN.md) · The text updates to display the unlocked coins, and a &#x27;Continue&#x27; button smoothly slides up from the bottom to guide the user forward.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ Upon completing a lesson, the screen celebrates the user&#x27;s progress with a 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#FDFBFC` `#66C8E6` `#FCFCFE` `#F7FBFD` `#ACE3FC`. Median sampled brightness is 220/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#FCFCFE` `#F7FBFD` `#ACE3FC` `#927F5F` `#71C7F8`. Median sampled brightness is 221/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -62,4 +62,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FDFBFC` `#66C8E6`
 - [Shots 0810 · Airlearn Lessons Bar Fill and XP Text Animation](../../shots/0810/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0810-airlearn-lessons-bar-fill-and-xp-text-animation/video.mp4)
 - [Shots 0809 · Airlearn League Badge Reveal Animation](../../shots/0809/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0809-airlearn-league-badge-reveal-animation/video.mp4)
 - [Shots 0808 · Airlearn Page Loading Animation](../../shots/0808/DESIGN.md) · [Video](../../../library/by-app/Airlearn/shots/0808-airlearn-page-loading-animation/video.mp4)
-- [Snippets 071 · Lesson Bar Fill XP Count Animation](../../snippets/071/DESIGN.md) · [Video](../../../library/by-app/Airlearn/snippets/071-lesson-bar-fill-xp-count-animation/video.mp4)

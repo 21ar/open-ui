@@ -10,24 +10,24 @@ Alma is a nutrition tracker and coach for people managing specific dietary goals
 
 ## Interaction vocabulary
 
-10 distinct recordings · median clip length 5.31 s
+8 distinct recordings · median clip length 5.39 s
 
-Onboarding (10) · Card (8) · Fade (8) · Blur (5) · Grow (5) · Sequence (5) · Spring Physics (5) · Badge (4) · Button (4) · Get Started (4)
+Onboarding (8) · Card (6) · Fade (6) · Blur (4) · Get Started (4) · Grow (4) · Spring Physics (4) · Badge (3) · Button (3) · Carousel (3)
 
 ## Input and response
 
-- [Snippets 033](../../snippets/033/DESIGN.md) · A green pill reads Hold to commit, under a white card showing a week of check marks.
-- [Snippets 056](../../snippets/056/DESIGN.md) · Watch the ring fill; it plays again on its own, or tap to replay it.
 - [Shots 1629](../../shots/1629/DESIGN.md) · Each swipe triggers a coordinated horizontal slide of the main card illustration, a crossfade of the descriptive text below, and an update to the page indicator dots.
 - [Shots 1630](../../shots/1630/DESIGN.md) · Upon tapping the floating action button, the screen transitions into a search and input interface.
+- [Shots 1632](../../shots/1632/DESIGN.md) · The interaction begins with a smooth scroll through a personalized health goals dashboard featuring colorful bubble graphs.
+- [Shots 1664](../../shots/1664/DESIGN.md) · The grid is split into three vertical columns that continuously scroll in alternating directions: the left and right columns scroll downwards, while the middle column scrolls upwards.
 
 ## Patterns to study
 
-### [Hold to Commit Fill Glow Interaction](../../snippets/033/DESIGN.md)
+### [Alma Hold to Commit Button Fill Interaction](../../shots/1867/DESIGN.md)
 
-[<img src="../../../library/by-app/Alma/snippets/033-hold-to-commit-fill-glow-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Alma/snippets/033-hold-to-commit-fill-glow-interaction/video.mp4)
+[<img src="../../../library/by-app/Alma/shots/1867-alma-hold-to-commit-button-fill-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Alma/shots/1867-alma-hold-to-commit-button-fill-interaction/video.mp4)
 
-A green pill reads Hold to commit, under a white card showing a week of check marks. Pressing it dips the button slightly and a lighter band sweeps in from the left. As the band grows, an orange and yellow glow climbs up behind the button and the card above softens into a blur and fades. Letting go early drains the band back in about a fifth of a second. Press and hold the button for two seconds, or let go early to drain it.
+On a goal confirmation screen, the user presses and holds the &#x27;Hold to commit&#x27; button at the bottom. As the button is held, an inner fill tracks progress until completion. The background UI immediately blurs into a soft ambient gradient, and a large circular green checkmark badge scales up and settles with subtle spring physics in the center. After a brief pause, the entire blurred confirmation view smoothly cross-fades into the next onboarding screen.
 
 ### [Alma Track Interaction](../../shots/1630/DESIGN.md)
 
@@ -43,7 +43,7 @@ This onboarding flow showcases a value proposition carousel. Swiping horizontall
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#F0EFE5` `#FDFDFD` `#FCFBF0` `#FBF9F7` `#EFEEE1` `#EFEEE4`. Median sampled brightness is 221/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#F0EFE5` `#FDFDFD` `#FCFBF0` `#FBF9F7` `#F5F2E8` `#E2E1D7`. Median sampled brightness is 218/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -61,5 +61,3 @@ Frequently sampled colors across the clips include `#F0EFE5` `#FDFDFD` `#FCFBF0`
 - [Shots 1632 · Alma Hold to Accept Goals Interaction](../../shots/1632/DESIGN.md) · [Video](../../../library/by-app/Alma/shots/1632-alma-hold-to-accept-goals-interaction/video.mp4)
 - [Shots 1630 · Alma Track Interaction](../../shots/1630/DESIGN.md) · [Video](../../../library/by-app/Alma/shots/1630-alma-track-interaction/video.mp4)
 - [Shots 1629 · Alma Intro Value Prop Carousel Swipe Animation](../../shots/1629/DESIGN.md) · [Video](../../../library/by-app/Alma/shots/1629-alma-intro-value-prop-carousel-swipe-animation/video.mp4)
-- [Snippets 056 · Score Ring Fill Count Animation](../../snippets/056/DESIGN.md) · [Video](../../../library/by-app/Alma/snippets/056-score-ring-fill-count-animation/video.mp4)
-- [Snippets 033 · Hold to Commit Fill Glow Interaction](../../snippets/033/DESIGN.md) · [Video](../../../library/by-app/Alma/snippets/033-hold-to-commit-fill-glow-interaction/video.mp4)

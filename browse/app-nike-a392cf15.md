@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4"><img src="../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-a392cf15.md"><strong>Nike</strong></a><br><a href="../browse/shots-25.md#entry-1464">Nike Jordan Logo Scale Splash</a></td><td width="33%" valign="top"><a href="../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4"><img src="../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-a392cf15.md"><strong>Nike</strong></a><br><a href="../browse/storyboards-2.md#entry-041">Nike Jordan Logo Scale Splash</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/video.mp4"><img src="../library/by-app/Nike/shots/1464-nike-jordan-logo-scale-splash/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-nike-a392cf15.md"><strong>Nike</strong></a><br><a href="../browse/shots-25.md#entry-1464">Nike Jordan Logo Scale Splash</a></td></tr>
 </table>
 

@@ -39,5 +39,3 @@
 - Shots · [Luma Create Event Random Theme](shots-91.md#entry-0117)
 - Shots · [Netflix New and Hot List View](shots-83.md#entry-0109)
 - Shots · [Mymind Create New Note Sheet](shots-88.md#entry-0055)
-- Snippets · [Update Button Shimmer Sweep](snippets-2.md#entry-135)
-- Snippets · [Drag Plus Into List Create Row](snippets-3.md#entry-119)

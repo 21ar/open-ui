@@ -10,13 +10,12 @@ Apple Books is a reading app for users to discover and read books and audiobooks
 
 ## Interaction vocabulary
 
-3 distinct recordings · median clip length 6.16 s
+2 distinct recordings · median clip length 5.70 s
 
-Apple (3) · Button (2) · Fade (2) · Grow (2) · Icon (2) · Menu (2) · Morph (2) · Quick Actions (2) · Show/Hide (2) · Shrink (2)
+Apple (2) · 3D (1) · Button (1) · Drag (1) · Fade (1) · Flick (1) · Flip (1) · Grow (1) · Icon (1) · Menu (1)
 
 ## Input and response
 
-- [Snippets 130](../../snippets/130/DESIGN.md) · Tapping the square opens a menu that stacks upwards from the bottom right corner.
 - [Shots 0804](../../shots/0804/DESIGN.md) · As the user drags across the screen, the page curls and lifts in 3D space, casting realistic shadows on the page beneath.
 
 ## Patterns to study
@@ -33,15 +32,9 @@ When the menu is closed, the multi-layered stacked menu items collapse, shrink, 
 
 This interaction showcases the classic skeuomorphic page turn in Apple Books. As the user drags across the screen, the page curls and lifts in 3D space, casting realistic shadows on the page beneath. The back of the turning page realistically reflects the mirrored text of the page being flipped. The curl angle, depth, and lighting dynamically adjust to the finger&#x27;s position, culminating in a smooth, springy snap-to-place once released.
 
-### [Reader Menu Rows Stagger Rise](../../snippets/130/DESIGN.md)
-
-[<img src="../../../library/by-app/Apple%20Books/snippets/130-reader-menu-rows-stagger-rise-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Apple%20Books/snippets/130-reader-menu-rows-stagger-rise-interaction/video.mp4)
-
-The video starts with a dark page and a small square menu button at the lower right. Tapping the square opens a menu that stacks upwards from the bottom right corner. Rows appear one by one, including a Contents row, a Search Book bar, a Themes and Settings bar, and a row of four round action icons. The total page count of 1 of 1590 is visible at the bottom center throughout the motion. Tap the small square at the lower right to open the menu, then tap the page or a row to close it.
-
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#3A3129` `#000000` `#010002` `#030303` `#313134` `#473F37`. Median sampled brightness is 37/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#3A3129` `#473F37` `#3D352C` `#010002` `#423A31` `#4E453D`. Median sampled brightness is 63/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -53,5 +46,3 @@ Frequently sampled colors across the clips include `#3A3129` `#000000` `#010002`
 
 - [Shots 0807 · Apple Books Menu Pop Interaction](../../shots/0807/DESIGN.md) · [Video](../../../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/video.mp4)
 - [Shots 0804 · Apple Books Page Flip Interaction](../../shots/0804/DESIGN.md) · [Video](../../../library/by-app/Apple%20Books/shots/0804-apple-books-page-flip-interaction/video.mp4)
-- [Snippets 130 · Reader Menu Rows Stagger Rise](../../snippets/130/DESIGN.md) · [Video](../../../library/by-app/Apple%20Books/snippets/130-reader-menu-rows-stagger-rise-interaction/video.mp4)
-- [Storyboards 024 · Apple Books Menu Pop Interaction](../../storyboards/024/DESIGN.md) · [Video](../../../library/by-app/Apple%20Books/shots/0807-apple-books-menu-pop-interaction/video.mp4)

@@ -10,16 +10,16 @@ Perplexity is an AI search and conversational assistant app for looking up answe
 
 ## Interaction vocabulary
 
-13 distinct recordings · median clip length 7.92 s
+12 distinct recordings · median clip length 7.67 s
 
-AI (11) · Assistant (8) · Color (8) · Button (7) · Voice (7) · Fade (6) · Input (6) · Chat (5) · Idle Animation (5) · Morph (5)
+AI (10) · Assistant (7) · Button (7) · Color (7) · Fade (6) · Voice (6) · Input (5) · Morph (5) · Search (5) · Text (5)
 
 ## Input and response
 
-- [Snippets 083](../../snippets/083/DESIGN.md) · Tapping the waveform swaps the left tools for a language badge, turns the button into a check with a soft breathing halo and wraps the box in a faint teal glow.
 - [Shots 0037](../../shots/0037/DESIGN.md) · On the home screen of the Perplexity app, beneath the central logo and tagline, three rows of suggested query chips continuously scroll horizontally in alternating directions (the top and bottom rows move left, while the middle row moves right).
 - [Shots 0989](../../shots/0989/DESIGN.md) · This pulsing animation repeats at regular intervals, acting as a subtle visual cue that pairs with the &#x27;Press and hold while speaking&#x27; tooltip to guide users toward the long-press interaction.
 - [Shots 1164](../../shots/1164/DESIGN.md) · Second, when the user taps the close button, the entire dark full-screen giveaway interface smoothly scales down and translates into a compact, light-themed promotional banner docked just above the bottom search bar on the main screen, maintaining visual continuity and context.
+- [Shots 1452](../../shots/1452/DESIGN.md) · Tapping between the tier options in the plan selection sheet smoothly animates a high-contrast pill selector across the segmented control.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ This interaction showcases two distinct motion designs within Perplexity. First,
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FBF9F7` `#FCFAF9` `#FBF9F5` `#F4F2F0` `#F3F4EC` `#161618`. Median sampled brightness is 237/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FBF9F7` `#FCFAF9` `#FBF9F5` `#F3F4EC` `#F4F2F0` `#161618`. Median sampled brightness is 232/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -65,5 +65,3 @@ Frequently sampled colors across the clips include `#FBF9F7` `#FCFAF9` `#FBF9F5`
 - [Shots 0071 · Perplexity AI Audio Player](../../shots/0071/DESIGN.md) · [Video](../../../library/by-app/Perplexity/shots/0071-perplexity-ai-audio-player/video.mp4)
 - [Shots 0037 · Perplexity Getting Started Options](../../shots/0037/DESIGN.md) · [Video](../../../library/by-app/Perplexity/shots/0037-perplexity-getting-started-options/video.mp4)
 - [Motion 065 · Perplexity Comet Browser by Studio Freight](../../motion/065/DESIGN.md) · [Video](../../../library/by-app/Perplexity/motion/065-perplexity-comet-browser-by-studio-freight/video.mp4)
-- [Snippets 083 · Voice Composer Orbiting Stroke Interaction](../../snippets/083/DESIGN.md) · [Video](../../../library/by-app/Perplexity/snippets/083-voice-composer-orbiting-stroke-interaction/video.mp4)
-- [Storyboards 007 · Perplexity Loader Animation Morph](../../storyboards/007/DESIGN.md) · [Video](../../../library/by-app/Perplexity/shots/0708-perplexity-loader-animation-morph/video.mp4)

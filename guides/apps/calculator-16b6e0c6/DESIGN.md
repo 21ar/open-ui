@@ -10,22 +10,15 @@ Calculator is a utility app for basic math, scientific calculations, and unit co
 
 ## Interaction vocabulary
 
-2 distinct recordings · median clip length 4.89 s
+1 distinct recordings · median clip length 2.58 s
 
-Apple (2) · Button (2) · Fade (2) · Grow (2) · Icon (2) · Menu (2) · Morph (2) · Quick Actions (2) · Reveal (2) · Shrink (2)
+Apple (1) · Button (1) · Fade (1) · Grow (1) · Icon (1) · Menu (1) · Morph (1) · Quick Actions (1) · Reveal (1) · Shrink (1)
 
 ## Input and response
 
-- [Snippets 127](../../snippets/127/DESIGN.md) · Tapping the first key grows a dark rounded panel up out of it with a slight spring while the other keys dim.
 - [Shots 0885](../../shots/0885/DESIGN.md) · When the mode switcher button in the bottom-left corner is tapped, a context menu expands outward from the button&#x27;s location.
 
 ## Patterns to study
-
-### [Calculator Key Modes Menu Pop Interaction](../../snippets/127/DESIGN.md)
-
-[<img src="../../../library/by-app/Calculator/snippets/127-calculator-key-modes-menu-pop-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Calculator/snippets/127-calculator-key-modes-menu-pop-interaction/video.mp4)
-
-A row of round dark keys sits on a black screen, a small grid icon on the first and an orange equals key at the end. Tapping the first key grows a dark rounded panel up out of it with a slight spring while the other keys dim. It lists Basic in orange, Scientific and Math Notes, above a Convert switch that turns green when flipped. Choosing Scientific colours it orange and folds the panel back into the key. Tap the first key to open the menu, then pick a mode or tap outside to close it.
 
 ### [Apple Calculator Switch Modes Menu Interaction](../../shots/0885/DESIGN.md)
 
@@ -35,7 +28,7 @@ When the mode switcher button in the bottom-left corner is tapped, a context men
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#000000` `#000001` `#675443` `#1F1F1F` `#D48323` `#171719`. Median sampled brightness is 17/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#000001` `#675443` `#202022` `#211F22`. Median sampled brightness is 31/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -46,4 +39,3 @@ Frequently sampled colors across the clips include `#000000` `#000001` `#675443`
 ## All examples
 
 - [Shots 0885 · Apple Calculator Switch Modes Menu Interaction](../../shots/0885/DESIGN.md) · [Video](../../../library/by-app/Calculator/shots/0885-apple-calculator-switch-modes-menu-interaction/video.mp4)
-- [Snippets 127 · Calculator Key Modes Menu Pop Interaction](../../snippets/127/DESIGN.md) · [Video](../../../library/by-app/Calculator/snippets/127-calculator-key-modes-menu-pop-interaction/video.mp4)

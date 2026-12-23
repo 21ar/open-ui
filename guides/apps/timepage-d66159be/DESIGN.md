@@ -10,16 +10,16 @@ Timepage is a calendar planner that combines events, maps, and weather into a pe
 
 ## Interaction vocabulary
 
-9 distinct recordings · median clip length 5.08 s
+8 distinct recordings · median clip length 4.98 s
 
-Slide (8) · Tap (6) · Calendar (5) · Color (5) · Picker (5) · Text (5) · Fade (4) · Reveal (4) · Scrub (4) · Spring Physics (4)
+Slide (7) · Tap (5) · Calendar (4) · Color (4) · Fade (4) · Picker (4) · Reveal (4) · Spring Physics (4) · Text (4) · Grow (3)
 
 ## Input and response
 
-- [Snippets 096](../../snippets/096/DESIGN.md) · Dragging sideways slides the ruler under your finger and steps both times by a quarter hour, always one hour apart.
 - [Shots 0089](../../shots/0089/DESIGN.md) · When a user taps a day block in the calendar view, the block smoothly expands horizontally to fill the entire screen.
 - [Shots 0090](../../shots/0090/DESIGN.md) · Swiping horizontally drags the monthly calendar grid off-screen to the left while pulling in a stacked, vertical timeline of days from the right.
 - [Shots 0092](../../shots/0092/DESIGN.md) · Tapping a color swatch triggers a smooth, full-screen background color transition to match the selected hue.
+- [Shots 0095](../../shots/0095/DESIGN.md) · In Timepage, scrolling the bottom category slider scatters the color swatches across the screen before they reassemble into new configurations.
 
 ## Patterns to study
 
@@ -35,15 +35,15 @@ In Timepage, scrolling the bottom category slider scatters the color swatches ac
 
 This onboarding sequence features a central app icon that fluidly morphs between several distinct visual identities. It transitions from a simple teal split-screen to a detailed skeuomorphic flashlight, then to a red grid where dots scatter and reassemble, before finally landing on a teal success state with a checkmark. The animation is continuous and automatic, providing a high-polish introduction to the app&#x27;s brand and aesthetic.
 
-### [Paired Time Cards Ruler Drag Interaction](../../snippets/096/DESIGN.md)
+### [Timepage Date Time Slider](../../shots/0099/DESIGN.md)
 
-[<img src="../../../library/by-app/Timepage/snippets/096-paired-time-cards-ruler-drag-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Timepage/snippets/096-paired-time-cards-ruler-drag-interaction/video.mp4)
+[<img src="../../../library/by-app/Timepage/shots/0099-timepage-date-time-slider/image-0.png" width="184" alt="Reference">](../../../library/by-app/Timepage/shots/0099-timepage-date-time-slider/video.mp4)
 
-Two rounded purple cards show the start and end of a one hour event, joined by an arrow, with a small Set Time and All Day switch and a ruled strip below. Dragging sideways slides the ruler under your finger and steps both times by a quarter hour, always one hour apart. The brighter start card leads, and both cards nudge a little with the drag. On release they spring gently back and the chosen time stays. Drag the ruler or the cards sideways to move the times.
+In Moleskine Timepage, users can adjust event start and end times by dragging or scrubbing horizontally across the time cards. Dragging left or right shifts the entire time block (maintaining the duration), with the numbers smoothly sliding and updating in real-time. The interaction features elastic, springy physics when reaching boundaries or dragging the date, providing highly tactile feedback for scheduling.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#000001` `#3F3191` `#020002` `#3E3191` `#3C2A86` `#48378F`. Median sampled brightness is 51/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#000001` `#3F3191` `#020002` `#3E3191` `#252038` `#3D2F8A`. Median sampled brightness is 44/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -61,4 +61,3 @@ Frequently sampled colors across the clips include `#000001` `#3F3191` `#020002`
 - [Shots 0092 · Timepage Color Picker Interaction](../../shots/0092/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/0092-timepage-color-picker-interaction/video.mp4)
 - [Shots 0090 · Timepage Slide to Calendar View](../../shots/0090/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/0090-timepage-slide-to-calendar-view/video.mp4)
 - [Shots 0089 · Timepage Day View Expand](../../shots/0089/DESIGN.md) · [Video](../../../library/by-app/Timepage/shots/0089-timepage-day-view-expand/video.mp4)
-- [Snippets 096 · Paired Time Cards Ruler Drag Interaction](../../snippets/096/DESIGN.md) · [Video](../../../library/by-app/Timepage/snippets/096-paired-time-cards-ruler-drag-interaction/video.mp4)

@@ -10,16 +10,16 @@ Revolut is a banking app for sending money abroad, managing physical and virtual
 
 ## Interaction vocabulary
 
-36 distinct recordings · median clip length 6.49 s
+30 distinct recordings · median clip length 6.49 s
 
-3D (20) · Onboarding (20) · Card (17) · Idle Animation (17) · Get Started (16) · Sequence (16) · Video (15) · Button (14) · Fade (13) · Showcase (13)
+3D (19) · Onboarding (19) · Sequence (16) · Get Started (15) · Idle Animation (15) · Video (15) · Card (14) · Fade (12) · Button (11) · Illustration (11)
 
 ## Input and response
 
-- [Snippets 020](../../snippets/020/DESIGN.md) · Tap a number to change how many rows show.
-- [Snippets 026](../../snippets/026/DESIGN.md) · It plays when the view appears and loops, and a tap on the button replays it.
-- [Snippets 031](../../snippets/031/DESIGN.md) · Pressing on the graph brings up a thin white cursor line and dims the rest of the curve.
-- [Snippets 036](../../snippets/036/DESIGN.md) · Dragging sideways turns it in 3D, a light sweep crossing its face as it spins edge on and the next card lands in its place.
+- [Shots 1069](../../shots/1069/DESIGN.md) · A looping 3D hero animation showing a card tapping a reader to trigger a green &#x27;Approved&#x27; success screen, demonstrating the device&#x27;s function.
+- [Shots 1102](../../shots/1102/DESIGN.md) · Users can swipe horizontally to cycle through different card types (Standard, Plus, Premium, Metal, Ultra).
+- [Shots 1108](../../shots/1108/DESIGN.md) · As the user drags their finger across the line graph, a vertical indicator line and a glowing intersection dot track the movement.
+- [Shots 1544](../../shots/1544/DESIGN.md) · The individual spheres expand outward away from the center into scattered floating positions before pulling back together into the heart shape with smooth spring motion.
 
 ## Patterns to study
 
@@ -29,21 +29,21 @@ Revolut is a banking app for sending money abroad, managing physical and virtual
 
 An auto-playing onboarding screen featuring a metallic 3D Revolut coin that scales and rotates. The background displays a fast-moving, colorful lightspeed starfield effect, establishing a premium, futuristic tone.
 
-### [Card 3D Turn Color Picker Interaction](../../snippets/036/DESIGN.md)
+### [Revolut 3D Card Rotate Interaction](../../shots/1102/DESIGN.md)
 
-[<img src="../../../library/by-app/Revolut/snippets/036-card-3d-turn-color-picker-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Revolut/snippets/036-card-3d-turn-color-picker-interaction/video.mp4)
+[<img src="../../../library/by-app/Revolut/shots/1102-revolut-3d-card-rotate-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Revolut/shots/1102-revolut-3d-card-rotate-interaction/video.mp4)
 
-A single payment card stands upright with the thin edges of its neighbours at the sides. Dragging sideways turns it in 3D, a light sweep crossing its face as it spins edge on and the next card lands in its place. Just before it settles the name and description below change, from Premium to Ultra, Metal and Standard. The round swatches under it slide so the chosen colour sits in the middle and the card takes on that finish. Drag the card sideways to turn to the next, then tap a swatch to change its finish.
+This interaction showcases Revolut&#x27;s premium card tiers. Users can swipe horizontally to cycle through different card types (Standard, Plus, Premium, Metal, Ultra). Swiping transitions the cards with a smooth 3D perspective shift and depth. Tapping a card triggers a full 3D flip animation to show the card&#x27;s reverse side. For cards with multiple colorways, a color picker appears below; tapping a color dot smoothly updates the card&#x27;s texture and color. Dynamic lighting and metallic reflections respond to the card&#x27;s orientation, creating a highly tactile, skeuomorphic feel.
 
-### [Graph Scrub Highlight Glow Interaction](../../snippets/031/DESIGN.md)
+### [Revolut Graph Glow Drag Interaction](../../shots/1108/DESIGN.md)
 
-[<img src="../../../library/by-app/Revolut/snippets/031-graph-scrub-highlight-glow-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Revolut/snippets/031-graph-scrub-highlight-glow-interaction/video.mp4)
+[<img src="../../../library/by-app/Revolut/shots/1108-revolut-graph-glow-drag-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Revolut/shots/1108-revolut-graph-glow-drag-interaction/video.mp4)
 
-A green price line runs across a dark screen under a large price, its change and a time label. Pressing on the graph brings up a thin white cursor line and dims the rest of the curve. A small glowing segment of the line trails the finger as it slides, and the price, change and time update to that point. Letting go fades the glow away and brings back the weekly summary. Press and drag across the graph, then let go.
+This interaction showcases a premium data-exploration experience on a financial chart. As the user drags their finger across the line graph, a vertical indicator line and a glowing intersection dot track the movement. The dot glides smoothly along the graph&#x27;s path, casting a soft radial glow. Simultaneously, the main price text acts as a rapid counter, updating instantly alongside the timestamp. The visual theme dynamically shifts: when the selected data point represents a positive gain, the glow and text accent green; when it dips into a loss, they seamlessly transition to red. Switching between timeframes morphs the graph line smoothly with a springy transition.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#000001` `#FDFBFE` `#000000` `#19171A` `#FCFAFD` `#FDFDFD`. Median sampled brightness is 90/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#000001` `#FDFBFE` `#19171A` `#FCFAFD` `#F6F4F7` `#000000`. Median sampled brightness is 90/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -83,9 +83,3 @@ Frequently sampled colors across the clips include `#000001` `#FDFBFE` `#000000`
 - [Shots 0847 · Revolut Welcome 3D Phone Animation](../../shots/0847/DESIGN.md) · [Video](../../../library/by-app/Revolut/shots/0847-revolut-welcome-3d-phone-animation/video.mp4)
 - [Shots 0712 · Revolut Coin Lightspeed Animation](../../shots/0712/DESIGN.md) · [Video](../../../library/by-app/Revolut/shots/0712-revolut-coin-lightspeed-animation/video.mp4)
 - [Shots 0711 · Revolut Card Flip Animation](../../shots/0711/DESIGN.md) · [Video](../../../library/by-app/Revolut/shots/0711-revolut-card-flip-animation/video.mp4)
-- [Snippets 122 · Circular Multiplier Dial Drag Interaction](../../snippets/122/DESIGN.md) · [Video](../../../library/by-app/Revolut/snippets/122-circular-multiplier-dial-drag-interaction/video.mp4)
-- [Snippets 091 · Virtual Card Shadow Sweep Animation](../../snippets/091/DESIGN.md) · [Video](../../../library/by-app/Revolut/snippets/091-virtual-card-shadow-sweep-animation/video.mp4)
-- [Snippets 036 · Card 3D Turn Color Picker Interaction](../../snippets/036/DESIGN.md) · [Video](../../../library/by-app/Revolut/snippets/036-card-3d-turn-color-picker-interaction/video.mp4)
-- [Snippets 031 · Graph Scrub Highlight Glow Interaction](../../snippets/031/DESIGN.md) · [Video](../../../library/by-app/Revolut/snippets/031-graph-scrub-highlight-glow-interaction/video.mp4)
-- [Snippets 026 · Button Border Stroke Pulse Animation](../../snippets/026/DESIGN.md) · [Video](../../../library/by-app/Revolut/snippets/026-button-border-stroke-pulse-animation/video.mp4)
-- [Snippets 020 · Selection to Illustration Animation](../../snippets/020/DESIGN.md) · [Video](../../../library/by-app/Revolut/snippets/020-selection-to-illustration-animation/video.mp4)

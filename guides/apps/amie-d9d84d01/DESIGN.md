@@ -10,16 +10,16 @@ Amie is a productivity app for scheduling todos, calendar events, and contacts. 
 
 ## Interaction vocabulary
 
-12 distinct recordings · median clip length 4.75 s
+11 distinct recordings · median clip length 4.50 s
 
-Spring Physics (12) · Tap (11) · Button (10) · Bottom Sheet (9) · Morph (7) · Slide (7) · Calendar (6) · Reveal (6) · Show/Hide (5) · Drag (4)
+Spring Physics (11) · Tap (10) · Button (9) · Bottom Sheet (8) · Calendar (6) · Morph (6) · Slide (6) · Reveal (5) · Drag (4) · Picker (4)
 
 ## Input and response
 
-- [Snippets 003](../../snippets/003/DESIGN.md) · Tapping its header folds it into a stack of rounded cards, Inbox and Today, with a dashed Create list button below.
 - [Shots 0025](../../shots/0025/DESIGN.md) · When the user taps the custom option, a bottom sheet slides up to reveal a circular dial picker.
 - [Shots 0061](../../shots/0061/DESIGN.md) · Upon tapping the add button on the bottom navigation bar, the pill-shaped container fluidly morphs and expands into three distinct action buttons: Event, Email, and Todo.
 - [Shots 0318](../../shots/0318/DESIGN.md) · Located at the bottom of a creation sheet, tapping the toggle switches the user&#x27;s status between &#x27;Free&#x27; and &#x27;Busy&#x27;.
+- [Shots 0319](../../shots/0319/DESIGN.md) · Upon tapping the bottom sheet peek at the bottom of the screen, the container smoothly expands upwards to cover the screen.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ Upon tapping the bottom sheet peek at the bottom of the screen, the container sm
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#222023` `#1E1B1F` `#242026` `#1F1C20` `#171418` `#FDFDFD`. Median sampled brightness is 34/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#222023` `#1E1B1F` `#1F1C20` `#171418` `#FDFDFD` `#211F22`. Median sampled brightness is 36/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -64,4 +64,3 @@ Frequently sampled colors across the clips include `#222023` `#1E1B1F` `#242026`
 - [Shots 0318 · Amie Free Busy Toggle](../../shots/0318/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0318-amie-free-busy-toggle/video.mp4)
 - [Shots 0061 · Amie Actions](../../shots/0061/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0061-amie-actions/video.mp4)
 - [Shots 0025 · Amie Custom Time Circular Slider](../../shots/0025/DESIGN.md) · [Video](../../../library/by-app/Amie/shots/0025-amie-custom-time-circular-slider/video.mp4)
-- [Snippets 003 · List Item Accordion Expand Interaction](../../snippets/003/DESIGN.md) · [Video](../../../library/by-app/Amie/snippets/003-list-item-accordion-expand-interaction/video.mp4)

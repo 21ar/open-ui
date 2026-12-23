@@ -10,16 +10,16 @@ CapWords helps you learn a new language by turning everyday photos into vocabula
 
 ## Interaction vocabulary
 
-9 distinct recordings · median clip length 10.00 s
+8 distinct recordings · median clip length 9.03 s
 
-Spring Physics (8) · Button (7) · Card (7) · Onboarding (7) · Text (7) · Fade (6) · Get Started (6) · Intro (6) · Reveal (6) · Illustration (5)
+Button (7) · Spring Physics (7) · Card (6) · Fade (6) · Onboarding (6) · Text (6) · Get Started (5) · Intro (5) · Reveal (5) · Stagger (5)
 
 ## Input and response
 
-- [Snippets 099](../../snippets/099/DESIGN.md) · A hand slowly drags the card right under a Got it hint while a rainbow tint washes over the picture.
 - [Shots 1215](../../shots/1215/DESIGN.md) · This onboarding tutorial uses an animated hand cursor to guide users through the core interaction mechanics of a flashcard app.
 - [Shots 1217](../../shots/1217/DESIGN.md) · Immediately following, the introductory text and action buttons slide up and fade in sequentially, creating a smooth, staggered entrance that guides the user&#x27;s eye down the screen.
 - [Shots 1219](../../shots/1219/DESIGN.md) · Tapping the button triggers smooth transitions where polaroid cards shed their backgrounds to isolate clean cutouts, text labels fade in beneath them, and the top icon morphs to represent each step.
+- [Shots 1224](../../shots/1224/DESIGN.md) · A colorful burst of confetti then explodes from behind the central score, scattering across the screen to celebrate the user&#x27;s achievement.
 
 ## Patterns to study
 
@@ -29,11 +29,11 @@ Spring Physics (8) · Button (7) · Card (7) · Onboarding (7) · Text (7) · Fa
 
 The interaction begins with a voice input completion that triggers a spinning circular progress wheel settling at 100%. A success message fades in, followed by a celebratory burst of colorful confetti. Tapping the &#x27;Finish&#x27; button smoothly transitions the interface upward, morphing into a comprehensive streak recap screen. This final screen displays a large &#x27;1 Day streak&#x27; badge, colorful stat chips, a &#x27;Review Again&#x27; button, and an interactive calendar grid, all while confetti continues to gently drift down.
 
-### [Flashcard Swipe Gesture Tip Animation](../../snippets/099/DESIGN.md)
+### [CapWords Swipe Cards Gesture Tip Interaction](../../shots/1215/DESIGN.md)
 
-[<img src="../../../library/by-app/CapWords/snippets/099-flashcard-swipe-gesture-tip-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/CapWords/snippets/099-flashcard-swipe-gesture-tip-animation/video.mp4)
+[<img src="../../../library/by-app/CapWords/shots/1215-capwords-swipe-cards-gesture-tip-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/CapWords/shots/1215-capwords-swipe-cards-gesture-tip-interaction/video.mp4)
 
-A pale grey flashcard with an ice cream cone and the words Helado en cono sits on a small fanned deck of orange and red cards. A hand slowly drags the card right under a Got it hint while a rainbow tint washes over the picture. The card snaps back, and the hand drags it left under a Needs review hint. Then the hand presses the card, fades away, and a small tip asks you to tap to hear the word. It plays on its own, and a tap on the card replays it.
+This onboarding tutorial uses an animated hand cursor to guide users through the core interaction mechanics of a flashcard app. The hand simulates a swipe to the right to mark a card as &#x27;Got it!&#x27;, causing the card to slide and rotate with spring physics while the stack behind it shifts. It then simulates a swipe to the left for &#x27;Needs review&#x27;, and finally a tap on the card to reveal pronunciation details. The animations are bouncy and tactile, making the learning curve feel playful and effortless.
 
 ### [CapWords Snap Mask Interaction](../../shots/1226/DESIGN.md)
 
@@ -43,7 +43,7 @@ Upon tapping the shutter button, the camera interface transitions into a selecti
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#F3F0F4` `#D2D9DB` `#F4EFF0` `#F2EFF3` `#F2F2F4` `#7F6449`. Median sampled brightness is 220/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#F3F0F4` `#F4EFF0` `#F2EFF3` `#F2F2F4` `#7F6449` `#D2D9DA`. Median sampled brightness is 219/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -61,4 +61,3 @@ Frequently sampled colors across the clips include `#F3F0F4` `#D2D9DB` `#F4EFF0`
 - [Shots 1219 · CapWords Onboarding Capture Interaction](../../shots/1219/DESIGN.md) · [Video](../../../library/by-app/CapWords/shots/1219-capwords-onboarding-capture-interaction/video.mp4)
 - [Shots 1217 · CapWords Intro Dots Animation](../../shots/1217/DESIGN.md) · [Video](../../../library/by-app/CapWords/shots/1217-capwords-intro-dots-animation/video.mp4)
 - [Shots 1215 · CapWords Swipe Cards Gesture Tip Interaction](../../shots/1215/DESIGN.md) · [Video](../../../library/by-app/CapWords/shots/1215-capwords-swipe-cards-gesture-tip-interaction/video.mp4)
-- [Snippets 099 · Flashcard Swipe Gesture Tip Animation](../../snippets/099/DESIGN.md) · [Video](../../../library/by-app/CapWords/snippets/099-flashcard-swipe-gesture-tip-animation/video.mp4)

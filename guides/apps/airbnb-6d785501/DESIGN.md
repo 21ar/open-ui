@@ -10,16 +10,16 @@ Airbnb helps travelers find and book vacation rentals, hotels, and unique experi
 
 ## Interaction vocabulary
 
-34 distinct recordings · median clip length 5.32 s
+31 distinct recordings · median clip length 4.83 s
 
-Fade (20) · Grow (20) · Spring Physics (20) · Reveal (19) · Card (18) · Illustration (17) · 3D (15) · Button (15) · Morph (14) · Slide (14)
+Reveal (19) · Spring Physics (19) · Grow (18) · Fade (17) · Illustration (17) · Card (16) · 3D (15) · Slide (13) · Text (13) · Button (12)
 
 ## Input and response
 
+- [Shots 0001](../../shots/0001/DESIGN.md) · Dragging the circular pink handle along the track dynamically fills the circle with a vibrant pink gradient.
+- [Shots 0032](../../shots/0032/DESIGN.md) · When the user drags the horizontal slider to adjust the number of nights, the estimated earnings value dynamically updates.
+- [Shots 0033](../../shots/0033/DESIGN.md) · In this guest selection screen, tapping the increment or decrement buttons dynamically updates both the numeric counter and a row of 3D character illustrations.
 - [Shots 0555](../../shots/0555/DESIGN.md) · Upon tapping the host avatar on a listing card, a floating profile card emerges with a subtle spring.
-- [Shots 0904](../../shots/0904/DESIGN.md) · When the user views the listing details, a &#x27;Rare Find&#x27; badge animates into view.
-- [Snippets 053](../../snippets/053/DESIGN.md) · Four rounded pills sit in a row, each with a tiny drawn icon and a label, the first one pressed in.
-- [Snippets 121](../../snippets/121/DESIGN.md) · Tapping one makes it grow out of its cell and glide to the middle of the screen as a large rounded preview, while the other photos blur and fade into white.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ This onboarding sequence guides users through Airbnb&#x27;s updated tabs inside 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#FAFAFA` `#FBFBFB` `#F0ECE5` `#FCFCFC`. Median sampled brightness is 214/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#F0ECE5` `#FCFCFC` `#FBFBFB` `#F7F4F7`. Median sampled brightness is 216/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -84,9 +84,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#FAFAFA`
 - [Shots 0033 · Airbnb Add Guests Interaction](../../shots/0033/DESIGN.md) · [Video](../../../library/by-app/Airbnb/shots/0033-airbnb-add-guests-interaction/video.mp4)
 - [Shots 0032 · Airbnb Setup Slider](../../shots/0032/DESIGN.md) · [Video](../../../library/by-app/Airbnb/shots/0032-airbnb-setup-slider/video.mp4)
 - [Shots 0001 · Airbnb Slider](../../shots/0001/DESIGN.md) · [Video](../../../library/by-app/Airbnb/shots/0001-airbnb-slider/video.mp4)
-- [Snippets 142 · Review Button Widen To Pay On Scroll Interaction](../../snippets/142/DESIGN.md) · [Video](../../../library/by-app/Airbnb/snippets/142-review-button-widen-to-pay-on-scroll-interaction/video.mp4)
-- [Snippets 121 · Photo Tile Zoom To Preview](../../snippets/121/DESIGN.md) · [Video](../../../library/by-app/Airbnb/snippets/121-photo-tile-zoom-to-preview-interaction/video.mp4)
-- [Snippets 053 · Tactile Category Pills Press Interaction](../../snippets/053/DESIGN.md) · [Video](../../../library/by-app/Airbnb/snippets/053-tactile-category-pills-press-interaction/video.mp4)
-- [Storyboards 042 · Airbnb Quality Seal Animation](../../storyboards/042/DESIGN.md) · [Video](../../../library/by-app/Airbnb/shots/1269-airbnb-quality-seal-animation/video.mp4)
-- [Storyboards 027 · Airbnb Rare Find Pop Animation](../../storyboards/027/DESIGN.md) · [Video](../../../library/by-app/Airbnb/shots/0904-airbnb-rare-find-pop-animation/video.mp4)
-- [Storyboards 005 · Airbnb Host Reveal Animation](../../storyboards/005/DESIGN.md) · [Video](../../../library/by-app/Airbnb/shots/0555-airbnb-host-reveal-animation/video.mp4)

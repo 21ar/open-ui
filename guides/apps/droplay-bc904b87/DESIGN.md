@@ -10,24 +10,24 @@ Droplay is a music app for browsing and playing albums with physical record play
 
 ## Interaction vocabulary
 
-5 distinct recordings · median clip length 6.73 s
+4 distinct recordings · median clip length 7.03 s
 
-Drag (4) · Player (4) · Skeuomorphic (4) · Spin (4) · Carousel (3) · Color (3) · Gallery (3) · Grow (3) · Scroll (3) · Slide (3)
+Carousel (3) · Drag (3) · Player (3) · Scroll (3) · Skeuomorphic (3) · Spin (3) · Color (2) · Gallery (2) · Grow (2) · Picker (2)
 
 ## Input and response
 
-- [Snippets 147](../../snippets/147/DESIGN.md) · A dark card holds a large disc that slowly turns, with a tray of five small coloured discs underneath.
 - [Shots 0732](../../shots/0732/DESIGN.md) · Users scroll through a curved, dial-like horizontal carousel of CDs at the bottom of the screen.
 - [Shots 0733](../../shots/0733/DESIGN.md) · As the user drags their finger along the alphabet, the horizontal carousel of CD covers scrolls dynamically to match the selected letter.
 - [Shots 0734](../../shots/0734/DESIGN.md) · In the Droplay music player, users can change the currently playing track by dragging a vinyl disc from the bottom carousel and dropping it onto the main player.
+- [Shots 0735](../../shots/0735/DESIGN.md) · This onboarding flow uses a bottom sheet with horizontal swipe gestures to navigate instructions.
 
 ## Patterns to study
 
-### [Disc Drag Onto Player Swap Interaction](../../snippets/147/DESIGN.md)
+### [Droplay Drag and Drop Swap Album Interaction](../../shots/0734/DESIGN.md)
 
-[<img src="../../../library/by-app/Droplay/snippets/147-disc-drag-onto-player-swap-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Droplay/snippets/147-disc-drag-onto-player-swap-interaction/video.mp4)
+[<img src="../../../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/video.mp4)
 
-A dark card holds a large disc that slowly turns, with a tray of five small coloured discs underneath. A finger picks up one of the small discs and a copy of it follows along. As it moves over the card the large disc swells very slightly. On release the small copy shrinks and fades right where it was dropped, while the large disc crossfades into the new colours and keeps turning. A second disc is then dragged up and swapped in the same way. Drag a small disc from the tray onto the large disc and let go.
+In the Droplay music player, users can change the currently playing track by dragging a vinyl disc from the bottom carousel and dropping it onto the main player. As the user drags, the selected disc scales up and follows the touch gesture. Upon release over the main player, the old disc scales down and fades out while the new disc smoothly snaps into place, scales up to full size, and begins spinning. The track metadata crossfades to display the new song information.
 
 ### [Droplay How to Use Sheet Swipes](../../shots/0735/DESIGN.md)
 
@@ -43,7 +43,7 @@ This interaction showcases a highly tactile and skeuomorphic music player. Users
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#29292C` `#0C0C0C` `#17171C` `#2A2A2D` `#131316` `#1A181B`. Median sampled brightness is 43/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#29292C` `#17171C` `#2A2A2D` `#131316` `#1A181B` `#111114`. Median sampled brightness is 44/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -57,4 +57,3 @@ Frequently sampled colors across the clips include `#29292C` `#0C0C0C` `#17171C`
 - [Shots 0734 · Droplay Drag and Drop Swap Album Interaction](../../shots/0734/DESIGN.md) · [Video](../../../library/by-app/Droplay/shots/0734-droplay-drag-and-drop-swap-album-interaction/video.mp4)
 - [Shots 0733 · Droplay Album Seek Interaction](../../shots/0733/DESIGN.md) · [Video](../../../library/by-app/Droplay/shots/0733-droplay-album-seek-interaction/video.mp4)
 - [Shots 0732 · Droplay Drag and Drop Album Interaction](../../shots/0732/DESIGN.md) · [Video](../../../library/by-app/Droplay/shots/0732-droplay-drag-and-drop-album-interaction/video.mp4)
-- [Snippets 147 · Disc Drag Onto Player Swap Interaction](../../snippets/147/DESIGN.md) · [Video](../../../library/by-app/Droplay/snippets/147-disc-drag-onto-player-swap-interaction/video.mp4)

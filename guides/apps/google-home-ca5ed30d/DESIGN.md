@@ -50,4 +50,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#8195BD` `#E5E5E3`
 - [Shots 0656 · Google Home Welcome Screen Animation](../../shots/0656/DESIGN.md) · [Video](../../../library/by-app/Google%20Home/shots/0656-google-home-welcome-screen-animation/video.mp4)
 - [Shots 0655 · Google Home Looking for Devices Animation](../../shots/0655/DESIGN.md) · [Video](../../../library/by-app/Google%20Home/shots/0655-google-home-looking-for-devices-animation/video.mp4)
 - [Shots 0654 · Google Home Plug Device Animation](../../shots/0654/DESIGN.md) · [Video](../../../library/by-app/Google%20Home/shots/0654-google-home-plug-device-animation/video.mp4)
-- [Storyboards 020 · Google Home Plug Device Animation](../../storyboards/020/DESIGN.md) · [Video](../../../library/by-app/Google%20Home/shots/0654-google-home-plug-device-animation/video.mp4)

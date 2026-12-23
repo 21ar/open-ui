@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 1882 · Lovi Splash Logo Animation](../../shots/1882/DESIGN.md)
-- Poster · [Storyboards 064 · Lovi Splash Logo Animation](../../storyboards/064/DESIGN.md)
 
 The interaction begins with a vibrant, blurred gradient background. The brand logo is revealed through a drawing stroke animation inside a soft, translucent square container. Once the logo is fully drawn, the entire container slides upward to make room for the onboarding content. The tagline and a primary sign-in button then fade and slide into view from the bottom using a subtle staggered timing, creating a smooth transition from brand intro to user action.
 

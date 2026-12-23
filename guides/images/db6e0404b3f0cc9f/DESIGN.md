@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 0704 · Duolingo 3 Day Streak Animation](../../shots/0704/DESIGN.md)
-- Poster · [Storyboards 015 · Duolingo 3 Day Streak Animation](../../storyboards/015/DESIGN.md)
 
 The animation begins with the Duolingo mascot fading and scaling in on a white background. It then morphs into a fiery, sunglasses-wearing version as the background sweeps into a vibrant orange. Following this transformation, a streak calendar card slides up from the bottom, and the individual days check off sequentially with a playful bounce. Finally, the action buttons slide up to complete the screen layout.
 

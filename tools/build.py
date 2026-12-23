@@ -1,7 +1,7 @@
 import json,glob,collections,re,html
 from pathlib import Path
 from urllib.parse import quote
-data={Path(f).stem:json.load(open(f)) for f in ['library/index/'+k+'.json' for k in ('apps','shots','appsites','motion','snippets','storyboards','categories','filters','tags')]}
+data={Path(f).stem:json.load(open(f)) for f in ['library/index/'+k+'.json' for k in ('apps','shots','appsites','motion','categories','filters','tags')]}
 variants={r["id"]:"Queue · "+r["fields"]["Slug"].split("-")[-1].title() for r in data["apps"] if r["app"]=="Queue"}
 for a in data.values():
  for r in a:
@@ -9,7 +9,7 @@ for a in data.values():
 rows=[];names={};icons={};paths={};count=collections.Counter()
 for r in data['apps']:
  n=r['app'];names[n]=r['Category'];icons[n]=r['media'][0]['file']; paths[n]=icons[n].split('/')[1]
-for k in ['shots','appsites','motion','snippets','storyboards']:
+for k in ['shots','appsites','motion']:
  for r in data[k]:
   n=r['app'];m=r['media'];v=next(x for x in m if x['file'].endswith('.mp4'));q=v['quality'];f=r['fields']
   poster=[x['file'] for x in m if 'thumbnail' in x.get('url','') or x.get('derived') or x['file'].endswith('image-0.png')][-1]
@@ -26,8 +26,8 @@ for k in ['shots','appsites','motion','snippets','storyboards']:
 for r in data['apps']:
  n=r['app'];rows.append(dict(k='apps',n=n,id=r['id'],t=n,c=names[n],d=r['fields']['Intro'],tags=[],total=count[n],date=r['fields']['Updated']))
 import hashlib
-sections={'shots':'Shots','apps':'Apps','appsites':'App Sites','motion':'Motion','snippets':'Snippets','storyboards':'Storyboards'}
-notes=['App interactions and transitions','Logos and categories','Website interactions','Brand and product animation','Swift source and previews',f"{sum(len(r.get('frames',[])) for r in rows):,} frames with psychology and impact notes"]
+sections={'shots':'Shots','apps':'Apps','appsites':'App Sites','motion':'Motion'}
+notes=['App interactions and transitions','Logos and categories','Website interactions','Brand and product animation']
 browse=Path('browse')
 browse.mkdir(exist_ok=True)
 generated=set()
@@ -119,7 +119,7 @@ top=[n for n in featured if n in names]+sorted(set(names)-set(featured),key=str.
 preview='https://openui.ar9999.chatgpt.site/'
 md=f"""[![Open UI · 500+ apps](design/cover.svg)]({preview})
 
-**Open UI is a library of 2,500+ UI interactions from 500+ apps for designers and AI agents.** Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying `DESIGN.md` guide to adapt the pattern to your project.
+**Open UI is a library of 2,400+ UI interactions from 500+ apps for designers and AI agents.** Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying `DESIGN.md` guide to adapt the pattern to your project.
 
 **[Open the gallery]({preview})**　 ·　 [Browse apps](APPS.md)　 ·　 [Find an interaction](browse/tags.md)　 ·　 [AI guide](AI.md)
 
@@ -138,7 +138,7 @@ md+=f"""[![Browse Open UI recordings by app, interaction, or category](design/ga
 
 ### From recording to implementation
 
-See how [Bevel’s personality picker](guides/shots/2202/DESIGN.md) changes the avatar and its description with each swipe. Compare it with [other carousels](browse/tag-{slug('Carousel')}.md), then explore [Swift snippets](browse/snippets.md) or inspect a [storyboard](browse/storyboards.md) frame by frame.
+See how [Bevel’s personality picker](guides/shots/2202/DESIGN.md) changes the avatar and its description with each swipe. Compare it with [other carousels](browse/tag-{slug('Carousel')}.md).
 
 [All design guides](guides/index.json)　 ·　 [Full inventory](library/index/inventory.csv)
 

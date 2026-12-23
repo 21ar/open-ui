@@ -16,9 +16,9 @@ Reveal (5) · Button (4) · Slide (4) · Card (3) · Spring Physics (3) · Color
 
 ## Input and response
 
-- [Shots 1947](../../shots/1947/DESIGN.md) · Upon tapping the &quot;Be here now&quot; button, it immediately begins to expand, morphing from a pill-shaped button into a rounded card containing a video preview.
 - [Shots 1945](../../shots/1945/DESIGN.md) · The interaction begins when the user long-presses the primary &#x27;Hold &amp; speak&#x27; button.
 - [Shots 1946](../../shots/1946/DESIGN.md) · The cards respond fluidly to drag gestures with realistic rotation and spring physics.
+- [Shots 1947](../../shots/1947/DESIGN.md) · Upon tapping the &quot;Be here now&quot; button, it immediately begins to expand, morphing from a pill-shaped button into a rounded card containing a video preview.
 - [Shots 1950](../../shots/1950/DESIGN.md) · This onboarding flow guides users on how to swipe cards.
 
 ## Patterns to study
@@ -43,7 +43,7 @@ This onboarding flow guides users on how to swipe cards. Swiping in the wrong di
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#DBD9D8` `#D0D5D8` `#83ADD9` `#DADADA` `#E2E0DF`. Median sampled brightness is 205/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFDFD` `#DBD9D8` `#DADADA` `#E2E0DF` `#D0D5D8` `#83ADD9`. Median sampled brightness is 205/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -58,4 +58,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#DBD9D8` `#D0D5D8`
 - [Shots 1947 · Avec Button Morph Scale to Video Interaction](../../shots/1947/DESIGN.md) · [Video](../../../library/by-app/Avec/shots/1947-avec-button-morph-scale-to-video-interaction/video.mp4)
 - [Shots 1946 · Avec How to Card Left Right Swipe Interaction](../../shots/1946/DESIGN.md) · [Video](../../../library/by-app/Avec/shots/1946-avec-how-to-card-left-right-swipe-interaction/video.mp4)
 - [Shots 1945 · Avec Hold and Speak Interaction](../../shots/1945/DESIGN.md) · [Video](../../../library/by-app/Avec/shots/1945-avec-hold-and-speak-interaction/video.mp4)
-- [Storyboards 065 · Avec Button Morph Scale to Video Interaction](../../storyboards/065/DESIGN.md) · [Video](../../../library/by-app/Avec/shots/1947-avec-button-morph-scale-to-video-interaction/video.mp4)

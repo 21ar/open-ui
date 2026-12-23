@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 0331 · Apple App Store Featured Card Morph](../../shots/0331/DESIGN.md)
-- Poster · [Storyboards 018 · Apple App Store Featured Card Morph](../../storyboards/018/DESIGN.md)
 
 This interaction showcases the classic iOS App Store card transition. Tapping a featured card triggers a seamless morphing animation where the card expands to fill the screen, transitioning its rounded corners and scaling its hero image. The detailed content below the hero image slides up and fades in. A close button fades in at the top right. Tapping the close button or dragging down reverses the animation, shrinking the card back into its exact position in the scrollable feed with a highly responsive, springy physics-based motion.
 

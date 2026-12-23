@@ -10,16 +10,16 @@ Finma is a personal finance assistant that helps you track and automate your exp
 
 ## Interaction vocabulary
 
-11 distinct recordings · median clip length 8.32 s
+9 distinct recordings · median clip length 7.27 s
 
-Card (9) · Slide (9) · Text (8) · Onboarding (7) · Sequence (7) · Spring Physics (7) · Fade (6) · Stagger (6) · Badge (5) · Button (5)
+Card (7) · Onboarding (7) · Slide (7) · Sequence (6) · Text (6) · Button (5) · Fade (5) · Grow (5) · Icon (5) · Spring Physics (5)
 
 ## Input and response
 
-- [Snippets 128](../../snippets/128/DESIGN.md) · It plays on its own; tap anywhere to start it again.
-- [Snippets 167](../../snippets/167/DESIGN.md) · The settled totals hold for a moment and then roll in again.
 - [Shots 1251](../../shots/1251/DESIGN.md) · Tapping &#x27;Next&#x27; slides in a budget creation card.
 - [Shots 1253](../../shots/1253/DESIGN.md) · In this onboarding screen, a list of transaction cards representing user financial data smoothly shrinks, fades, and blurs.
+- [Shots 1257](../../shots/1257/DESIGN.md) · This step-by-step progression keeps the user engaged during a background process.
+- [Shots 1259](../../shots/1259/DESIGN.md) · Upon tapping the next button during onboarding, the interface transitions seamlessly by fading out secondary category bubbles while the primary &#x27;Restaurants&#x27; bubble moves to the top center.
 
 ## Patterns to study
 
@@ -35,15 +35,15 @@ The interaction begins with a monochrome app icon in the center of a dark screen
 
 Tapping &#x27;Next&#x27; slides in a budget creation card. The progress bar automatically fills from left to right using a spring curve, while the text labels and percentage badge update to show remaining funds.
 
-### [Generating Checklist Card Grow Check Animation](../../snippets/128/DESIGN.md)
+### [Finma Transactions Sorting Onboarding Animation](../../shots/1255/DESIGN.md)
 
-[<img src="../../../library/by-app/Finma/snippets/128-generating-checklist-card-grow-check-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Finma/snippets/128-generating-checklist-card-grow-check-animation/video.mp4)
+[<img src="../../../library/by-app/Finma/shots/1255-finma-transactions-sorting-onboarding-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Finma/shots/1255-finma-transactions-sorting-onboarding-animation/video.mp4)
 
-A dark rounded card sits on a near black screen and rises quickly into place. Its first line reads Generating demo banks/cards, with a soft band of light sweeping across the grey letters. After a few seconds the line dissolves into Generated demo accounts with a small green check, the card grows by one row, and the next line starts to shimmer. Transactions, subscriptions and budgets follow faster, each turning into a checked line, until a white Done! line with its own check closes the list. It plays on its own; tap anywhere to start it again.
+This onboarding sequence demonstrates automated transaction categorization. Transaction cards slide up from the bottom of the screen one by one. Each card then flies toward its corresponding category bubble (Restaurants, Travel, Shopping, Utility). Upon impact, the card shrinks and fades out, while the category bubble pulses with a spring-like scale animation. The total amount inside the bubble increments dynamically. Simultaneously, small illustrative icons representing the transactions (like pizza slices, airplanes, and shopping bags) burst out of the bubbles and settle into a floating orbit around them, visually populating each category.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#110F12` `#171418` `#19171B` `#121013` `#121014` `#110F13`. Median sampled brightness is 27/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#110F12` `#171418` `#121013` `#000001` `#191519` `#5D3738`. Median sampled brightness is 27/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -62,5 +62,3 @@ Frequently sampled colors across the clips include `#110F12` `#171418` `#19171B`
 - [Shots 1253 · Finma Private Secure Lock Onboarding Animation](../../shots/1253/DESIGN.md) · [Video](../../../library/by-app/Finma/shots/1253-finma-private-secure-lock-animation/video.mp4)
 - [Shots 1252 · Finma Account Numbers Flip Animation](../../shots/1252/DESIGN.md) · [Video](../../../library/by-app/Finma/shots/1252-finma-account-numbers-flip-animation/video.mp4)
 - [Shots 1251 · Finma Create Budgets Progress Text Onboarding Animation](../../shots/1251/DESIGN.md) · [Video](../../../library/by-app/Finma/shots/1251-finma-create-budgets-progress-text-onboarding-animation/video.mp4)
-- [Snippets 167 · Staggered Digit Roll Totals](../../snippets/167/DESIGN.md) · [Video](../../../library/by-app/Finma/snippets/167-staggered-digit-roll-totals-animation/video.mp4)
-- [Snippets 128 · Generating Checklist Card Grow Check Animation](../../snippets/128/DESIGN.md) · [Video](../../../library/by-app/Finma/snippets/128-generating-checklist-card-grow-check-animation/video.mp4)

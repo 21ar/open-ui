@@ -10,22 +10,21 @@ Okuri is a Japanese daily tear-off lunar calendar for iPhone. The interface uses
 
 ## Interaction vocabulary
 
-4 distinct recordings · median clip length 8.85 s
+3 distinct recordings · median clip length 8.65 s
 
-Card (3) · Fade (3) · Swipe (3) · Button (2) · Calendar (2) · Carousel (2) · Drag (2) · Flip (2) · Modal (2) · Skeuomorphic (2)
+Calendar (2) · Card (2) · Fade (2) · Flip (2) · Skeuomorphic (2) · Swipe (2) · 3D (1) · Badge (1) · Button (1) · Card Stack (1)
 
 ## Input and response
 
-- [Snippets 137](../../snippets/137/DESIGN.md) · Swipe left or right across the cards to change the selected style.
 - [Shots 2067](../../shots/2067/DESIGN.md) · Tapping the share button triggers a full-screen modal transition accompanied by a dark background dimming effect.
 
 ## Patterns to study
 
-### [Dot Runner Style Card Carousel Interaction](../../snippets/137/DESIGN.md)
+### [Okuri Share Selection Swipe Run Dots Animation](../../shots/2067/DESIGN.md)
 
-[<img src="../../../library/by-app/Okuri/snippets/137-dot-runner-style-card-carousel-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Okuri/snippets/137-dot-runner-style-card-carousel-interaction/video.mp4)
+[<img src="../../../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/video.mp4)
 
-A white figure made of small dots runs in place on a black card, with a thin red outline around it and the next card peeking in from the right. Swiping left slides the row along, and the card showing the same runner in typed characters grows into the middle while the first one shrinks away. The red outline jumps to the new centre card once it is more than halfway in. The last two cards show the runner over a faint checkerboard for a see through background. Swipe left or right across the cards to change the selected style.
+Tapping the share button triggers a full-screen modal transition accompanied by a dark background dimming effect. Within the modal, a horizontal carousel lets users swipe between different card aesthetic skins (ASCII, Dots, Clear) that snap into place with a subtle spring. The focused item receives a crisp red selection border. Tapping the Copy button instantly updates its state and text feedback before fading and sliding the modal out to reveal the main screen.
 
 ### [Okuri Page Flip Interaction](../../shots/2054/DESIGN.md)
 
@@ -41,7 +40,7 @@ In this onboarding screen, swiping up triggers a skeuomorphic paper peel effect 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#171719` `#590F10` `#FCFCFC` `#000000` `#1B1A1D` `#CDBFBF`. Median sampled brightness is 32/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#590F10` `#FCFCFC` `#171719` `#CDBFBF` `#030202` `#F0EFEF`. Median sampled brightness is 40/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -54,4 +53,3 @@ Frequently sampled colors across the clips include `#171719` `#590F10` `#FCFCFC`
 - [Shots 2179 · Okuri How To Use Stickers Drop Animation](../../shots/2179/DESIGN.md) · [Video](../../../library/by-app/Okuri/shots/2179-okuri-how-to-use-stickers-drop-animation/video.mp4)
 - [Shots 2067 · Okuri Share Selection Swipe Run Dots Animation](../../shots/2067/DESIGN.md) · [Video](../../../library/by-app/Okuri/shots/2067-okuri-share-selection-swipe-run-dots-animation/video.mp4)
 - [Shots 2054 · Okuri Page Flip Interaction](../../shots/2054/DESIGN.md) · [Video](../../../library/by-app/Okuri/shots/2054-okuri-page-flip-interaction/video.mp4)
-- [Snippets 137 · Dot Runner Style Card Carousel Interaction](../../snippets/137/DESIGN.md) · [Video](../../../library/by-app/Okuri/snippets/137-dot-runner-style-card-carousel-interaction/video.mp4)

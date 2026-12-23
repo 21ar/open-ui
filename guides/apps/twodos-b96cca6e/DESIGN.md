@@ -10,13 +10,12 @@ Twodos is a simple todo app for task management without due dates or reminders. 
 
 ## Interaction vocabulary
 
-3 distinct recordings · median clip length 7.08 s
+2 distinct recordings · median clip length 7.67 s
 
-Fade (3) · Slide (3) · Spring Physics (3) · Swipe (3) · Badge (2) · Card (2) · Checkmark (2) · Counter (2) · Delete (2) · Tap (2)
+Fade (2) · Slide (2) · Spring Physics (2) · Swipe (2) · Badge (1) · Card (1) · Checkmark (1) · Counter (1) · Delete (1) · Get Started (1)
 
 ## Input and response
 
-- [Snippets 069](../../snippets/069/DESIGN.md) · Dragging a row to the right nudges its label away while a dark line runs clockwise around the checkbox from the top and a tick fades in inside it, all following the finger.
 - [Shots 0387](../../shots/0387/DESIGN.md) · Once the swipe threshold is reached, releasing the item initiates a smooth vertical collapse of the row.
 
 ## Patterns to study
@@ -27,12 +26,6 @@ Fade (3) · Slide (3) · Spring Physics (3) · Swipe (3) · Badge (2) · Card (2
 
 The onboarding screen features a hand-drawn notepad logo and a &#x27;Slide to Unlock&#x27; prompt. Performing the horizontal slide gesture triggers a playful, organic wiggle and scale-up of the logo icon, followed by a smooth crossfade and slide-up transition that reveals the main todo list interface. The hand-drawn aesthetic is reinforced by the loose, springy animation of the icon during the transition.
 
-### [Swipe To Check Task Row Interaction](../../snippets/069/DESIGN.md)
-
-[<img src="../../../library/by-app/Twodos/snippets/069-swipe-to-check-task-row-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Twodos/snippets/069-swipe-to-check-task-row-interaction/video.mp4)
-
-Three white task rows sit in a soft grey panel, each with an empty rounded checkbox. Dragging a row to the right nudges its label away while a dark line runs clockwise around the checkbox from the top and a tick fades in inside it, all following the finger. Letting go past the threshold completes it: the row swells slightly and fades, then the rows below slide up into the gap. A short drag that stops early unwinds the outline and puts the label back. Swipe a task to the right to check it off.
-
 ### [Twodos Swipe to Check Todo Interaction](../../shots/0387/DESIGN.md)
 
 [<img src="../../../library/by-app/Twodos/shots/0387-twodos-swipe-to-check-todo-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Twodos/shots/0387-twodos-swipe-to-check-todo-interaction/video.mp4)
@@ -41,7 +34,7 @@ Swiping right on a to-do item triggers a checkmark animation within its circular
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#F0F0F6` `#FCFCFE` `#F3F3F6` `#BFBDC0` `#F6F6F9`. Median sampled brightness is 244/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#F0F0F6` `#BFBDC0` `#F9F1E4` `#EBE6E2` `#E2DEDB`. Median sampled brightness is 239/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -53,4 +46,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#F0F0F6` `#FCFCFE`
 
 - [Shots 0387 · Twodos Swipe to Check Todo Interaction](../../shots/0387/DESIGN.md) · [Video](../../../library/by-app/Twodos/shots/0387-twodos-swipe-to-check-todo-interaction/video.mp4)
 - [Shots 0369 · Twodos Slide to Unlock Interaction](../../shots/0369/DESIGN.md) · [Video](../../../library/by-app/Twodos/shots/0369-twodos-slide-to-unlock-interaction/video.mp4)
-- [Snippets 069 · Swipe To Check Task Row Interaction](../../snippets/069/DESIGN.md) · [Video](../../../library/by-app/Twodos/snippets/069-swipe-to-check-task-row-interaction/video.mp4)

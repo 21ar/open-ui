@@ -16,9 +16,9 @@ Apple (5) · Icon (4) · Reveal (4) · 3D (3) · Illustration (3) · Pulse (3) �
 
 ## Input and response
 
-- [Shots 1893](../../shots/1893/DESIGN.md) · The interface guides the user toward a lost AirPods case using a combination of spatial cues and visual feedback.
 - [Shots 0393](../../shots/0393/DESIGN.md) · It begins with a dark screen where a dynamic arrow and a dotted arc rotate in real-time based on gyroscope input, guiding the user towards their item.
 - [Shots 1058](../../shots/1058/DESIGN.md) · When the user taps the close button, the bottom sheet slides down smoothly off-screen, and the background dimming overlay fades out, returning the user to the main map interface.
+- [Shots 1893](../../shots/1893/DESIGN.md) · The interface guides the user toward a lost AirPods case using a combination of spatial cues and visual feedback.
 
 ## Patterns to study
 
@@ -28,21 +28,21 @@ Apple (5) · Icon (4) · Reveal (4) · 3D (3) · Illustration (3) · Pulse (3) �
 
 This interaction shows the setup flow for an AirTag in Apple&#x27;s Find My app. A bottom sheet displays a &#x27;Searching for AirTag...&#x27; state, featuring a looping vector illustration where a white AirTag and an iPhone emit synchronized pulsing waves to indicate active wireless searching. When the user taps the close button, the bottom sheet slides down smoothly off-screen, and the background dimming overlay fades out, returning the user to the main map interface.
 
-### [Apple Find My Finding AirPods Case Gyroscope](../../shots/1893/DESIGN.md)
+### [Apple Find My Finding Key Gyroscope](../../shots/0393/DESIGN.md)
 
-[<img src="../../../library/by-app/Find%20My/shots/1893-apple-find-my-finding-airpods-case-gyroscope/image-0.png" width="184" alt="Reference">](../../../library/by-app/Find%20My/shots/1893-apple-find-my-finding-airpods-case-gyroscope/video.mp4)
+[<img src="../../../library/by-app/Find%20My/shots/0393-apple-find-my-finding-key-gyroscope/image-0.png" width="184" alt="Reference">](../../../library/by-app/Find%20My/shots/0393-apple-find-my-finding-key-gyroscope/video.mp4)
 
-The interface guides the user toward a lost AirPods case using a combination of spatial cues and visual feedback. A directional arrow rotates in real-time based on device orientation changes via the gyroscope, pointing the user toward the target. As the user approaches, the background fades from black to green, and distance text updates step-by-step (from 8 ft to 0.8 ft) to reflect proximity. Upon reaching the target, a small dot grows into a large pulsing circle, which then morphs into a 3D model of the AirPods case that spins to signal a successful find.
+This interaction demonstrates Apple&#x27;s Find My precision finding. It begins with a dark screen where a dynamic arrow and a dotted arc rotate in real-time based on gyroscope input, guiding the user towards their item. As the user aligns with the target, the background smoothly transitions to a vibrant green, and the arrow morphs into a solid white circle. As the distance decreases, the circle pulses with concentric rings, simulating proximity waves. Upon reaching the target, the circle seamlessly morphs and flips in 3D space to reveal a realistic, rotating AirTag graphic, providing delightful visual confirmation.
 
-### [Apple Find My Searching Items Sheet Animation](../../shots/1055/DESIGN.md)
+### [Apple Find My Replace Battery Animation](../../shots/0707/DESIGN.md)
 
-[<img src="../../../library/by-app/Find%20My/shots/1055-apple-find-my-searching-items-sheet-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Find%20My/shots/1055-apple-find-my-searching-items-sheet-animation/video.mp4)
+[<img src="../../../library/by-app/Find%20My/shots/0707-apple-find-my-replace-battery-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Find%20My/shots/0707-apple-find-my-replace-battery-animation/video.mp4)
 
-This loading animation for Apple&#x27;s Find My app features a bottom sheet with a continuous search sequence. A magnifying glass moves in a smooth, circular scanning orbit. Behind it, a horizontal carousel of product illustrations (such as keys, headphones, and luggage) slides from right to left. As each item passes directly under the magnifying glass lens, it is magnified and brought into sharp focus, creating a delightful and intuitive representation of searching for physical items.
+This instructional animation guides users through replacing an AirTag battery. It begins with a flat representation of the AirTag, where two blue touchpoints appear and rotate counter-clockwise to simulate twisting the cover open. The device then transitions into a 3D exploded view, separating the cover, battery, and body vertically with smooth easing. After a brief pause showing the battery replacement step, the animation reverses: the battery and cover assemble back together, and the blue touchpoints rotate clockwise to lock it in place. The entire sequence loops seamlessly to provide clear, visual step-by-step instructions.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#0AAE41` `#0DAE42` `#01B648` `#4A4A49`. Median sampled brightness is 188/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#01B648` `#4A4A49` `#4C4C4B` `#0AAE41`. Median sampled brightness is 188/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -57,4 +57,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FDFDFD` `#0AAE41`
 - [Shots 1055 · Apple Find My Searching Items Sheet Animation](../../shots/1055/DESIGN.md) · [Video](../../../library/by-app/Find%20My/shots/1055-apple-find-my-searching-items-sheet-animation/video.mp4)
 - [Shots 0707 · Apple Find My Replace Battery Animation](../../shots/0707/DESIGN.md) · [Video](../../../library/by-app/Find%20My/shots/0707-apple-find-my-replace-battery-animation/video.mp4)
 - [Shots 0393 · Apple Find My Finding Key Gyroscope](../../shots/0393/DESIGN.md) · [Video](../../../library/by-app/Find%20My/shots/0393-apple-find-my-finding-key-gyroscope/video.mp4)
-- [Storyboards 059 · Apple Find My Finding AirPods Case Gyroscope](../../storyboards/059/DESIGN.md) · [Video](../../../library/by-app/Find%20My/shots/1893-apple-find-my-finding-airpods-case-gyroscope/video.mp4)

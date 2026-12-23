@@ -12,6 +12,6 @@ Use the GitHub repository 21ar/open-ui. Read AI.md and follow its reference work
 ```
 
 <table>
-<tr><td width="33%" valign="top"><a href="../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/video.mp4"><img src="../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hipstamatic-fad2ff17.md"><strong>Hipstamatic</strong></a><br><a href="../browse/shots-49.md#entry-0447">Hipstamatic Permissions Sequence</a></td><td width="33%" valign="top"><a href="../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/video.mp4"><img src="../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hipstamatic-fad2ff17.md"><strong>Hipstamatic</strong></a><br><a href="../browse/storyboards-2.md#entry-026">Hipstamatic Permissions Sequence</a></td></tr>
+<tr><td width="33%" valign="top"><a href="../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/video.mp4"><img src="../library/by-app/Hipstamatic/shots/0447-hipstamatic-permissions-sequence/image-0.png" width="240" alt="Preview"></a><br><a href="../browse/app-hipstamatic-fad2ff17.md"><strong>Hipstamatic</strong></a><br><a href="../browse/shots-49.md#entry-0447">Hipstamatic Permissions Sequence</a></td></tr>
 </table>
 

@@ -10,16 +10,16 @@ The Outsiders is a fitness tracking app built for self-coached athletes who want
 
 ## Interaction vocabulary
 
-13 distinct recordings · median clip length 6.53 s
+12 distinct recordings · median clip length 6.94 s
 
-Slide (11) · Fade (9) · Stats (8) · Text (8) · Button (6) · Drag (6) · Graph (6) · Reveal (6) · Scrub (6) · Workout (6)
+Slide (10) · Fade (8) · Stats (7) · Text (7) · Button (6) · Drag (6) · Graph (6) · Scrub (6) · Reveal (5) · Spring Physics (5)
 
 ## Input and response
 
-- [Snippets 050](../../snippets/050/DESIGN.md) · A dark header holds a big 57 percent score and the words Moderate Readiness.
 - [Shots 1579](../../shots/1579/DESIGN.md) · Tapping on different fitness metrics (Training Load, Duration, Distance, Elevation Gain) triggers a synchronized color morph.
 - [Shots 1583](../../shots/1583/DESIGN.md) · Tapping the primary button dims the background and triggers the native iOS notification permission dialog.
 - [Shots 1584](../../shots/1584/DESIGN.md) · As the user drags the slider thumb, the hour and minute text updates dynamically.
+- [Shots 1593](../../shots/1593/DESIGN.md) · Upon tapping the next button after entering their name, the typed name &#x27;Rishi&#x27; smoothly detaches from the input field and animates upward to seamlessly merge into the header of the next screen (&#x27;Bring Your History, Rishi!&#x27;).
 
 ## Patterns to study
 
@@ -65,4 +65,3 @@ Frequently sampled colors across the clips include `#171719` `#000000` `#010001`
 - [Shots 1584 · The Outsiders Sleep Goal Slider Interaction](../../shots/1584/DESIGN.md) · [Video](../../../library/by-app/The%20Outsiders/shots/1584-the-outsiders-sleep-goal-slider-interaction/video.mp4)
 - [Shots 1583 · The Outsiders Allow Notifications Animation](../../shots/1583/DESIGN.md) · [Video](../../../library/by-app/The%20Outsiders/shots/1583-the-outsiders-allow-notifications-animation/video.mp4)
 - [Shots 1579 · The Outsiders Progress Graph Color Change Interaction](../../shots/1579/DESIGN.md) · [Video](../../../library/by-app/The%20Outsiders/shots/1579-the-outsiders-progress-graph-color-change-interaction/video.mp4)
-- [Snippets 050 · Score Light Fill Reveal Animation](../../snippets/050/DESIGN.md) · [Video](../../../library/by-app/The%20Outsiders/snippets/050-score-light-fill-reveal-animation/video.mp4)

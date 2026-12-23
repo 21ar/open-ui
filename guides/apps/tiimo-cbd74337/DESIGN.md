@@ -10,24 +10,23 @@ Tiimo is an AI planning partner and productivity app for neurodivergent users. I
 
 ## Interaction vocabulary
 
-6 distinct recordings · median clip length 6.52 s
+5 distinct recordings · median clip length 7.98 s
 
-Fade (6) · Button (4) · Text (4) · Draw (3) · Icon (3) · Illustration (3) · Onboarding (3) · Progress (3) · Slide (3) · Splash (3)
+Fade (5) · Button (3) · Illustration (3) · Onboarding (3) · Splash (3) · Text (3) · Apple (2) · Draw (2) · Get Started (2) · Icon (2)
 
 ## Input and response
 
-- [Snippets 136](../../snippets/136/DESIGN.md) · Dragging the check clockwise stretches the violet arc after the finger, and faint specks gather around the ring along the way.
 - [Shots 0236](../../shots/0236/DESIGN.md) · Simultaneously, the onboarding content, including a stylized illustration, headline, body text, and action buttons, slides up and fades in with a subtle staggered timing, creating a welcoming and polished first-time user experience.
 - [Shots 0237](../../shots/0237/DESIGN.md) · Tapping &#x27;Continue&#x27; initiates a horizontal slide transition to the next step, while the top progress bar fills incrementally.
 - [Shots 0871](../../shots/0871/DESIGN.md) · The user drags a checkmark handle clockwise along a circular progress ring to manually complete a focus timer.
 
 ## Patterns to study
 
-### [Circular Drag To Finish Ring](../../snippets/136/DESIGN.md)
+### [Tiimo Circular Swipe to Finish Focus Timer](../../shots/0871/DESIGN.md)
 
-[<img src="../../../library/by-app/Tiimo/snippets/136-circular-drag-to-finish-ring-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Tiimo/snippets/136-circular-drag-to-finish-ring-interaction/video.mp4)
+[<img src="../../../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/image-0.png" width="184" alt="Reference">](../../../library/by-app/Tiimo/shots/0871-tiimo-circular-swipe-to-finish-focus-timer/video.mp4)
 
-A lilac disc sits inside a pale ring on a soft white screen, with a small white check at the top of a short violet arc. Dragging the check clockwise stretches the violet arc after the finger, and faint specks gather around the ring along the way. Letting go before the top unwinds the arc back to the start in a quarter of a second while the specks fade. Drag the check clockwise around the ring; let go early and it slides back.
+The user drags a checkmark handle clockwise along a circular progress ring to manually complete a focus timer. As the handle is scrubbed, the progress ring fills. Upon reaching the 12 o&#x27;clock position to complete the circle, the timer interface smoothly scales up and fades out, while a task summary card slides up from the bottom with a subtle spring, revealing the next steps.
 
 ### [Tiimo Welcome Features Animation Across Devices](../../shots/0870/DESIGN.md)
 
@@ -43,7 +42,7 @@ This onboarding flow guides users through a three-step questionnaire. Selecting 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FCFAFD` `#FAF7F9` `#F6F0EF` `#F6F2F0` `#D0D2F6` `#F5F1FA`. Median sampled brightness is 204/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FAF7F9` `#F6F0EF` `#FCFAFD` `#F6F2F0` `#E8AC9C` `#FADACE`. Median sampled brightness is 201/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -58,4 +57,3 @@ Frequently sampled colors across the clips include `#FCFAFD` `#FAF7F9` `#F6F0EF`
 - [Shots 0827 · Tiimo Splash Logo Animation](../../shots/0827/DESIGN.md) · [Video](../../../library/by-app/Tiimo/shots/0827-tiimo-splash-logo-animation/video.mp4)
 - [Shots 0237 · Tiimo Onboarding](../../shots/0237/DESIGN.md) · [Video](../../../library/by-app/Tiimo/shots/0237-tiimo-onboarding/video.mp4)
 - [Shots 0236 · Tiimo Splash](../../shots/0236/DESIGN.md) · [Video](../../../library/by-app/Tiimo/shots/0236-tiimo-splash/video.mp4)
-- [Snippets 136 · Circular Drag To Finish Ring](../../snippets/136/DESIGN.md) · [Video](../../../library/by-app/Tiimo/snippets/136-circular-drag-to-finish-ring-interaction/video.mp4)

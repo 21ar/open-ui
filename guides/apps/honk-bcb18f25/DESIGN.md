@@ -10,16 +10,16 @@ Honk is a social networking app for chatting and playing games with friends. The
 
 ## Interaction vocabulary
 
-41 distinct recordings · median clip length 7.87 s
+39 distinct recordings · median clip length 7.80 s
 
-Spring Physics (37) · Chat (30) · Grow (29) · Tap (29) · Button (26) · Fade (26) · Shrink (20) · Bounce (19) · Slide (18) · Avatar (16)
+Spring Physics (35) · Chat (28) · Grow (28) · Tap (28) · Button (25) · Fade (24) · Shrink (20) · Bounce (18) · Slide (17) · Reaction (16)
 
 ## Input and response
 
-- [Shots 1297](../../shots/1297/DESIGN.md) · The interaction begins when the user taps &#x27;Find New People&#x27; on the Discover screen.
-- [Snippets 110](../../snippets/110/DESIGN.md) · It plays on its own, and a tap anywhere starts the call again.
-- [Snippets 148](../../snippets/148/DESIGN.md) · It plays on its own and repeats; tap anywhere to start it again.
 - [Shots 0094](../../shots/0094/DESIGN.md) · Upon tapping the prominent circular &#x27;Find&#x27; button, its multi-colored gradient border rapidly scales up and morphs to become a full-bleed background gradient at the top of the screen.
+- [Shots 0100](../../shots/0100/DESIGN.md) · The interaction begins with a swipe on a bottom slider button.
+- [Shots 1288](../../shots/1288/DESIGN.md) · Tapping the status input slides up a &#x27;Set Status&#x27; sheet while the main profile screen scales down and recedes.
+- [Shots 1289](../../shots/1289/DESIGN.md) · When the user taps the call button, the interface transitions into a vibrant green, full-screen calling state.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ This interaction showcases a seamless navigation flow. Tapping the profile icon 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FCFCFC` `#007DFD` `#ECEBF4` `#FDFDFD` `#00BD3E` `#FBFBFC`. Median sampled brightness is 200/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FCFCFC` `#007DFD` `#ECEBF4` `#FDFDFD` `#FBFBFC` `#FAF8FA`. Median sampled brightness is 200/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -92,6 +92,3 @@ Frequently sampled colors across the clips include `#FCFCFC` `#007DFD` `#ECEBF4`
 - [Shots 1288 · Honk Set Status Sheet Stack Interaction](../../shots/1288/DESIGN.md) · [Video](../../../library/by-app/Honk/shots/1288-honk-set-status-sheet-stack-interaction/video.mp4)
 - [Shots 0100 · Honk Feeling Lucky Match Interaction](../../shots/0100/DESIGN.md) · [Video](../../../library/by-app/Honk/shots/0100-honk-feeling-lucky-match-interaction/video.mp4)
 - [Shots 0094 · Honk Finding Someone Interaction](../../shots/0094/DESIGN.md) · [Video](../../../library/by-app/Honk/shots/0094-honk-finding-someone-interaction/video.mp4)
-- [Snippets 148 · Chat Header Presence Ring Animation](../../snippets/148/DESIGN.md) · [Video](../../../library/by-app/Honk/snippets/148-chat-header-presence-ring-animation/video.mp4)
-- [Snippets 110 · Call Avatar Breath Connect Split Animation](../../snippets/110/DESIGN.md) · [Video](../../../library/by-app/Honk/snippets/110-call-avatar-breath-connect-split-animation/video.mp4)
-- [Storyboards 033 · Honk Today&#x27;s Top Picks Sheet Icons Orbit Spin Animation](../../storyboards/033/DESIGN.md) · [Video](../../../library/by-app/Honk/shots/1297-honk-todays-top-picks-sheet-icons-orbit-spin-animation/video.mp4)

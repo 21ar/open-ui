@@ -47,4 +47,3 @@ Frequently sampled colors across the clips include `#000001` `#FDFBFE` `#95A1A1`
 
 - [Shots 0397 · Talky Swipes Tutorial](../../shots/0397/DESIGN.md) · [Video](../../../library/by-app/Talky/shots/0397-talky-swipes-tutorial/video.mp4)
 - [Shots 0396 · Talky Onboarding Swipes](../../shots/0396/DESIGN.md) · [Video](../../../library/by-app/Talky/shots/0396-talky-onboarding-swipes/video.mp4)
-- [Storyboards 017 · Talky Onboarding Swipes](../../storyboards/017/DESIGN.md) · [Video](../../../library/by-app/Talky/shots/0396-talky-onboarding-swipes/video.mp4)

@@ -10,16 +10,16 @@ Numo is a planner and community app for adults with ADHD. The interface uses spr
 
 ## Interaction vocabulary
 
-5 distinct recordings · median clip length 5.60 s
+4 distinct recordings · median clip length 4.88 s
 
-Gamification (4) · Reward (4) · Spring Physics (4) · Badge (3) · Mascot (3) · Onboarding (3) · Tap (3) · Toast (3) · Bounce (2) · Card (2)
+Gamification (3) · Reward (3) · Spring Physics (3) · Tap (3) · Badge (2) · Bounce (2) · Card (2) · Confetti (2) · Fade (2) · Mascot (2)
 
 ## Input and response
 
-- [Snippets 065](../../snippets/065/DESIGN.md) · While it holds, the last segment of the bar fills to the end.
 - [Shots 1122](../../shots/1122/DESIGN.md) · During an onboarding walkthrough, the user taps the &#x27;Next&#x27; button on an orange tooltip.
 - [Shots 1123](../../shots/1123/DESIGN.md) · When the user taps a task checkbox to complete it, a sequence of delightful feedback animations is triggered.
 - [Shots 1124](../../shots/1124/DESIGN.md) · The particles drift downwards and outwards across the screen, rotating and fading out naturally to celebrate the user&#x27;s progress without overwhelming the interface.
+- [Shots 1127](../../shots/1127/DESIGN.md) · The toast features a bright orange-red background and displays &#x27;+10 XP Create profile&#x27; to celebrate user progress.
 
 ## Patterns to study
 
@@ -29,21 +29,21 @@ Gamification (4) · Reward (4) · Spring Physics (4) · Badge (3) · Mascot (3) 
 
 During an onboarding walkthrough, the user taps the &#x27;Next&#x27; button on an orange tooltip. The tooltip and its accompanying mascot instantly shrink down to zero with a springy, elastic bounce. Immediately after, a new orange hand-shaped tooltip (&#x27;Tap to complete&#x27;) scales up from nothing with a pronounced spring overshoot, drawing the user&#x27;s attention to a specific task checkbox on the screen.
 
-### [Reward Toast Drop Spring Animation](../../snippets/065/DESIGN.md)
+### [Numo Task Complete Animation](../../shots/1123/DESIGN.md)
 
-[<img src="../../../library/by-app/Numo/snippets/065-reward-toast-drop-spring-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Numo/snippets/065-reward-toast-drop-spring-animation/video.mp4)
+[<img src="../../../library/by-app/Numo/shots/1123-numo-task-complete-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Numo/shots/1123-numo-task-complete-animation/video.mp4)
 
-A thin blue progress bar runs across a pale page. Half a second in, a wide orange capsule with a white points badge drops in from above on a lively spring, overshooting a little before it settles over the bar. While it holds, the last segment of the bar fills to the end. After a few seconds the toast flicks back up and fades out much faster than it came. Tap anywhere to play it again.
+When the user taps a task checkbox to complete it, a sequence of delightful feedback animations is triggered. A vibrant orange-red toast notification slides down from the top of the screen with a springy overshoot, displaying &#x27;+5 XP Task completed!&#x27;. Simultaneously, blue confetti particles burst and cascade down the screen, reinforcing the sense of accomplishment. Additionally, an orange tooltip pops up from the bottom with a bouncy scale-in animation, guiding the user to the next step.
 
-### [Numo Confetti Animation](../../shots/1124/DESIGN.md)
+### [Numo Toast Slide Interaction](../../shots/1127/DESIGN.md)
 
-[<img src="../../../library/by-app/Numo/shots/1124-numo-confetti-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Numo/shots/1124-numo-confetti-animation/video.mp4)
+[<img src="../../../library/by-app/Numo/shots/1127-numo-toast-slide-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Numo/shots/1127-numo-toast-slide-interaction/video.mp4)
 
-Upon entering the streak screen, a gentle burst of blue confetti particles, comprising circles, squares, and squiggly lines, erupts from the top-left streak icon. The particles drift downwards and outwards across the screen, rotating and fading out naturally to celebrate the user&#x27;s progress without overwhelming the interface.
+In this onboarding flow, a pill-shaped reward toast slides down from the top screen bezel, temporarily covering the segmented progress bar. The toast features a bright orange-red background and displays &#x27;+10 XP Create profile&#x27; to celebrate user progress. After a brief pause, the toast smoothly slides back up and out of frame, revealing the progress bar once again. The motion uses a snappy spring curve with a subtle overshoot on entry, making the reward feel tactile and celebratory.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#FCFAFD` `#FB5422` `#FB6A2E` `#FB7437` `#FEFAFA`. Median sampled brightness is 206/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#FB5422` `#FB6A2E` `#1D65E9` `#E9EAF1` `#0F5AE7`. Median sampled brightness is 204/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -57,4 +57,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FCFAFD` `#FB5422`
 - [Shots 1124 · Numo Confetti Animation](../../shots/1124/DESIGN.md) · [Video](../../../library/by-app/Numo/shots/1124-numo-confetti-animation/video.mp4)
 - [Shots 1123 · Numo Task Complete Animation](../../shots/1123/DESIGN.md) · [Video](../../../library/by-app/Numo/shots/1123-numo-task-complete-animation/video.mp4)
 - [Shots 1122 · Numo Tooltip Pop Animation](../../shots/1122/DESIGN.md) · [Video](../../../library/by-app/Numo/shots/1122-numo-tooltip-pop-animation/video.mp4)
-- [Snippets 065 · Reward Toast Drop Spring Animation](../../snippets/065/DESIGN.md) · [Video](../../../library/by-app/Numo/snippets/065-reward-toast-drop-spring-animation/video.mp4)

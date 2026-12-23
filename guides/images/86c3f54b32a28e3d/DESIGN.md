@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 2010 · Pico Cam Pull Down Notch Camera Interaction](../../shots/2010/DESIGN.md)
-- Poster · [Storyboards 052 · Pico Cam Pull Down Notch Camera Interaction](../../storyboards/052/DESIGN.md)
 
 In Pico Cam, dragging down or tapping the top header expands a skeuomorphic retro camera interface from the notch area. Tapping the prominent shutter button triggers a tactile press feedback animation, collapses the camera back into the top header, and ejects a newly printed polaroid photo sliding downward into the feed.
 

@@ -10,13 +10,12 @@ Google Arts and Culture is an education app that gives users access to artworks,
 
 ## Interaction vocabulary
 
-4 distinct recordings · median clip length 6.50 s
+3 distinct recordings · median clip length 5.88 s
 
-Fade (4) · Google (4) · Onboarding (4) · Reveal (3) · Sequence (3) · Stagger (3) · Draw (2) · Get Started (2) · Illustration (2) · Intro (2)
+Fade (3) · Google (3) · Onboarding (3) · Get Started (2) · Reveal (2) · Sequence (2) · Spring Physics (2) · Stagger (2) · Badge (1) · Bounce (1)
 
 ## Input and response
 
-- [Snippets 154](../../snippets/154/DESIGN.md) · The finished outline holds for a moment, then fills in as a solid pale mark that swells very slightly.
 - [Shots 1113](../../shots/1113/DESIGN.md) · When the user proceeds to the next step, the grid breaks apart as the circular cards fall downwards off the screen in a staggered, gravity-simulated sequence, clearing the canvas for the next screen.
 - [Shots 1603](../../shots/1603/DESIGN.md) · The artwork fades in while the card undergoes a subtle scale-up, creating a gentle pop effect that draws the user&#x27;s focus.
 
@@ -28,11 +27,11 @@ Fade (4) · Google (4) · Onboarding (4) · Reveal (3) · Sequence (3) · Stagge
 
 Upon entering the onboarding step, circular interest cards drop from the top of the screen, settling into a neat 3x4 grid with a bouncy, spring-loaded animation. The cards feature rich imagery representing different interests. When the user proceeds to the next step, the grid breaks apart as the circular cards fall downwards off the screen in a staggered, gravity-simulated sequence, clearing the canvas for the next screen.
 
-### [Outline Trace To Solid Mark Animation](../../snippets/154/DESIGN.md)
+### [Google Arts &amp; Culture Logo Stroke Animation](../../shots/1112/DESIGN.md)
 
-[<img src="../../../library/by-app/Google%20Arts%20%26%20Culture/snippets/154-outline-trace-to-solid-mark-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Google%20Arts%20%26%20Culture/snippets/154-outline-trace-to-solid-mark-animation/video.mp4)
+[<img src="../../../library/by-app/Google%20Arts%20%26%20Culture/shots/1112-google-arts-culture-logo-stroke-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Google%20Arts%20%26%20Culture/shots/1112-google-arts-culture-logo-stroke-animation/video.mp4)
 
-On a warm brown gradient, thin pale lines begin drawing a mark made of a ring, a half circle, a bar and a triangle. All four pieces trace at once while the mark slowly grows, fast at first and then easing to a stop, and the triangle finishes first. Halfway through, two lines reading Welcome to the gallery fade in underneath. The finished outline holds for a moment, then fills in as a solid pale mark that swells very slightly. It rests there and then starts over. It plays on its own; tap anywhere to start it again.
+Upon launching the onboarding flow, the Google Arts &amp; Culture ampersand logo is revealed through an elegant line-drawing animation. The stroke traces the complex curves of the logo with a smooth ease-in-out timing. As the outline completes, the solid fill of the logo smoothly fades in, accompanied by the staggered fade-in of the welcome text below. This transition sets a premium, artistic tone for the app&#x27;s introduction.
 
 ### [Google Arts &amp; Culture Cards Slide and Pop Animation](../../shots/1603/DESIGN.md)
 
@@ -42,7 +41,7 @@ During an onboarding sequence, a central placeholder card with a soft gray gradi
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#7D5C50` `#714E4C` `#77554F` `#7B5850` `#7D5B50` `#7F5F51`. Median sampled brightness is 97/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#714E4C` `#7D5C50` `#846857` `#7C5B4F` `#7D5A51` `#714E4E`. Median sampled brightness is 93/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -55,4 +54,3 @@ Frequently sampled colors across the clips include `#7D5C50` `#714E4C` `#77554F`
 - [Shots 1603 · Google Arts &amp; Culture Cards Slide and Pop Animation](../../shots/1603/DESIGN.md) · [Video](../../../library/by-app/Google%20Arts%20%26%20Culture/shots/1603-google-arts-culture-cards-slide-and-pop-animation/video.mp4)
 - [Shots 1113 · Google Arts &amp; Culture Interests Drop Pop Interaction](../../shots/1113/DESIGN.md) · [Video](../../../library/by-app/Google%20Arts%20%26%20Culture/shots/1113-google-arts-culture-interests-drop-pop-interaction/video.mp4)
 - [Shots 1112 · Google Arts &amp; Culture Logo Stroke Animation](../../shots/1112/DESIGN.md) · [Video](../../../library/by-app/Google%20Arts%20%26%20Culture/shots/1112-google-arts-culture-logo-stroke-animation/video.mp4)
-- [Snippets 154 · Outline Trace To Solid Mark Animation](../../snippets/154/DESIGN.md) · [Video](../../../library/by-app/Google%20Arts%20%26%20Culture/snippets/154-outline-trace-to-solid-mark-animation/video.mp4)

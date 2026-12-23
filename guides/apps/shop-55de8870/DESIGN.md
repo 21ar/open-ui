@@ -23,12 +23,6 @@ Spin (6) · 3D (5) · Button (5) · Tap (5) · Card (4) · Fade (4) · Shrink (4
 
 ## Patterns to study
 
-### [Shop Get Started Intro](../../shots/0354/DESIGN.md)
-
-[<img src="../../../library/by-app/Shop/shots/0354-shop-get-started-intro/image-0.png" width="184" alt="Reference">](../../../library/by-app/Shop/shots/0354-shop-get-started-intro/video.mp4)
-
-The intro sequence begins with a solid purple brand screen and white logo. On launch, the background transitions to dark grey as the logo morphs into a spinning purple loop. This loop then scales up and bursts into a series of stylized, floating 3D-like product illustrations (globe, chair, lipstick, hat, etc.) that orbit the center. Simultaneously, onboarding value propositions fade in and out sequentially in the center of the screen, while a &#x27;Get Started&#x27; button and legal text slide up from the bottom. The illustrations maintain a continuous, slow orbital drift, creating a dynamic and engaging introduction.
-
 ### [Shop by Porto Rocha](../../motion/075/DESIGN.md)
 
 [<img src="../../../library/by-app/Shop/motion/075-shop-by-porto-rocha/image-2.png" width="184" alt="Reference">](../../../library/by-app/Shop/motion/075-shop-by-porto-rocha/video.mp4)
@@ -40,6 +34,12 @@ Porto Rocha&#x27;s identity for Shop centers on a dynamic, looping lowercase mar
 [<img src="../../../library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Shop/shots/1456-shop-add-to-cart-image-drop-interaction/video.mp4)
 
 Tapping the primary CTA triggers a spinner inside the button. Once the request succeeds, the button content crossfades into a checkmark with &#x27;Added to cart&#x27; text. Simultaneously, a sticky bottom bar slides up from the screen edge, showing the updated cart item thumbnail, count, and a direct &#x27;Go to checkout&#x27; button. After a short pause, the primary CTA smoothly resets to its default state while the checkout bar remains available.
+
+### [Shop Get Started Intro](../../shots/0354/DESIGN.md)
+
+[<img src="../../../library/by-app/Shop/shots/0354-shop-get-started-intro/image-0.png" width="184" alt="Reference">](../../../library/by-app/Shop/shots/0354-shop-get-started-intro/video.mp4)
+
+The intro sequence begins with a solid purple brand screen and white logo. On launch, the background transitions to dark grey as the logo morphs into a spinning purple loop. This loop then scales up and bursts into a series of stylized, floating 3D-like product illustrations (globe, chair, lipstick, hat, etc.) that orbit the center. Simultaneously, onboarding value propositions fade in and out sequentially in the center of the screen, while a &#x27;Get Started&#x27; button and legal text slide up from the bottom. The illustrations maintain a continuous, slow orbital drift, creating a dynamic and engaging introduction.
 
 ## Visual evidence
 
@@ -63,4 +63,3 @@ Frequently sampled colors across the clips include `#F7F7F7` `#FCFCFC` `#FDFBFE`
 - [Shots 0353 · Shop Cart Sheet](../../shots/0353/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/0353-shop-cart-sheet/video.mp4)
 - [App Sites 056 · Shop 3D Illustration Timed Carousel Interaction](../../appsites/056/DESIGN.md) · [Video](../../../library/by-app/Shop/appsites/056-shop-3d-illustration-timed-carousel-interaction/video.mp4)
 - [Motion 075 · Shop by Porto Rocha](../../motion/075/DESIGN.md) · [Video](../../../library/by-app/Shop/motion/075-shop-by-porto-rocha/video.mp4)
-- [Storyboards 030 · Shop Get Started Intro](../../storyboards/030/DESIGN.md) · [Video](../../../library/by-app/Shop/shots/0354-shop-get-started-intro/video.mp4)

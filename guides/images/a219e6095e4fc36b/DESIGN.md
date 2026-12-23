@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 1720 · Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction](../../shots/1720/DESIGN.md)
-- Poster · [Storyboards 067 · Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction](../../storyboards/067/DESIGN.md)
 
 In this movie tracking interface, dragging the central movie poster card left or right reveals contextual action buckets on the screen edges. Dragging to the left reveals a red &#x27;Add to Watchlist&#x27; bucket, while dragging to the right reveals a blue &#x27;Mark as Watched&#x27; bucket. As the card approaches either edge, it smoothly snaps into the corresponding bucket, which expands and intensifies in color. Releasing the card before completing the action triggers a bouncy spring animation that returns the card to the center and retracts the side buckets.
 

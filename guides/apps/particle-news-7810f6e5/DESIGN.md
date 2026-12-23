@@ -10,23 +10,22 @@ Particle News is a personalized news reader that gathers multi-perspective stori
 
 ## Interaction vocabulary
 
-5 distinct recordings · median clip length 5.43 s
+4 distinct recordings · median clip length 7.05 s
 
-Onboarding (5) · Button (4) · Color (4) · Blur (3) · Fade (3) · Grow (3) · Morph (3) · Particles (3) · Progress (3) · Reveal (3)
+Onboarding (4) · Blur (3) · Button (3) · Color (3) · Fade (3) · Particles (3) · Apple (2) · Grow (2) · Logo (2) · Morph (2)
 
 ## Input and response
 
-- [Snippets 052](../../snippets/052/DESIGN.md) · Tapping the second step squeezes its blue number badge for a split second while a gray line sweeps across its text.
 - [Shots 1272](../../shots/1272/DESIGN.md) · This onboarding sequence showcases a highly interactive carousel where each slide transition is driven by a swipe gesture.
 - [Shots 1608](../../shots/1608/DESIGN.md) · This onboarding interaction allows users to swipe through news cards to calibrate their content preferences.
 
 ## Patterns to study
 
-### [Step Number To Check Strike Interaction](../../snippets/052/DESIGN.md)
+### [Particle News Step Check Animation](../../shots/1605/DESIGN.md)
 
-[<img src="../../../library/by-app/Particle%20News/snippets/052-step-number-to-check-strike-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Particle%20News/snippets/052-step-number-to-check-strike-interaction/video.mp4)
+[<img src="../../../library/by-app/Particle%20News/shots/1605-particle-news-step-check-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Particle%20News/shots/1605-particle-news-step-check-animation/video.mp4)
 
-Three setup steps sit in a list, the first already done with a green check and a crossed out label. Tapping the second step squeezes its blue number badge for a split second while a gray line sweeps across its text. The number swaps for a green check, the badge springs back to full size and the label fades to gray. Tap step 2 to complete it, and again to reset.
+Upon completing the personalization step, the onboarding checklist updates dynamically. The step number &#x27;2&#x27; morphs into a green success checkmark with a subtle scale bounce, while a strikethrough line draws itself from left to right across the completed task text. Simultaneously, the text color dims to indicate completion, seamlessly shifting focus to the next pending action item.
 
 ### [Particle News Onboarding Carousel Dots Animation](../../shots/1272/DESIGN.md)
 
@@ -42,7 +41,7 @@ The app opens with a centered circular logo on a white background. The logo scal
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#E5E5E5` `#FCFCFE` `#EBE8EC` `#F0E0D9`. Median sampled brightness is 190/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#E5E5E5` `#FCFCFE` `#EBE8EC` `#F0E0D9`. Median sampled brightness is 188/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -56,4 +55,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#E5E5E5`
 - [Shots 1605 · Particle News Step Check Animation](../../shots/1605/DESIGN.md) · [Video](../../../library/by-app/Particle%20News/shots/1605-particle-news-step-check-animation/video.mp4)
 - [Shots 1273 · Particle News Splash](../../shots/1273/DESIGN.md) · [Video](../../../library/by-app/Particle%20News/shots/1273-particle-news-splash/video.mp4)
 - [Shots 1272 · Particle News Onboarding Carousel Dots Animation](../../shots/1272/DESIGN.md) · [Video](../../../library/by-app/Particle%20News/shots/1272-particle-news-onboarding-carousel-dots-animation/video.mp4)
-- [Snippets 052 · Step Number To Check Strike Interaction](../../snippets/052/DESIGN.md) · [Video](../../../library/by-app/Particle%20News/snippets/052-step-number-to-check-strike-interaction/video.mp4)

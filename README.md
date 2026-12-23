@@ -1,6 +1,6 @@
 [![Open UI · 500+ apps](design/cover.svg)](https://openui.ar9999.chatgpt.site/)
 
-**Open UI is a library of 2,500+ UI interactions from 500+ apps for designers and AI agents.** Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying `DESIGN.md` guide to adapt the pattern to your project.
+**Open UI is a library of 2,400+ UI interactions from 500+ apps for designers and AI agents.** Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying `DESIGN.md` guide to adapt the pattern to your project.
 
 **[Open the gallery](https://openui.ar9999.chatgpt.site/)**　 ·　 [Browse apps](APPS.md)　 ·　 [Find an interaction](browse/tags.md)　 ·　 [AI guide](AI.md)
 
@@ -17,11 +17,11 @@ Use 21ar/open-ui on GitHub to design and build the interaction I'm working on. R
 
 ### From recording to implementation
 
-See how [Bevel’s personality picker](guides/shots/2202/DESIGN.md) changes the avatar and its description with each swipe. Compare it with [other carousels](browse/tag-carousel-f1f842e1.md), then explore [Swift snippets](browse/snippets.md) or inspect a [storyboard](browse/storyboards.md) frame by frame.
+See how [Bevel’s personality picker](guides/shots/2202/DESIGN.md) changes the avatar and its description with each swipe. Compare it with [other carousels](browse/tag-carousel-f1f842e1.md).
 
 [All design guides](guides/index.json)　 ·　 [Full inventory](library/index/inventory.csv)
 
-[Shots](browse/shots.md)　 ·　 [Apps](APPS.md)　 ·　 [App Sites](browse/appsites.md)　 ·　 [Motion](browse/motion.md)　 ·　 [Snippets](browse/snippets.md)　 ·　 [Storyboards](browse/storyboards.md)　 ·　 [Tags](browse/tags.md)
+[Shots](browse/shots.md)　 ·　 [Apps](APPS.md)　 ·　 [App Sites](browse/appsites.md)　 ·　 [Motion](browse/motion.md)　 ·　 [Tags](browse/tags.md)
 
 ## Explore by app
 
@@ -67,8 +67,6 @@ See how [Bevel’s personality picker](guides/shots/2202/DESIGN.md) changes the 
 | [Apps](APPS.md) | 503 | Logos and categories |
 | [App Sites](browse/appsites.md) | 99 | Website interactions |
 | [Motion](browse/motion.md) | 199 | Brand and product animation |
-| [Snippets](browse/snippets.md) | 169 | Swift source and previews |
-| [Storyboards](browse/storyboards.md) | 67 | 468 frames with psychology and impact notes |
 
 ## Gallery
 
@@ -104,28 +102,6 @@ Select an image for the video, an app name for related clips, or a title for the
 </table>
 
 [Browse all Motion →](browse/motion.md)
-
-</details>
-
-<details><summary><strong>Snippets</strong></summary>
-
-<table>
-<tr><td width="33%" valign="top"><a href="library/by-app/Brilliant/snippets/169-voice-cards-character-drop-speak-interaction/video.mp4"><img src="library/by-app/Brilliant/snippets/169-voice-cards-character-drop-speak-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="browse/app-brilliant-44567405.md"><strong>Brilliant</strong></a><br><a href="browse/snippets.md#entry-169">Voice Cards Character Drop</a></td><td width="33%" valign="top"><a href="library/by-app/ChatGPT/snippets/168-stat-discs-pop-coin-flip-animation/video.mp4"><img src="library/by-app/ChatGPT/snippets/168-stat-discs-pop-coin-flip-animation/image-1.png" width="240" alt="Preview"></a><br><a href="browse/app-chatgpt-49526526.md"><strong>ChatGPT</strong></a><br><a href="browse/snippets.md#entry-168">Stat Discs Pop and Coin Flip</a></td><td width="33%" valign="top"><a href="library/by-app/Finma/snippets/167-staggered-digit-roll-totals-animation/video.mp4"><img src="library/by-app/Finma/snippets/167-staggered-digit-roll-totals-animation/image-1.png" width="240" alt="Preview"></a><br><a href="browse/app-finma-860b7d9b.md"><strong>Finma</strong></a><br><a href="browse/snippets.md#entry-167">Staggered Digit Roll Totals</a></td></tr>
-<tr><td width="33%" valign="top"><a href="library/by-app/Family/snippets/166-recovery-card-shrink-to-lock-tile-interaction/video.mp4"><img src="library/by-app/Family/snippets/166-recovery-card-shrink-to-lock-tile-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="browse/app-family-4efb6cb7.md"><strong>Family</strong></a><br><a href="browse/snippets.md#entry-166">Recovery Card Shrink to Lock Tile</a></td><td width="33%" valign="top"><a href="library/by-app/Linear/snippets/165-priority-picker-blur-popup-interaction/video.mp4"><img src="library/by-app/Linear/snippets/165-priority-picker-blur-popup-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="browse/app-linear-af502f2b.md"><strong>Linear</strong></a><br><a href="browse/snippets.md#entry-165">Priority Picker Blur Popup</a></td><td width="33%" valign="top"><a href="library/by-app/Crouton/snippets/164-plus-menu-section-expand-pill-insert-interaction/video.mp4"><img src="library/by-app/Crouton/snippets/164-plus-menu-section-expand-pill-insert-interaction/image-1.png" width="240" alt="Preview"></a><br><a href="browse/app-crouton-2964bdf3.md"><strong>Crouton</strong></a><br><a href="browse/snippets.md#entry-164">Plus Menu Section Expand</a></td></tr>
-</table>
-
-[Browse all Snippets →](browse/snippets.md)
-
-</details>
-
-<details><summary><strong>Storyboards</strong></summary>
-
-<table>
-<tr><td width="33%" valign="top"><a href="library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/video.mp4"><img src="library/by-app/Miles/shots/0861-miles-permission-sheet-morph-interaction/image-0.png" width="240" alt="Preview"></a><br><a href="browse/app-miles-5fa6c403.md"><strong>Miles</strong></a><br><a href="browse/storyboards.md#entry-001">Miles Permission Sheet Morph Interaction</a></td><td width="33%" valign="top"><a href="library/by-app/Duolingo/shots/0686-duolingo-2-day-streak-animation/video.mp4"><img src="library/by-app/Duolingo/shots/0686-duolingo-2-day-streak-animation/image-0.png" width="240" alt="Preview"></a><br><a href="browse/app-duolingo-15b10c34.md"><strong>Duolingo</strong></a><br><a href="browse/storyboards.md#entry-002">Duolingo 2 Day Streak Animation</a></td><td width="33%" valign="top"><a href="library/by-app/Fold/shots/0305-fold-accounts-discovered-check-animation/video.mp4"><img src="library/by-app/Fold/shots/0305-fold-accounts-discovered-check-animation/image-0.png" width="240" alt="Preview"></a><br><a href="browse/app-fold-b6ba0db1.md"><strong>Fold</strong></a><br><a href="browse/storyboards.md#entry-003">Fold Accounts Discovered Check Animation</a></td></tr>
-<tr><td width="33%" valign="top"><a href="library/by-app/Apple/shots/0781-apple-arcade-splash-logo-animation/video.mp4"><img src="library/by-app/Apple/shots/0781-apple-arcade-splash-logo-animation/image-0.png" width="240" alt="Preview"></a><br><a href="browse/app-apple-476432a3.md"><strong>Apple</strong></a><br><a href="browse/storyboards.md#entry-004">Apple Arcade Splash Logo Animation</a></td><td width="33%" valign="top"><a href="library/by-app/Airbnb/shots/0555-airbnb-host-reveal-animation/video.mp4"><img src="library/by-app/Airbnb/shots/0555-airbnb-host-reveal-animation/image-0.png" width="240" alt="Preview"></a><br><a href="browse/app-airbnb-6d785501.md"><strong>Airbnb</strong></a><br><a href="browse/storyboards.md#entry-005">Airbnb Host Reveal Animation</a></td><td width="33%" valign="top"><a href="library/by-app/Elevate/shots/0410-elevate-solved-tick-animation/video.mp4"><img src="library/by-app/Elevate/shots/0410-elevate-solved-tick-animation/image-0.png" width="240" alt="Preview"></a><br><a href="browse/app-elevate-e9b226c9.md"><strong>Elevate</strong></a><br><a href="browse/storyboards.md#entry-006">Elevate Solved Tick Animation</a></td></tr>
-</table>
-
-[Browse all Storyboards →](browse/storyboards.md)
 
 </details>
 

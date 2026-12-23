@@ -10,24 +10,23 @@ Google is a search and utility app for finding quick answers, exploring interest
 
 ## Interaction vocabulary
 
-6 distinct recordings · median clip length 7.51 s
+5 distinct recordings · median clip length 6.98 s
 
-Google (6) · Button (4) · Grow (4) · Morph (4) · Slide (4) · Tap (4) · Bottom Sheet (3) · Card (3) · Fade (3) · Icon (3)
+Google (5) · Button (3) · Grow (3) · Morph (3) · Pulse (3) · Search (3) · Slide (3) · Tap (3) · AI (2) · Assistant (2)
 
 ## Input and response
 
-- [Snippets 080](../../snippets/080/DESIGN.md) · Tapping Turn on fades the card&#x27;s text away while a thin blue ring grows from a dot in the middle and closes clockwise.
 - [Shots 0534](../../shots/0534/DESIGN.md) · When the user initiates a song search by playing, singing, or humming, a circular ring of multi-colored particles representing Google&#x27;s brand colors dynamically reacts to the audio input.
 - [Shots 1476](../../shots/1476/DESIGN.md) · Tapping the AI search button on the home screen smoothly expands the search bar, morphing the layout into a full-screen conversational AI Mode.
 - [Shots 1494](../../shots/1494/DESIGN.md) · The first sequence follows the standard iOS path: a long-press on the home screen triggers jiggle mode, followed by navigating the widget gallery.
 
 ## Patterns to study
 
-### [Setup Card Ring Check Collapse Interaction](../../snippets/080/DESIGN.md)
+### [Google Todo Check Interaction](../../shots/1496/DESIGN.md)
 
-[<img src="../../../library/by-app/Google/snippets/080-setup-card-ring-check-collapse-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Google/snippets/080-setup-card-ring-check-collapse-interaction/video.mp4)
+[<img src="../../../library/by-app/Google/shots/1496-google-todo-check-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Google/shots/1496-google-todo-check-interaction/video.mp4)
 
-A light grey card asking to turn on notifications sits between two finished rows, each with a small blue check. Tapping Turn on fades the card&#x27;s text away while a thin blue ring grows from a dot in the middle and closes clockwise. A check ticks inside it, then the badge shrinks and slides to the left as the card folds down to match the rows around it, and a short done label fades in beside it. Tap Turn on, then tap the finished row to try again.
+This interaction demonstrates a setup flow within the Google app. It features a circular loading spinner that transitions into a blue checkmark icon using a springy scale-up animation. The flow proceeds to a widget customization modal where users can toggle between sizes using a segmented control and reveal additional settings with a slide-and-fade motion. Upon returning to the main screen, a final task completion is signaled by another loading-to-checkmark transition, providing clear visual feedback of progress.
 
 ### [Google Add Widget Animation](../../shots/1494/DESIGN.md)
 
@@ -43,7 +42,7 @@ Tapping the AI search button on the home screen smoothly expands the search bar,
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#F3F3F5` `#F5F3F6` `#F5F5FD` `#F4F5FD` `#FCFBFE`. Median sampled brightness is 234/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#F5F5FD` `#F4F5FD` `#FCFBFE` `#1C1A1E` `#101216`. Median sampled brightness is 233/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -58,4 +57,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#F3F3F5` `#F5F3F6`
 - [Shots 1485 · Google Lens Border Gradient Pulse Animation](../../shots/1485/DESIGN.md) · [Video](../../../library/by-app/Google/shots/1485-google-lens-border-gradient-pulse-animation/video.mp4)
 - [Shots 1476 · Google AI Mode Search Morph Interaction](../../shots/1476/DESIGN.md) · [Video](../../../library/by-app/Google/shots/1476-google-ai-mode-search-morph-interaction/video.mp4)
 - [Shots 0534 · Google Find Song Animation](../../shots/0534/DESIGN.md) · [Video](../../../library/by-app/Google/shots/0534-google-find-song-animation/video.mp4)
-- [Snippets 080 · Setup Card Ring Check Collapse Interaction](../../snippets/080/DESIGN.md) · [Video](../../../library/by-app/Google/snippets/080-setup-card-ring-check-collapse-interaction/video.mp4)

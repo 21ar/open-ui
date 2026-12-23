@@ -154,8 +154,3 @@
 - Shots · [Cosmos Intro](shots-37.md#entry-0011)
 - Shots · [Instagram Reels Long Press Quick Actions](shots-90.md#entry-0010)
 - Shots · [Apple AI Photos](shots-37.md#entry-0003)
-- Snippets · [Quality Readout Settings Menu](snippets-2.md#entry-133)
-- Snippets · [Share Button Export Fill Animation](snippets-2.md#entry-126)
-- Snippets · [Export Gradient Border Progress Animation](snippets-4.md#entry-079)
-- Storyboards · [Avec Button Morph Scale to Video Interaction](storyboards-3.md#entry-065)
-- Storyboards · [Oura Splash Morph to Intro Animation](storyboards-3.md#entry-061)

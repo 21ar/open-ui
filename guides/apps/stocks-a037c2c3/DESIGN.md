@@ -55,4 +55,3 @@ Frequently sampled colors across the clips include `#000001` `#5B0000` `#000002`
 - [Shots 0638 · Apple Stocks Watch Graph Animation](../../shots/0638/DESIGN.md) · [Video](../../../library/by-app/Stocks/shots/0638-apple-stocks-watch-graph-animation/video.mp4)
 - [Shots 0591 · Apple Stocks Value Props Slide In Animation](../../shots/0591/DESIGN.md) · [Video](../../../library/by-app/Stocks/shots/0591-apple-stocks-value-props-slide-in-animation/video.mp4)
 - [Shots 0589 · Apple Stocks Splash](../../shots/0589/DESIGN.md) · [Video](../../../library/by-app/Stocks/shots/0589-apple-stocks-splash/video.mp4)
-- [Storyboards 023 · Apple Stocks Watch Graph Animation](../../storyboards/023/DESIGN.md) · [Video](../../../library/by-app/Stocks/shots/0638-apple-stocks-watch-graph-animation/video.mp4)

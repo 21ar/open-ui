@@ -10,15 +10,14 @@ Not Boring Habits helps users build better routines through a science-backed rep
 
 ## Interaction vocabulary
 
-4 distinct recordings · median clip length 7.50 s
+3 distinct recordings · median clip length 9.17 s
 
-3D (4) · Gamification (4) · Particles (4) · Bounce (3) · Button (3) · Calendar (3) · Checkmark (3) · Morph (3) · Reveal (3) · Reward (3)
+3D (3) · Gamification (3) · Particles (3) · Bounce (2) · Button (2) · Calendar (2) · Checkmark (2) · Fade (2) · Illustration (2) · Morph (2)
 
 ## Input and response
 
-- [Shots 1010](../../shots/1010/DESIGN.md) · When the user long-presses the central habit button, a segmented radial progress ring draws and rotates around it.
-- [Snippets 125](../../snippets/125/DESIGN.md) · Press and hold the round habit stamp.
 - [Shots 0161](../../shots/0161/DESIGN.md) · This onboarding sequence guides users through the core philosophy of the habit-tracking app using a tap-to-advance story format.
+- [Shots 1010](../../shots/1010/DESIGN.md) · When the user long-presses the central habit button, a segmented radial progress ring draws and rotates around it.
 - [Shots 1012](../../shots/1012/DESIGN.md) · Upon tapping a completed calendar day, the bottom calendar row slides down and fades out to clear the screen.
 
 ## Patterns to study
@@ -43,7 +42,7 @@ Upon tapping a completed calendar day, the bottom calendar row slides down and f
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#1C1A1E` `#1A181B` `#1B191C` `#19171B` `#100D11` `#5A585B`. Median sampled brightness is 32/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#1C1A1E` `#1A181B` `#1B191C` `#010002` `#4B494D` `#020003`. Median sampled brightness is 37/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -56,5 +55,3 @@ Frequently sampled colors across the clips include `#1C1A1E` `#1A181B` `#1B191C`
 - [Shots 1012 · Not Boring Habits Reward Unlock Animation](../../shots/1012/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Habits/shots/1012-not-boring-habits-reward-unlock-animation/video.mp4)
 - [Shots 1010 · Not Boring Habits Long Press Mark Habit Interaction](../../shots/1010/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Habits/shots/1010-not-boring-habits-long-press-mark-habit-interaction/video.mp4)
 - [Shots 0161 · Not Boring Habits Onboarding](../../shots/0161/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Habits/shots/0161-not-boring-habits-onboarding/video.mp4)
-- [Snippets 125 · Hold Stamp Check Burst Interaction](../../snippets/125/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Habits/snippets/125-hold-stamp-check-burst-interaction/video.mp4)
-- [Storyboards 037 · Not Boring Habits Long Press Mark Habit Interaction](../../storyboards/037/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Habits/shots/1010-not-boring-habits-long-press-mark-habit-interaction/video.mp4)

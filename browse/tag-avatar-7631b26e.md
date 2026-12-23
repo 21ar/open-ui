@@ -63,6 +63,3 @@
 - Shots · [Superlist Onboarding Invite Member Animation](shots-71.md#entry-1193)
 - Shots · [Supersonic Set Goals Intro](shots-41.md#entry-0187)
 - Shots · [Brainly Splash Live Expert Story](shots-41.md#entry-0183)
-- Snippets · [Call Avatar Breath Connect Split Animation](snippets-3.md#entry-110)
-- Snippets · [Feature Carousel Page Swipe Interaction](snippets-4.md#entry-086)
-- Snippets · [Backup Status Pill Spin Animation](snippets-5.md#entry-055)

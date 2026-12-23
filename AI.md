@@ -6,8 +6,8 @@ Use this collection to decide how an interface should respond to input. Start wi
 
 1. Start with [apps](APPS.md) for product behavior or [tags](browse/tags.md) for a gesture, component or effect. For a machine lookup, open [guides/index.json](guides/index.json). Its values are paths from the repository root.
 2. Read the app guide for priorities and recurring patterns. Pick one close match for the interaction and one example that handles a different constraint. Prefer the same input method and surface size as the target.
-3. Open the entry guide for the recording, sampled states and implementation checks. Inspect the actual frames. For a storyboard, compare frames in numerical order. For a snippet, read the Swift source and translate the behavior to the project's framework.
-4. Consult the matching JSON array in [library/index](library/index). Preserve leading zeros in IDs. The same recording can support a shot, snippet or storyboard. Use the section and ID together. Media paths inside those JSON files are relative to `library/`.
+3. Open the entry guide for the recording, sampled states and implementation checks. Inspect the actual frames.
+4. Consult the matching JSON array in [library/index](library/index). Preserve leading zeros in IDs. Use the section and ID together. Media paths inside those JSON files are relative to `library/`.
 
 ### Example lookups
 

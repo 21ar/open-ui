@@ -10,22 +10,21 @@ Persist is a productivity app that helps users structure their day by prioritizi
 
 ## Interaction vocabulary
 
-4 distinct recordings · median clip length 7.15 s
+3 distinct recordings · median clip length 5.53 s
 
-Color (3) · Illustration (3) · Progress (3) · Text (3) · Badge (2) · Confetti (2) · Flip (2) · Gamification (2) · Goal (2) · Grow (2)
+Color (2) · Illustration (2) · Progress (2) · Text (2) · Badge (1) · Confetti (1) · Drag (1) · Easter Egg (1) · Empty State (1) · Fade (1)
 
 ## Input and response
 
-- [Snippets 112](../../snippets/112/DESIGN.md) · Tap the task to complete it, and tap it again to reset.
 - [Shots 0794](../../shots/0794/DESIGN.md) · When dragged or scrubbed, a floating indicator appears below the slider, displaying a digital timestamp and an analog clock icon whose hands rotate in real-time sync with the gesture.
 
 ## Patterns to study
 
-### [All Done High Five Badge Header Animation](../../snippets/112/DESIGN.md)
+### [Persist All Done High Five Animation](../../shots/0774/DESIGN.md)
 
-[<img src="../../../library/by-app/Persist/snippets/112-all-done-high-five-badge-header-animation/image-1.png" width="184" alt="Reference">](../../../library/by-app/Persist/snippets/112-all-done-high-five-badge-header-animation/video.mp4)
+[<img src="../../../library/by-app/Persist/shots/0774-persist-all-done-high-five-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/Persist/shots/0774-persist-all-done-high-five-animation/video.mp4)
 
-A single task called Cycling sits under a thin green progress bar on a pale screen. Checking it turns its circle blue and pushes the bar and task down as a space opens above. A green badge appears with All done below it, a white star swoops up inside the badge and two hands slide in from the sides to meet in a high five, with a few tiny sparkles. The badge then shrinks away into a large 1/1 count and the space closes up a little. Tap the task to complete it, and tap it again to reset.
+Upon completing all daily tasks, the central green status circle scales down slightly and springs back up to reveal a colorful high-five illustration with a subtle starburst and confetti effect. This celebratory illustration then smoothly scales down and transitions into a clean &#x27;1/1&#x27; completion text badge, providing a playful yet clean micro-reward that keeps the interface uncluttered.
 
 ### [Persist Day Timer Slider Interaction](../../shots/0794/DESIGN.md)
 
@@ -41,7 +40,7 @@ An empty state illustration featuring a stylized dog listening to music. The dog
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#FCFCFE` `#FAFBFD` `#DACEC4` `#D1ECDC` `#B9D5C1`. Median sampled brightness is 237/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#FCFCFE` `#DACEC4` `#535356` `#929296` `#0D0E0F`. Median sampled brightness is 236/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -54,4 +53,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FCFCFE` `#FAFBFD`
 - [Shots 0794 · Persist Day Timer Slider Interaction](../../shots/0794/DESIGN.md) · [Video](../../../library/by-app/Persist/shots/0794-persist-day-timer-slider-interaction/video.mp4)
 - [Shots 0779 · Persist Rest Day Empty State Dog Chilling Animation](../../shots/0779/DESIGN.md) · [Video](../../../library/by-app/Persist/shots/0779-persist-rest-day-empty-state-dog-chilling-animation/video.mp4)
 - [Shots 0774 · Persist All Done High Five Animation](../../shots/0774/DESIGN.md) · [Video](../../../library/by-app/Persist/shots/0774-persist-all-done-high-five-animation/video.mp4)
-- [Snippets 112 · All Done High Five Badge Header Animation](../../snippets/112/DESIGN.md) · [Video](../../../library/by-app/Persist/snippets/112-all-done-high-five-badge-header-animation/video.mp4)

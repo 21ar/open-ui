@@ -10,14 +10,12 @@ AllTrails helps hikers, runners, and cyclists find outdoor routes and navigate a
 
 ## Interaction vocabulary
 
-5 distinct recordings · median clip length 6.35 s
+3 distinct recordings · median clip length 15.92 s
 
-Card (5) · Fade (5) · Scroll (5) · Slide (5) · Text (5) · Button (4) · Morph (4) · Tabs (4) · Tap (4) · Badge (3)
+Card (3) · Fade (3) · Scroll (3) · Slide (3) · Text (3) · Badge (2) · Button (2) · Grow (2) · Morph (2) · Shrink (2)
 
 ## Input and response
 
-- [Snippets 004](../../snippets/004/DESIGN.md) · Tap a card to select it.
-- [Snippets 048](../../snippets/048/DESIGN.md) · A row of rounded chips, each with a small drawn icon and a label like Epic views or Wildflowers, scrolls sideways.
 - [Shots 1500](../../shots/1500/DESIGN.md) · As the user swipes, the central badge scales up to its full size while the adjacent badges scale down and recede.
 - [Shots 1559](../../shots/1559/DESIGN.md) · Users can toggle between two plans, Peak and Plus, using a tap gesture.
 
@@ -29,21 +27,21 @@ Card (5) · Fade (5) · Scroll (5) · Slide (5) · Text (5) · Button (4) · Mor
 
 This interaction features a horizontal carousel of achievement badges. As the user swipes, the central badge scales up to its full size while the adjacent badges scale down and recede. The movement is fluid, utilizing spring physics for a natural snapping feel. The text labels and statistics below the badges update dynamically to match the centered item, creating a cohesive showcase of user rewards.
 
-### [Plan Switch Card Expand Interaction](../../snippets/004/DESIGN.md)
+### [AllTrails Plan Selection Interaction](../../shots/1559/DESIGN.md)
 
-[<img src="../../../library/by-app/AllTrails/snippets/004-plan-switch-card-expand-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/AllTrails/snippets/004-plan-switch-card-expand-interaction/video.mp4)
+[<img src="../../../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/video.mp4)
 
-Two plan cards sit one above the other, each with its price. The selected card gets a dark border and opens to show three steps: start your free trial today, a reminder on day 5, and the charge on day 7. Selecting the other card closes the first one as it opens. Tap a card to select it.
+This interaction features a subscription selection screen for AllTrails. Users can toggle between two plans, Peak and Plus, using a tap gesture. Upon selection, the chosen card expands vertically with a smooth morphing animation to reveal a detailed trial timeline, while the previously selected card shrinks. The transition includes a subtle scale effect and a change in border prominence. Below the cards, a feature comparison table is accessible via scrolling, and the entire view can be dismissed with a downward slide or by tapping the close button.
 
-### [Category Chips Icon Animation Interaction](../../snippets/048/DESIGN.md)
+### [AllTrails Tab Icon Animation](../../shots/1558/DESIGN.md)
 
-[<img src="../../../library/by-app/AllTrails/snippets/048-category-chips-icon-animation-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/AllTrails/snippets/048-category-chips-icon-animation-interaction/video.mp4)
+[<img src="../../../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/image-0.png" width="184" alt="Reference">](../../../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/video.mp4)
 
-A row of rounded chips, each with a small drawn icon and a label like Epic views or Wildflowers, scrolls sideways. Tapping one draws a dark outline around it, and its icon comes alive for a moment: the sun dips behind the mountain, the flower bends in the breeze, the trees sway. A chip near the edge slides fully into view on a gentle spring. Tap a chip to play its icon.
+In the AllTrails app, switching between categories triggers a sophisticated set of animations. The selected tab&#x27;s icon performs a line-drawing or morphing animation to indicate focus. Concurrently, the search bar&#x27;s placeholder text slides and fades to update the context (e.g., &#x27;Find sites&#x27; to &#x27;Find trails&#x27;). Below, the content area uses a shimmer effect and a soft fade to transition between result sets, maintaining a smooth flow during data fetching.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#FBF9FC` `#F7F5F8` `#FFFBFF` `#FDFBFC` `#FCFAFD`. Median sampled brightness is 228/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#FCFAFD` `#FCFBFD` `#F7F4F9` `#F3F3F3` `#DAC9B4`. Median sampled brightness is 219/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -56,5 +54,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#FBF9FC` `#F7F5F8`
 - [Shots 1559 · AllTrails Plan Selection Interaction](../../shots/1559/DESIGN.md) · [Video](../../../library/by-app/AllTrails/shots/1559-alltrails-plan-selection-interaction/video.mp4)
 - [Shots 1558 · AllTrails Tab Icon Animation](../../shots/1558/DESIGN.md) · [Video](../../../library/by-app/AllTrails/shots/1558-alltrails-tab-icon-animation/video.mp4)
 - [Shots 1500 · AllTrails Achievements Badges Swipe Interaction](../../shots/1500/DESIGN.md) · [Video](../../../library/by-app/AllTrails/shots/1500-alltrails-achievements-badges-swipe-interaction/video.mp4)
-- [Snippets 048 · Category Chips Icon Animation Interaction](../../snippets/048/DESIGN.md) · [Video](../../../library/by-app/AllTrails/snippets/048-category-chips-icon-animation-interaction/video.mp4)
-- [Snippets 004 · Plan Switch Card Expand Interaction](../../snippets/004/DESIGN.md) · [Video](../../../library/by-app/AllTrails/snippets/004-plan-switch-card-expand-interaction/video.mp4)

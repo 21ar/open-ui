@@ -10,16 +10,16 @@ Apple Fitness is a health app for tracking workouts, activity rings, and daily t
 
 ## Interaction vocabulary
 
-9 distinct recordings · median clip length 7.23 s
+7 distinct recordings · median clip length 7.25 s
 
-Apple (9) · Workout (9) · Badge (5) · Button (5) · Grow (5) · Tap (5) · Text (5) · Color (4) · Fade (4) · Morph (4)
+Apple (7) · Workout (7) · Button (4) · Text (4) · Badge (3) · Color (3) · Fade (3) · Grow (3) · Icon (3) · Morph (3)
 
 ## Input and response
 
 - [Shots 0120](../../shots/0120/DESIGN.md) · When a user taps a 3D award badge in the grid, the badge seamlessly scales up and moves to the center of the screen.
-- [Snippets 067](../../snippets/067/DESIGN.md) · Dragging along them moves the capsule with the finger and stretches it taller at each step, while the number and its word below change from Easy through Moderate and Hard to All Out.
-- [Snippets 162](../../snippets/162/DESIGN.md) · Two dark award cards sit side by side, the left one holding a silver hexagon badge with a teal corner.
 - [Shots 0509](../../shots/0509/DESIGN.md) · In the Apple Fitness app, the &#x27;Unlock Controls&#x27; button requires a deliberate slide gesture to prevent accidental taps during workouts.
+- [Shots 0649](../../shots/0649/DESIGN.md) · Tapping the effort row on the workout summary screen slides up a full-screen bottom sheet.
+- [Shots 0677](../../shots/0677/DESIGN.md) · The interaction begins by tapping the Add Effort button on a workout summary screen, which transitions to a dedicated rating screen.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ The interaction begins by tapping the Add Effort button on a workout summary scr
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#000000` `#000001` `#010003` `#0B090D` `#010002` `#1A1A1C`. Median sampled brightness is 32/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#000000` `#000001` `#010003` `#0B090D` `#010002` `#1B1A1C`. Median sampled brightness is 32/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -60,6 +60,3 @@ Frequently sampled colors across the clips include `#000000` `#000001` `#010003`
 - [Shots 0649 · Apple Fitness Effort Slider](../../shots/0649/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0649-apple-fitness-effort-slider/video.mp4)
 - [Shots 0509 · Apple Fitness Slide to Unlock Controls](../../shots/0509/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0509-apple-fitness-slide-to-unlock-controls/video.mp4)
 - [Shots 0120 · Apple Fitness Metal Badge Showcase](../../shots/0120/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/video.mp4)
-- [Snippets 162 · Metal Award Badge Lift and Spin](../../snippets/162/DESIGN.md) · [Video](../../../library/by-app/Fitness/snippets/162-metal-award-badge-lift-spin-reveal-interaction/video.mp4)
-- [Snippets 067 · Effort Slider Gradient Interaction](../../snippets/067/DESIGN.md) · [Video](../../../library/by-app/Fitness/snippets/067-effort-slider-gradient-interaction/video.mp4)
-- [Storyboards 016 · Apple Fitness Metal Badge Showcase](../../storyboards/016/DESIGN.md) · [Video](../../../library/by-app/Fitness/shots/0120-apple-fitness-metal-badge-showcase/video.mp4)

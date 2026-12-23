@@ -10,16 +10,16 @@ District lets people discover and book movie tickets, live entertainment events,
 
 ## Interaction vocabulary
 
-13 distinct recordings · median clip length 4.37 s
+12 distinct recordings · median clip length 4.31 s
 
-Card (10) · Fade (8) · Illustration (8) · 3D (7) · Sequence (7) · Glow (6) · Idle Animation (6) · Text (6) · Icon (5) · Intro (5)
+Card (9) · Illustration (8) · 3D (7) · Fade (7) · Sequence (7) · Glow (6) · Idle Animation (6) · Text (6) · Icon (5) · Intro (5)
 
 ## Input and response
 
 - [Shots 0770](../../shots/0770/DESIGN.md) · Once fully assembled, the glowing logo briefly shines before smoothly fading out into the dark background, preparing the user for the main application interface.
-- [Snippets 049](../../snippets/049/DESIGN.md) · Drag and the wheel follows your finger, then on release it eases the nearest card into the middle without bouncing.
 - [Shots 0976](../../shots/0976/DESIGN.md) · This promotional banner uses a continuous idle loop to capture user attention on the home screen.
 - [Shots 1859](../../shots/1859/DESIGN.md) · This micro-interaction serves as a visual signifier to draw the user&#x27;s attention to a new feature within the app&#x27;s grid layout.
+- [Shots 1860](../../shots/1860/DESIGN.md) · Upon scrolling up on the home screen, the 3x2 grid of large, stylized category icons smoothly collapses and morphs into a compact, horizontal tab bar at the top of the viewport.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ Upon scrolling up on the home screen, the 3x2 grid of large, stylized category i
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#131316` `#131318` `#0B0111` `#121215` `#171719` `#0A0110`. Median sampled brightness is 30/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#131316` `#131318` `#121215` `#171719` `#3A4F70` `#141417`. Median sampled brightness is 30/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -65,5 +65,3 @@ Frequently sampled colors across the clips include `#131316` `#131318` `#0B0111`
 - [Shots 1831 · District Login Value Prop Carousel Spin Animation](../../shots/1831/DESIGN.md) · [Video](../../../library/by-app/District/shots/1831-district-login-value-prop-carousel-spin-animation/video.mp4)
 - [Shots 0976 · District 2025 Theme Banner Animation](../../shots/0976/DESIGN.md) · [Video](../../../library/by-app/District/shots/0976-district-2025-theme-banner-animation/video.mp4)
 - [Shots 0770 · District Logo Animation Splash](../../shots/0770/DESIGN.md) · [Video](../../../library/by-app/District/shots/0770-district-logo-animation-splash/video.mp4)
-- [Snippets 049 · Card Wheel Snap Picker Interaction](../../snippets/049/DESIGN.md) · [Video](../../../library/by-app/District/snippets/049-card-wheel-snap-picker-interaction/video.mp4)
-- [Storyboards 022 · District Logo Animation Splash](../../storyboards/022/DESIGN.md) · [Video](../../../library/by-app/District/shots/0770-district-logo-animation-splash/video.mp4)

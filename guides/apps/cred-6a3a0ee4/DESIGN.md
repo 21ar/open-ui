@@ -10,16 +10,16 @@ CRED is a finance app for members to manage credit cards and pay bills. The inte
 
 ## Interaction vocabulary
 
-87 distinct recordings · median clip length 6.95 s
+84 distinct recordings · median clip length 6.95 s
 
-Button (48) · Fade (48) · 3D (47) · Card (44) · Sequence (43) · Text (41) · Reward (37) · Slide (36) · Spring Physics (35) · Grow (33)
+3D (46) · Fade (46) · Button (45) · Card (43) · Sequence (43) · Text (40) · Reward (36) · Slide (34) · Spring Physics (34) · Grow (33)
 
 ## Input and response
 
-- [Shots 1914](../../shots/1914/DESIGN.md) · Upon tapping the unlock button, the interface transitions into a bold, multi-stage reward sequence.
-- [Snippets 009](../../snippets/009/DESIGN.md) · Pressing it swaps the label for four small square dots that ripple, then gather into a single dot.
-- [Snippets 046](../../snippets/046/DESIGN.md) · Tapping the button dims the card while a green star voucher grows out of the middle, holds for a moment and shrinks a little.
-- [Snippets 093](../../snippets/093/DESIGN.md) · The top card shows an icon, an amount, the merchant and the usual pay day, and it leans as you drag it.
+- [Shots 0035](../../shots/0035/DESIGN.md) · This interaction showcases a premium investment slider where dragging the horizontal ruler at the bottom dynamically updates the projected value, earnings, and investment amounts.
+- [Shots 0036](../../shots/0036/DESIGN.md) · In this investment plan selection screen, tapping on a plan card triggers a smooth transition where the selected card is highlighted with an animated, glowing gradient border.
+- [Shots 0181](../../shots/0181/DESIGN.md) · Upon tapping the &#x27;Open&#x27; button, secondary UI elements fade out, focusing attention on the chest which wiggles in anticipation.
+- [Shots 0184](../../shots/0184/DESIGN.md) · The user initiates a reward claim by dragging a circular branded button downwards.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ The interaction begins with a gift card morphing from a grid layout into a focus
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#110F12` `#100D11` `#000001` `#010003`. Median sampled brightness is 52/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#110F12` `#100D11` `#000001` `#010003`. Median sampled brightness is 51/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -137,8 +137,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#110F12`
 - [Shots 0181 · CRED Claim Reward Chest Open](../../shots/0181/DESIGN.md) · [Video](../../../library/by-app/CRED/shots/0181-cred-claim-reward-chest-open/video.mp4)
 - [Shots 0036 · CRED Interest Selection](../../shots/0036/DESIGN.md) · [Video](../../../library/by-app/CRED/shots/0036-cred-interest-selection/video.mp4)
 - [Shots 0035 · CRED Investment Slider](../../shots/0035/DESIGN.md) · [Video](../../../library/by-app/CRED/shots/0035-cred-investment-slider/video.mp4)
-- [Snippets 093 · Swipe Decision Card Stack Check Interaction](../../snippets/093/DESIGN.md) · [Video](../../../library/by-app/CRED/snippets/093-swipe-decision-card-stack-check-interaction/video.mp4)
-- [Snippets 046 · Reward Voucher Fly To Counter Interaction](../../snippets/046/DESIGN.md) · [Video](../../../library/by-app/CRED/snippets/046-reward-voucher-fly-to-counter-interaction/video.mp4)
-- [Snippets 009 · Continue Button to Tick Animation](../../snippets/009/DESIGN.md) · [Video](../../../library/by-app/CRED/snippets/009-continue-button-to-tick-animation/video.mp4)
-- [Storyboards 058 · CRED Deal Unlocked Card Animation](../../storyboards/058/DESIGN.md) · [Video](../../../library/by-app/CRED/shots/1914-cred-deal-unlocked-card-animation/video.mp4)
-- [Storyboards 014 · Cred Check Animation](../../storyboards/014/DESIGN.md) · [Video](../../../library/by-app/CRED/shots/0690-cred-check-animation/video.mp4)

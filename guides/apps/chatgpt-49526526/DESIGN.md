@@ -10,16 +10,16 @@ ChatGPT provides users with conversational AI, image generation, and voice featu
 
 ## Interaction vocabulary
 
-17 distinct recordings · median clip length 6.68 s
+14 distinct recordings · median clip length 7.26 s
 
-AI (17) · Button (10) · Chat (10) · Morph (9) · Assistant (8) · Fade (8) · Reveal (7) · Spring Physics (7) · Voice (7) · Color (6)
+AI (14) · Button (8) · Chat (8) · Morph (8) · Assistant (7) · Fade (7) · Slide (6) · Spring Physics (6) · Reveal (5) · Text (5)
 
 ## Input and response
 
 - [Shots 0052](../../shots/0052/DESIGN.md) · The interaction begins with a tap on the voice icon, transitioning the interface into a dark, immersive voice mode.
-- [Snippets 019](../../snippets/019/DESIGN.md) · It plays when the view appears, and a tap replays it.
-- [Snippets 126](../../snippets/126/DESIGN.md) · Tapping it gives a quick soft highlight that fades, and the label changes to Exporting in slightly dimmer white.
-- [Snippets 168](../../snippets/168/DESIGN.md) · It plays on its own; tap anywhere to start it again.
+- [Shots 0600](../../shots/0600/DESIGN.md) · The page indicator dots update in sync with the swipe gesture, providing clear spatial feedback during the selection process.
+- [Shots 0908](../../shots/0908/DESIGN.md) · Upon tapping the &#x27;Share&#x27; button, the button transitions into an active loading state.
+- [Shots 1752](../../shots/1752/DESIGN.md) · An engaging, gamified interaction where the user rubs or scribbles across a misty, frosted gradient area to reveal a hidden text prediction.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ The interaction begins with a tap on the voice icon, transitioning the interface
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#000000` `#FDFDFD` `#FDFBFE` `#FCFCFE` `#B5B6D8` `#1F2125`. Median sampled brightness is 182/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#000000` `#FDFDFD` `#FDFBFE` `#1F2125` `#010002` `#222222`. Median sampled brightness is 186/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -67,8 +67,3 @@ Frequently sampled colors across the clips include `#000000` `#FDFDFD` `#FDFBFE`
 - [Shots 0905 · ChatGPT Choose Santa Voice Animation](../../shots/0905/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/0905-chatgpt-choose-santa-voice-animation/video.mp4)
 - [Shots 0600 · ChatGPT Choose Voice Swipe Interaction](../../shots/0600/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/0600-chatgpt-choose-voice-swipe-interaction/video.mp4)
 - [Shots 0052 · ChatGPT Listening](../../shots/0052/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/0052-chatgpt-listening/video.mp4)
-- [Snippets 168 · Stat Discs Pop and Coin Flip](../../snippets/168/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/snippets/168-stat-discs-pop-coin-flip-animation/video.mp4)
-- [Snippets 126 · Share Button Export Fill Animation](../../snippets/126/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/snippets/126-share-button-export-fill-animation/video.mp4)
-- [Snippets 019 · Spin to Circle Animation](../../snippets/019/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/snippets/019-spin-to-circle-animation/video.mp4)
-- [Storyboards 066 · ChatGPT Your Year Chat Stats Flip Animation](../../storyboards/066/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/1753-chatgpt-your-year-chat-stats-flip-animation/video.mp4)
-- [Storyboards 043 · ChatGPT Listening](../../storyboards/043/DESIGN.md) · [Video](../../../library/by-app/ChatGPT/shots/0052-chatgpt-listening/video.mp4)

@@ -10,16 +10,16 @@ Swiggy is a delivery and dining platform in India for ordering restaurant meals,
 
 ## Interaction vocabulary
 
-45 distinct recordings · median clip length 6.83 s
+42 distinct recordings · median clip length 6.67 s
 
-Fade (32) · Card (25) · Button (23) · Slide (23) · Text (23) · Illustration (21) · Reveal (21) · Sequence (19) · Spring Physics (18) · Idle Animation (14)
+Fade (30) · Card (24) · Slide (22) · Button (21) · Illustration (21) · Text (21) · Reveal (19) · Sequence (18) · Spring Physics (16) · Idle Animation (14)
 
 ## Input and response
 
-- [Snippets 044](../../snippets/044/DESIGN.md) · An orange arc chases itself around a pale ring, stretching and shrinking as it spins, with Hold On written below.
-- [Snippets 062](../../snippets/062/DESIGN.md) · Tapping it starts a darker sweep with a rounded edge that fills the button from left to right over two seconds, while the label changes to offer a stop and the countdown ticks down a second.
-- [Snippets 124](../../snippets/124/DESIGN.md) · A finger drags across the card to scrape away the foil and reveal a coupon.
 - [Shots 0658](../../shots/0658/DESIGN.md) · When a user&#x27;s location is unavailable, the screen displays a trio of burger characters.
+- [Shots 0741](../../shots/0741/DESIGN.md) · When the user pulls down to refresh the feed, a custom Diwali Diya icon appears, spinning and scaling up in response to the drag gesture.
+- [Shots 0742](../../shots/0742/DESIGN.md) · The user progress through the timeline by tapping a central &#x27;bell&#x27; button at the bottom.
+- [Shots 0790](../../shots/0790/DESIGN.md) · Users drag the circular green handle containing double chevrons from left to right along the track.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ Upon submitting a query, the keyboard slides down and the user&#x27;s message tr
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#FDE4D7` `#FDEBE1` `#1E1E20` `#1A1A1C`. Median sampled brightness is 176/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#FDE4D7` `#FDEBE1` `#ECECF2` `#FCFCFE`. Median sampled brightness is 173/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -95,6 +95,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#FDE4D7`
 - [Shots 0703 · Swiggy Tip Delivery Partners Diwali Theme Animation](../../shots/0703/DESIGN.md) · [Video](../../../library/by-app/Swiggy/shots/0703-swiggy-tip-delivery-partners-diwali-theme-animation/video.mp4)
 - [Shots 0658 · Swiggy Location Unavailable Empty Animation](../../shots/0658/DESIGN.md) · [Video](../../../library/by-app/Swiggy/shots/0658-swiggy-location-unavailable-empty-animation/video.mp4)
 - [Shots 0214 · Swiggy Splash](../../shots/0214/DESIGN.md) · [Video](../../../library/by-app/Swiggy/shots/0214-swiggy-splash/video.mp4)
-- [Snippets 124 · Scratch Card Foil Reveal Interaction](../../snippets/124/DESIGN.md) · [Video](../../../library/by-app/Swiggy/snippets/124-scratch-card-foil-reveal-interaction/video.mp4)
-- [Snippets 062 · Auto Submit Button Progress Interaction](../../snippets/062/DESIGN.md) · [Video](../../../library/by-app/Swiggy/snippets/062-auto-submit-button-progress-interaction/video.mp4)
-- [Snippets 044 · Loader To Check Badge Animation](../../snippets/044/DESIGN.md) · [Video](../../../library/by-app/Swiggy/snippets/044-loader-to-check-badge-animation/video.mp4)

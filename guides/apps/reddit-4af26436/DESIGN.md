@@ -10,16 +10,16 @@ Reddit is a forum app where people join topic-based communities to read and disc
 
 ## Interaction vocabulary
 
-8 distinct recordings · median clip length 9.03 s
+7 distinct recordings · median clip length 9.27 s
 
-Illustration (6) · Drag (5) · Slide (5) · Swipe (5) · Scroll (4) · Card (3) · Fade (3) · Gallery (3) · Logo (3) · Mascot (3)
+Illustration (6) · Drag (4) · Slide (4) · Swipe (4) · Fade (3) · Gallery (3) · Logo (3) · Mascot (3) · Onboarding (3) · Scroll (3)
 
 ## Input and response
 
-- [Snippets 158](../../snippets/158/DESIGN.md) · A swipe drags the whole feed sideways with the finger while the next feed slides in.
 - [Shots 0669](../../shots/0669/DESIGN.md) · This onboarding flow introduces new swipe gestures using an overlay with animated device illustrations.
 - [Shots 0670](../../shots/0670/DESIGN.md) · The active feed slides out of view while the adjacent feed slides in, tracking the user&#x27;s finger directly.
 - [Shots 0740](../../shots/0740/DESIGN.md) · Tapping &#x27;Next&#x27; transitions to the next gesture explanation, and tapping &#x27;Got It&#x27; dismisses the modal.
+- [Shots 0902](../../shots/0902/DESIGN.md) · Within chapters, such as the &#x27;Top 3 Posts&#x27;, users can swipe horizontally to carousel through individual cards.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ When the user pulls down on the main feed, the Reddit mascot is revealed behind 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#000000` `#00DDAE` `#E6E6E6` `#A7A7A7` `#FDFBFE`. Median sampled brightness is 172/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#000000` `#00DDAE` `#FDFDFD` `#A7A7A7` `#FDFBFE` `#D5D5D6`. Median sampled brightness is 151/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -60,4 +60,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#000000` `#00DDAE`
 - [Shots 0731 · Reddit Username Confirm Confetti](../../shots/0731/DESIGN.md) · [Video](../../../library/by-app/Reddit/shots/0731-reddit-username-confirm-confetti/video.mp4)
 - [Shots 0670 · Reddit Swipe to Tab Switch](../../shots/0670/DESIGN.md) · [Video](../../../library/by-app/Reddit/shots/0670-reddit-swipe-to-tab-switch/video.mp4)
 - [Shots 0669 · Reddit Gestures Tooltip](../../shots/0669/DESIGN.md) · [Video](../../../library/by-app/Reddit/shots/0669-reddit-gestures-tooltip/video.mp4)
-- [Snippets 158 · Feed Title Parallax Page Swipe Interaction](../../snippets/158/DESIGN.md) · [Video](../../../library/by-app/Reddit/snippets/158-feed-title-parallax-page-swipe-interaction/video.mp4)

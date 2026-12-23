@@ -26,6 +26,3 @@
 - Shots · [Apple AirPods Pro Noise Control Slider](shots-46.md#entry-0342)
 - Shots · [Duolingo Play Notes Interaction](shots-44.md#entry-0288)
 - Shots · [Duolingo Math Slider](shots-44.md#entry-0277)
-- Snippets · [Amount Pair Focus Scale Swap](snippets-3.md#entry-116)
-- Snippets · [Error Toast Capsule Expand Animation](snippets-5.md#entry-054)
-- Snippets · [Comma Jump Number Input Interaction](snippets-6.md#entry-028)

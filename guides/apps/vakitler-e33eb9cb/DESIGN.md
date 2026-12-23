@@ -10,22 +10,15 @@ Vakitler is a lifestyle app for tracking prayer times and qibla directions. Its 
 
 ## Interaction vocabulary
 
-2 distinct recordings · median clip length 2.34 s
+1 distinct recordings · median clip length 3.03 s
 
-Color (2) · Fade (2) · Grow (2) · Reveal (2) · Show/Hide (2) · Stagger (2) · Stats (2) · Text (2) · Timer (2) · Weather (2)
+Color (1) · Fade (1) · Grow (1) · Reveal (1) · Show/Hide (1) · Stagger (1) · Stats (1) · Text (1) · Timer (1) · Weather (1)
 
 ## Input and response
 
-- [Snippets 015](../../snippets/015/DESIGN.md) · It plays when the view appears and repeats every three seconds, and a tap replays it.
 - [Shots 1166](../../shots/1166/DESIGN.md) · The list items transition with a subtle staggered sequence, creating a smooth and calm entrance that guides the user&#x27;s eye from the main countdown timer down to the detailed schedule.
 
 ## Patterns to study
-
-### [List Fade Up from Down Interaction](../../snippets/015/DESIGN.md)
-
-[<img src="../../../library/by-app/Vakitler/snippets/015-list-fade-up-from-down-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Vakitler/snippets/015-list-fade-up-from-down-interaction/video.mp4)
-
-Six lavender bands list prayer times from Fajr at 05:23 to Isha at 19:36, each a shade darker than the one above. They enter from the bottom up: Isha first, then each band above it a moment later, growing slightly as it fades in. Once the list is full, a thin outline widens around Isha. It plays when the view appears and repeats every three seconds, and a tap replays it.
 
 ### [Vakitler List Fade In Interaction](../../shots/1166/DESIGN.md)
 
@@ -35,7 +28,7 @@ Upon loading, a list of prayer times slides up from the bottom of the screen whi
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#E5E4FF` `#C2CEFF` `#A6B2FE` `#B4BEFE` `#E0E4FD` `#E4E3FE`. Median sampled brightness is 210/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#E0E4FD` `#E2E2FD` `#DFE2FC` `#BBC5FB` `#D4DAFC`. Median sampled brightness is 216/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -46,4 +39,3 @@ Frequently sampled colors across the clips include `#E5E4FF` `#C2CEFF` `#A6B2FE`
 ## All examples
 
 - [Shots 1166 · Vakitler List Fade In Interaction](../../shots/1166/DESIGN.md) · [Video](../../../library/by-app/Vakitler/shots/1166-vakitler-list-fade-in-interaction/video.mp4)
-- [Snippets 015 · List Fade Up from Down Interaction](../../snippets/015/DESIGN.md) · [Video](../../../library/by-app/Vakitler/snippets/015-list-fade-up-from-down-interaction/video.mp4)

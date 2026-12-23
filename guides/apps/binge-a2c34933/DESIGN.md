@@ -46,4 +46,3 @@ Frequently sampled colors across the clips include `#2F2F2F` `#FDFDFD` `#151313`
 
 - [Shots 1966 · Binge Movie Cover Gyro Glare Interaction](../../shots/1966/DESIGN.md) · [Video](../../../library/by-app/Binge/shots/1966-binge-movie-cover-gyro-glare-interaction/video.mp4)
 - [Shots 1720 · Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction](../../shots/1720/DESIGN.md) · [Video](../../../library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/video.mp4)
-- [Storyboards 067 · Binge Buddy Swipe Movie to Watched Waitlist Bucket Interaction](../../storyboards/067/DESIGN.md) · [Video](../../../library/by-app/Binge/shots/1720-binge-buddy-swipe-movie-to-watched-waitlist-bucket-interaction/video.mp4)

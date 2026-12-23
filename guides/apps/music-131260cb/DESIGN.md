@@ -10,16 +10,16 @@ Apple Music gives users millions of songs, personalized playlists, and beat-by-b
 
 ## Interaction vocabulary
 
-22 distinct recordings · median clip length 8.52 s
+19 distinct recordings · median clip length 10.22 s
 
-Apple (22) · Text (14) · Spring Physics (12) · Recap (11) · Fade (10) · Grow (10) · Shrink (10) · Button (9) · Player (9) · Sequence (9)
+Apple (19) · Text (12) · Spring Physics (11) · Fade (10) · Recap (10) · Grow (9) · Sequence (9) · Shrink (9) · Slide (8) · Story (8)
 
 ## Input and response
 
-- [Snippets 113](../../snippets/113/DESIGN.md) · Pressing the handle at the end of a row makes the controls slide down and fade out while the list opens up to show more songs.
-- [Snippets 141](../../snippets/141/DESIGN.md) · Tapping the button opens a dark panel with a close icon and the text Select a year to see your listening.
-- [Snippets 160](../../snippets/160/DESIGN.md) · Tapping the star makes it dip for a moment, fill in white and swell to about half again its size.
 - [Shots 0044](../../shots/0044/DESIGN.md) · Tapping the lyrics button smoothly transitions the player interface.
+- [Shots 0098](../../shots/0098/DESIGN.md) · When the user taps the play/pause button, the interface responds with highly tactile feedback.
+- [Shots 0219](../../shots/0219/DESIGN.md) · When the user taps the microphone icon in Apple Music Sing, the button smoothly morphs and expands upwards into a vertical pill-shaped slider.
+- [Shots 0367](../../shots/0367/DESIGN.md) · When the user taps the star icon to favorite a song, the icon scales down slightly before springing upward into a filled state.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ This onboarding bottom sheet guides users on how to share music by displaying a 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#040304` `#5E1E3A` `#262C38` `#775C43` `#403126`. Median sampled brightness is 80/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#040304` `#775C43` `#403126` `#31101D` `#260C16`. Median sampled brightness is 82/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -72,7 +72,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#040304` `#5E1E3A`
 - [Shots 0098 · Apple Music Play Pause Interaction](../../shots/0098/DESIGN.md) · [Video](../../../library/by-app/Music/shots/0098-apple-music-play-pause-interaction/video.mp4)
 - [Shots 0044 · Apple Music Lyrics Interaction](../../shots/0044/DESIGN.md) · [Video](../../../library/by-app/Music/shots/0044-apple-music-lyrics-interaction/video.mp4)
 - [Shots 0040 · Apple Music Share Onboarding](../../shots/0040/DESIGN.md) · [Video](../../../library/by-app/Music/shots/0040-apple-music-share-onboarding/video.mp4)
-- [Snippets 160 · Favourite Star Swell to Badge](../../snippets/160/DESIGN.md) · [Video](../../../library/by-app/Music/snippets/160-favourite-star-swell-to-badge-interaction/video.mp4)
-- [Snippets 141 · Year Picker Gradient Panel Drop Interaction](../../snippets/141/DESIGN.md) · [Video](../../../library/by-app/Music/snippets/141-year-picker-gradient-panel-drop-interaction/video.mp4)
-- [Snippets 113 · Queue Reorder Controls Collapse](../../snippets/113/DESIGN.md) · [Video](../../../library/by-app/Music/snippets/113-queue-reorder-controls-collapse-interaction/video.mp4)
-- [Storyboards 046 · Apple Music Share Onboarding](../../storyboards/046/DESIGN.md) · [Video](../../../library/by-app/Music/shots/0040-apple-music-share-onboarding/video.mp4)

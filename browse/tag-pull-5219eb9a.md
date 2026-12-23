@@ -45,7 +45,3 @@
 - Shots · [Five Cents Pull to Add Interaction](shots.md#entry-0027)
 - Shots · [Amie Custom Time Circular Slider](shots-38.md#entry-0025)
 - Shots · [Globetrotter Onboarding](shots-38.md#entry-0024)
-- Snippets · [Flashcard Swipe Gesture Tip Animation](snippets-3.md#entry-099)
-- Snippets · [Line Graph Morph Interaction](snippets-7.md#entry-008)
-- Storyboards · [Eimi Card Pull Down to Star Favourite Interaction](storyboards-3.md#entry-057)
-- Storyboards · [Pico Cam Pull Down Notch Camera Interaction](storyboards-3.md#entry-052)

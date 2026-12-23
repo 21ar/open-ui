@@ -125,6 +125,3 @@
 - Shots · [Ather Tutorial](shots-38.md#entry-0029)
 - Shots · [Stoic Feeling Story Interaction](shots-76.md#entry-0026)
 - Shots · [Bevel Onboarding](shots-38.md#entry-0016)
-- Snippets · [Card Fire Burn Particle Effect Interaction](snippets-7.md#entry-021)
-- Storyboards · [Gentler Streak Activity Recap Distance](storyboards-2.md#entry-044)
-- Storyboards · [Wise Splash Value Prop](storyboards-2.md#entry-039)

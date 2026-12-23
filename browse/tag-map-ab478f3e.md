@@ -56,5 +56,3 @@
 - Shots · [Skratch Onboarding Slides](shots-75.md#entry-0076)
 - Shots · [Namma Yatri Splash](shots-19.md#entry-0043)
 - Shots · [Ather Tutorial](shots-38.md#entry-0029)
-- Snippets · [Seat Map Section Price Pin](snippets-3.md#entry-114)
-- Storyboards · [FocusFlight Boarding Pass Check in Scroll Interaction](storyboards-3.md#entry-060)

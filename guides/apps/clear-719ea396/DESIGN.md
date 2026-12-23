@@ -58,4 +58,3 @@ Frequently sampled colors across the clips include `#010002` `#050306` `#CB1E1D`
 - [Shots 0383 · Clear Pull Down to Add Interaction](../../shots/0383/DESIGN.md) · [Video](../../../library/by-app/Clear/shots/0383-clear-pull-down-to-add-interaction/video.mp4)
 - [Shots 0382 · Clear Back Screen Morph](../../shots/0382/DESIGN.md) · [Video](../../../library/by-app/Clear/shots/0382-clear-back-screen-morph/video.mp4)
 - [Shots 0381 · Clear Swipe Right to Check Interaction](../../shots/0381/DESIGN.md) · [Video](../../../library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/video.mp4)
-- [Storyboards 011 · Clear Swipe Right to Check Interaction](../../storyboards/011/DESIGN.md) · [Video](../../../library/by-app/Clear/shots/0381-clear-swipe-right-to-check-interaction/video.mp4)

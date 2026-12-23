@@ -10,16 +10,16 @@ Habitastic is a habit tracker shaped like a pocket book for people who want to b
 
 ## Interaction vocabulary
 
-6 distinct recordings · median clip length 9.65 s
+4 distinct recordings · median clip length 12.08 s
 
-Slide (6) · Picker (4) · Badge (3) · Bottom Sheet (3) · Button (3) · Fade (3) · Flip (3) · Scroll (3) · Text (3) · Ticker (3)
+Slide (4) · Badge (2) · Bottom Sheet (2) · Button (2) · Fade (2) · Flip (2) · Onboarding (2) · Picker (2) · Scroll (2) · Swipe (2)
 
 ## Input and response
 
-- [Snippets 092](../../snippets/092/DESIGN.md) · Dragging slides the whole ruler with your finger, and letting go lets it glide on and slow to a stop.
-- [Snippets 159](../../snippets/159/DESIGN.md) · Tapping plus sends the 6 up and out while a 7 rises in, both blurring as they cross.
 - [Shots 1666](../../shots/1666/DESIGN.md) · Triggered by a horizontal swipe or drag, the page lifts from the bottom-right corner, bending and casting a soft, dynamic drop shadow onto the page beneath it.
 - [Shots 1667](../../shots/1667/DESIGN.md) · Once loaded, the four horizontal rows of tags automatically scroll in alternating directions (left-to-right and right-to-left) at a constant, gentle speed.
+- [Shots 1743](../../shots/1743/DESIGN.md) · When the user changes the hour count using either the plus/minus buttons or the numeric keypad, the counter number animates with a vertical slide-and-fade transition.
+- [Shots 1827](../../shots/1827/DESIGN.md) · As the user drags or scrubs horizontally, the ruler slides smoothly with realistic momentum and deceleration.
 
 ## Patterns to study
 
@@ -35,15 +35,15 @@ Upon opening the Add Habits screen, a grid of habit tags fades and slides up int
 
 This onboarding flow uses a highly realistic 3D page-curl transition to mimic reading a physical book. Triggered by a horizontal swipe or drag, the page lifts from the bottom-right corner, bending and casting a soft, dynamic drop shadow onto the page beneath it. As the page flips, its backside is rendered with a mirrored, semi-translucent version of the front content. The movement responds fluidly to user input, allowing the page to be peeled back slowly or flipped quickly with natural physics and springy settling.
 
-### [Milestone Ruler Timeline Drag Interaction](../../snippets/092/DESIGN.md)
+### [Habitastic Daily Check in Timeline Scroll Interaction](../../shots/1827/DESIGN.md)
 
-[<img src="../../../library/by-app/Habitastic/snippets/092-milestone-ruler-timeline-drag-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Habitastic/snippets/092-milestone-ruler-timeline-drag-interaction/video.mp4)
+[<img src="../../../library/by-app/Habitastic/shots/1827-habitastic-daily-check-in-timeline-scroll-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Habitastic/shots/1827-habitastic-daily-check-in-timeline-scroll-interaction/video.mp4)
 
-A long ruler of thin rounded ticks runs across a white page, one tick for every day of the year. Milestone days stand taller with a small four point star above and the day number below, and the first day sits in the middle in green. Dragging slides the whole ruler with your finger, and letting go lets it glide on and slow to a stop. Pulling back past the first day gives a short, soft bounce. Drag the ruler left or right to move through the days.
+The interaction features a horizontal ruler-style timeline picker used to navigate daily check-ins. As the user drags or scrubs horizontally, the ruler slides smoothly with realistic momentum and deceleration. A green highlight bar represents active check-in periods, which moves dynamically off-screen as the timeline is scrolled to higher numbers (such as 50, 75, and 300). The tick marks and numeric labels scale and slide fluidly, providing a tactile, high-precision feel for navigating historical data.
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#EFEFEF` `#F3F3F3` `#F5F5F5` `#F7F7F7` `#F4F4F4`. Median sampled brightness is 240/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFDFD` `#EFEFEF` `#F7F7F7` `#FBFBFB` `#F3F3F3` `#F1F1F2`. Median sampled brightness is 240/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -57,5 +57,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#EFEFEF` `#F3F3F3`
 - [Shots 1743 · Habitastic Sleep Hours Counter Text Flip Interaction](../../shots/1743/DESIGN.md) · [Video](../../../library/by-app/Habitastic/shots/1743-habitastic-sleep-hours-counter-text-flip-interaction/video.mp4)
 - [Shots 1667 · Habitastic Auto Carousel Swipe Interaction](../../shots/1667/DESIGN.md) · [Video](../../../library/by-app/Habitastic/shots/1667-habitastic-auto-carousel-swipe-interaction/video.mp4)
 - [Shots 1666 · Habitastic Realistic Page Turn Onboarding Interaction](../../shots/1666/DESIGN.md) · [Video](../../../library/by-app/Habitastic/shots/1666-habitastic-realistic-page-turn-onboarding-interaction/video.mp4)
-- [Snippets 159 · Hours Stepper Blur Roll Goal Ring Interaction](../../snippets/159/DESIGN.md) · [Video](../../../library/by-app/Habitastic/snippets/159-hours-stepper-blur-roll-goal-ring-interaction/video.mp4)
-- [Snippets 092 · Milestone Ruler Timeline Drag Interaction](../../snippets/092/DESIGN.md) · [Video](../../../library/by-app/Habitastic/snippets/092-milestone-ruler-timeline-drag-interaction/video.mp4)

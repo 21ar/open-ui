@@ -40,7 +40,7 @@ This interaction features a continuous, looping animation of four minimalist ins
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#1A181C` `#171418` `#0B090C` `#100F12` `#161618` `#31272A`. Median sampled brightness is 40/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#1A181C` `#0B090C` `#100F12` `#171418` `#31272A` `#161618`. Median sampled brightness is 40/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -53,4 +53,3 @@ Frequently sampled colors across the clips include `#1A181C` `#171418` `#0B090C`
 - [Shots 0767 · BlueNote Pro Icon Galaxy Animation in Sheet](../../shots/0767/DESIGN.md) · [Video](../../../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/video.mp4)
 - [Shots 0762 · BlueNote Review Sheet Stars Animation](../../shots/0762/DESIGN.md) · [Video](../../../library/by-app/BlueNote/shots/0762-bluenote-review-sheet-stars-animation/video.mp4)
 - [Shots 0066 · BlueNote Small Sliders](../../shots/0066/DESIGN.md) · [Video](../../../library/by-app/BlueNote/shots/0066-bluenote-small-sliders/video.mp4)
-- [Storyboards 021 · BlueNote Pro Icon Galaxy Animation in Sheet](../../storyboards/021/DESIGN.md) · [Video](../../../library/by-app/BlueNote/shots/0767-bluenote-pro-icon-galaxy-animation-in-sheet/video.mp4)

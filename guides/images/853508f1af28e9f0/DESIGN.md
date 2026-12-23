@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 1263 · Clocks Splash Get Started](../../shots/1263/DESIGN.md)
-- Poster · [Storyboards 050 · Clocks Splash Get Started](../../storyboards/050/DESIGN.md)
 
 On launch, the centered app icon scales down and slides upward. This reveals the onboarding UI, including header text, a primary button, and a 3D-angled card carousel that automatically scrolls to showcase clock designs.
 

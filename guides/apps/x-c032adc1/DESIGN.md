@@ -10,16 +10,16 @@ X is a social media app for following breaking news and sharing posts with a glo
 
 ## Interaction vocabulary
 
-15 distinct recordings · median clip length 7.15 s
+14 distinct recordings · median clip length 7.20 s
 
-Fade (11) · Button (7) · Icon (7) · Morph (7) · Slide (7) · Tap (7) · Swipe (6) · Tabs (6) · Text (6) · Card (5)
+Fade (10) · Button (7) · Tap (7) · Icon (6) · Morph (6) · Slide (6) · Card (5) · Grow (5) · Spring Physics (5) · Swipe (5)
 
 ## Input and response
 
-- [Snippets 035](../../snippets/035/DESIGN.md) · Replies, Reposts, Videos and Articles each open in turn, and a slow swipe holds both labels half open.
 - [Shots 0798](../../shots/0798/DESIGN.md) · As the swipe continues, the background of the active action expands into a vibrant circular shape, and the icon scales up dynamically to indicate selection threshold.
 - [Shots 1936](../../shots/1936/DESIGN.md) · Tapping the configuration icon opens a popover menu, allowing users to switch intervals or morph the representation from a smooth continuous line chart to a detailed candlestick chart.
 - [Shots 1981](../../shots/1981/DESIGN.md) · Tapping the like button triggers a custom SpaceX themed easter egg animation.
+- [Shots 1989](../../shots/1989/DESIGN.md) · The interaction begins with a scrollable pricing tier picker inside a bottom sheet.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ Upon presenting the new messaging experience intro screen, typography and UI ele
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#000000` `#FDFBFE` `#FDFDFD` `#FCFCFC` `#040404` `#121212`. Median sampled brightness is 61/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#000000` `#FDFBFE` `#FDFDFD` `#FCFCFC` `#070606` `#020202`. Median sampled brightness is 65/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -67,4 +67,3 @@ Frequently sampled colors across the clips include `#000000` `#FDFBFE` `#FDFDFD`
 - [Shots 1459 · X New Messaging Experience Text Fade Transition](../../shots/1459/DESIGN.md) · [Video](../../../library/by-app/X/shots/1459-x-new-messaging-experience-text-fade-transition/video.mp4)
 - [Shots 1016 · X 2025 Celebration Balloon Slide Animation](../../shots/1016/DESIGN.md) · [Video](../../../library/by-app/X/shots/1016-x-2025-celebration-balloon-slide-animation/video.mp4)
 - [Shots 0798 · X Swipe to Like and Bookmark Interaction](../../shots/0798/DESIGN.md) · [Video](../../../library/by-app/X/shots/0798-x-swipe-to-like-and-bookmark-interaction/video.mp4)
-- [Snippets 035 · Icon Tabs Label Morph Swipe Interaction](../../snippets/035/DESIGN.md) · [Video](../../../library/by-app/X/snippets/035-icon-tabs-label-morph-swipe-interaction/video.mp4)

@@ -10,16 +10,16 @@ Uber lets riders book transportation, order food, and plan travel needs. The app
 
 ## Interaction vocabulary
 
-11 distinct recordings · median clip length 4.70 s
+10 distinct recordings · median clip length 4.62 s
 
-Grow (9) · Illustration (7) · Morph (7) · Card (6) · Fade (6) · Icon (5) · Reveal (5) · Slide (5) · Color (4) · Shared Element (4)
+Grow (8) · Fade (6) · Illustration (6) · Morph (6) · Card (5) · Color (4) · Icon (4) · Reveal (4) · Slide (4) · Glow (3)
 
 ## Input and response
 
-- [Snippets 081](../../snippets/081/DESIGN.md) · Tapping the compact ride option expands its card with a thick outline.
 - [Shots 0008](../../shots/0008/DESIGN.md) · As the leaves disperse, they reveal a clean, structured dashboard displaying the user&#x27;s eco-friendly ride statistics and carbon savings.
 - [Shots 1179](../../shots/1179/DESIGN.md) · When a user taps a ride option in the Uber list, the selected card smoothly expands vertically while the previously selected card collapses.
 - [Shots 1455](../../shots/1455/DESIGN.md) · The container then transitions into a solid blue card featuring a prominent white shield badge with a blue checkmark, reinforcing successful ride verification before the user confirms via the primary CTA.
+- [Shots 1940](../../shots/1940/DESIGN.md) · When tapped, the card seamlessly morphs and expands to fill the screen, transitioning into a live map view.
 
 ## Patterns to study
 
@@ -29,11 +29,11 @@ Grow (9) · Illustration (7) · Morph (7) · Card (6) · Fade (6) · Icon (5) ·
 
 This interaction showcases a data-driven recap within a story format. It opens with a bold intro where the Uber One logo scales and rotates into the frame, accompanied by drawing orbital lines and floating particles. The sequence then transitions to a savings summary where a currency counter rapidly increments to its final value. The background uses a parallax-inspired space theme with floating icons and glowing orbits to maintain visual interest during the data reveal.
 
-### [Ride Option Card Expand Interaction](../../snippets/081/DESIGN.md)
+### [Uber Ride Picker Card Morph Interaction](../../shots/1179/DESIGN.md)
 
-[<img src="../../../library/by-app/Uber/snippets/081-ride-option-card-expand-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Uber/snippets/081-ride-option-card-expand-interaction/video.mp4)
+[<img src="../../../library/by-app/Uber/shots/1179-uber-ride-picker-card-morph-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Uber/shots/1179-uber-ride-picker-card-morph-interaction/video.mp4)
 
-The video opens with an auto ride option selected in an outlined card. Tapping the compact ride option expands its card with a thick outline. The vehicle illustration inside grows larger and moves toward the center. Next, tapping the request any option moves the expanded card layout to that choice. Finally, tapping the sedan option updates the expanded card at the bottom. Tap any ride to select it.
+When a user taps a ride option in the Uber list, the selected card smoothly expands vertically while the previously selected card collapses. Simultaneously, the 3D vehicle illustration inside the selected card scales up dramatically, slightly overshooting its container to create a sense of depth and playfulness. The primary CTA button at the bottom morphs its text to match the selected ride type, and the layout adjusts fluidly to accommodate the expanded card height.
 
 ### [Uber Green CO2](../../shots/0008/DESIGN.md)
 
@@ -43,7 +43,7 @@ The interaction begins with a dynamic intro animation where green leaves spiral 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFBFE` `#000000` `#FBF9FD` `#F4FAFC` `#FCFAFD` `#F2F2F2`. Median sampled brightness is 146/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFBFE` `#000000` `#FCFAFD` `#F2F2F2` `#FDFDFD` `#171717`. Median sampled brightness is 140/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -63,4 +63,3 @@ Frequently sampled colors across the clips include `#FDFBFE` `#000000` `#FBF9FD`
 - [Shots 1179 · Uber Ride Picker Card Morph Interaction](../../shots/1179/DESIGN.md) · [Video](../../../library/by-app/Uber/shots/1179-uber-ride-picker-card-morph-interaction/video.mp4)
 - [Shots 0063 · Uber Splash](../../shots/0063/DESIGN.md) · [Video](../../../library/by-app/Uber/shots/0063-uber-splash/video.mp4)
 - [Shots 0008 · Uber Green CO2](../../shots/0008/DESIGN.md) · [Video](../../../library/by-app/Uber/shots/0008-uber-green-co2/video.mp4)
-- [Snippets 081 · Ride Option Card Expand Interaction](../../snippets/081/DESIGN.md) · [Video](../../../library/by-app/Uber/snippets/081-ride-option-card-expand-interaction/video.mp4)

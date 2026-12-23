@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 0120 · Apple Fitness Metal Badge Showcase](../../shots/0120/DESIGN.md)
-- Poster · [Storyboards 016 · Apple Fitness Metal Badge Showcase](../../storyboards/016/DESIGN.md)
 
 When a user taps a 3D award badge in the grid, the badge seamlessly scales up and moves to the center of the screen. The grid background fades to solid black, and the surrounding awards fade out. As the badge settles into its prominent central position with a subtle springy rotation, detailed text about the achievement fades in from below, creating an immersive showcase experience.
 

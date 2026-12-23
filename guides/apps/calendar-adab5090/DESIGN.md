@@ -10,22 +10,15 @@ Calendar is a productivity app for planning schedules, coordinating events, and 
 
 ## Interaction vocabulary
 
-2 distinct recordings · median clip length 6.84 s
+1 distinct recordings · median clip length 5.23 s
 
-Apple (2) · Blur (2) · Button (2) · Calendar (2) · Fade (2) · Morph (2) · Navigation Bar (2) · Slide (2) · Spring Physics (2) · Tap (2)
+Apple (1) · Blur (1) · Button (1) · Calendar (1) · Fade (1) · Morph (1) · Navigation Bar (1) · Slide (1) · Spring Physics (1) · Tap (1)
 
 ## Input and response
 
-- [Snippets 087](../../snippets/087/DESIGN.md) · Tapping Today makes the pieces flow together, the capsule stretching across into one wide button with an unsubscribe label in soft red.
 - [Shots 1589](../../shots/1589/DESIGN.md) · Upon tapping a calendar event, the interface transitions seamlessly to the detail view.
 
 ## Patterns to study
-
-### [Toolbar Glass Buttons Morph Interaction](../../snippets/087/DESIGN.md)
-
-[<img src="../../../library/by-app/Calendar/snippets/087-toolbar-glass-buttons-morph-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Calendar/snippets/087-toolbar-glass-buttons-morph-interaction/video.mp4)
-
-A light glass toolbar floats on a white page, with a small Today capsule on the left and a pair of round icons on the right. Tapping Today makes the pieces flow together, the capsule stretching across into one wide button with an unsubscribe label in soft red. Tapping the wide button pulls it back in and the icon pair beads off to the right again. The glass bends as it changes shape and the labels fade through the move. Tap Today to merge the buttons, then tap the wide button to split them.
 
 ### [Apple Calendar Buttons Morph Interaction](../../shots/1589/DESIGN.md)
 
@@ -35,7 +28,7 @@ Upon tapping a calendar event, the interface transitions seamlessly to the detai
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#F8F8F8` `#FBFBFB` `#EDEDF3` `#FCFBFB` `#FAFAFA`. Median sampled brightness is 245/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFDFD` `#EDEDF3` `#F8F8F8` `#FCFBFB` `#F8F9F9` `#F0EFEF`. Median sampled brightness is 242/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -46,4 +39,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#F8F8F8` `#FBFBFB`
 ## All examples
 
 - [Shots 1589 · Apple Calendar Buttons Morph Interaction](../../shots/1589/DESIGN.md) · [Video](../../../library/by-app/Calendar/shots/1589-apple-calendar-buttons-morph-interaction/video.mp4)
-- [Snippets 087 · Toolbar Glass Buttons Morph Interaction](../../snippets/087/DESIGN.md) · [Video](../../../library/by-app/Calendar/snippets/087-toolbar-glass-buttons-morph-interaction/video.mp4)

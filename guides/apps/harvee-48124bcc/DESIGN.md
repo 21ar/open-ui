@@ -10,13 +10,12 @@ Harvee is a health app that tracks daily stress, heart rate patterns, sleep, and
 
 ## Interaction vocabulary
 
-3 distinct recordings · median clip length 4.32 s
+2 distinct recordings · median clip length 3.97 s
 
-Fade (3) · Slide (3) · Spring Physics (3) · Tap (3) · Calendar (2) · Counter (2) · Graph (2) · Morph (2) · Segmented Control (2) · Stats (2)
+Fade (2) · Slide (2) · Spring Physics (2) · Tap (2) · Badge (1) · Bottom Sheet (1) · Button (1) · Calendar (1) · Card (1) · Color (1)
 
 ## Input and response
 
-- [Snippets 072](../../snippets/072/DESIGN.md) · Tapping 4 Weeks sends the thumb across, swelling into a clear glass pill halfway before it settles.
 - [Shots 1668](../../shots/1668/DESIGN.md) · When the user taps the caffeine card, a bottom sheet slides up from the bottom of the screen with a subtle spring bounce, accompanied by a background dimming effect.
 
 ## Patterns to study
@@ -27,12 +26,6 @@ Fade (3) · Slide (3) · Spring Physics (3) · Tap (3) · Calendar (2) · Counte
 
 When the user taps the caffeine card, a bottom sheet slides up from the bottom of the screen with a subtle spring bounce, accompanied by a background dimming effect. After logging caffeine, the sheet slides back down, and the dashboard card dynamically updates its numerical value from 0 mg to 125 mg. Simultaneously, the status badge morphs from a green &#x27;Excellent&#x27; state to a blue &#x27;Ok&#x27; state, utilizing a smooth color transition.
 
-### [Range Tabs Dot Grid Rearrange Interaction](../../snippets/072/DESIGN.md)
-
-[<img src="../../../library/by-app/Harvee/snippets/072-range-tabs-dot-grid-rearrange-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Harvee/snippets/072-range-tabs-dot-grid-rearrange-interaction/video.mp4)
-
-A dark capsule picker sits above a grid of small glowing dots in lime, violet and orange, seven rows of twelve for the last week. Tapping 4 Weeks sends the thumb across, swelling into a clear glass pill halfway before it settles. At the same moment the dots glide into four wider rows of seven, the extra ones fade away, and the hour and day labels cross fade into weekdays and date ranges. Tapping 7 Days plays it all in reverse. Tap 4 Weeks or 7 Days to switch the range.
-
 ### [Harvee Tab Switch Graph Morph Interaction](../../shots/1681/DESIGN.md)
 
 [<img src="../../../library/by-app/Harvee/shots/1681-harvee-tab-switch-graph-morph-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Harvee/shots/1681-harvee-tab-switch-graph-morph-interaction/video.mp4)
@@ -41,7 +34,7 @@ When switching between the &#x27;7 Days&#x27; and &#x27;4 Weeks&#x27; tabs, the 
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#060609` `#030203` `#110F0F` `#252328` `#06060A` `#171719`. Median sampled brightness is 28/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#030203` `#110F0F` `#171719` `#010101` `#000000` `#121212`. Median sampled brightness is 28/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -53,4 +46,3 @@ Frequently sampled colors across the clips include `#060609` `#030203` `#110F0F`
 
 - [Shots 1681 · Harvee Tab Switch Graph Morph Interaction](../../shots/1681/DESIGN.md) · [Video](../../../library/by-app/Harvee/shots/1681-harvee-tab-switch-graph-morph-interaction/video.mp4)
 - [Shots 1668 · Harvee Add Caffeine Sheet Interaction](../../shots/1668/DESIGN.md) · [Video](../../../library/by-app/Harvee/shots/1668-harvee-add-caffeine-sheet-interaction/video.mp4)
-- [Snippets 072 · Range Tabs Dot Grid Rearrange Interaction](../../snippets/072/DESIGN.md) · [Video](../../../library/by-app/Harvee/snippets/072-range-tabs-dot-grid-rearrange-interaction/video.mp4)

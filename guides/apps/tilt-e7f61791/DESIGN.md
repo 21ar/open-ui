@@ -16,10 +16,10 @@ Button (7) · 3D (5) · Onboarding (5) · Illustration (4) · Spring Physics (4)
 
 ## Input and response
 
-- [Shots 0244](../../shots/0244/DESIGN.md) · After a brief pause to celebrate the success, the cube scales down and fades away, transitioning the user to the next screen.
 - [Shots 0240](../../shots/0240/DESIGN.md) · As the user types, a helper text fades in, followed by a blue &#x27;Continue&#x27; button that slides up.
 - [Shots 0241](../../shots/0241/DESIGN.md) · When the user taps &#x27;Allow&#x27; on the iOS system Contacts permission popup, the dialog dismisses and the corresponding toggle switch smoothly slides and transitions to an active purple state.
 - [Shots 0242](../../shots/0242/DESIGN.md) · When a user taps an app icon option from the customization menu, a bottom sheet modal slides up presenting a large, claymorphic 3D preview of the icon.
+- [Shots 0243](../../shots/0243/DESIGN.md) · This combination of soft, rhythmic idle animations guides the user&#x27;s eye to the main call-to-action without being overly distracting.
 
 ## Patterns to study
 
@@ -62,4 +62,3 @@ Frequently sampled colors across the clips include `#EEE8E7` `#010002` `#EEE8E5`
 - [Shots 0240 · Tilt Number Input](../../shots/0240/DESIGN.md) · [Video](../../../library/by-app/Tilt/shots/0240-tilt-number-input/video.mp4)
 - [Shots 0238 · Tilt Splash](../../shots/0238/DESIGN.md) · [Video](../../../library/by-app/Tilt/shots/0238-tilt-splash/video.mp4)
 - [Motion 009 · Tilt by Ragged Edge](../../motion/009/DESIGN.md) · [Video](../../../library/by-app/Tilt/motion/009-tilt-by-ragged-edge/video.mp4)
-- [Storyboards 009 · Tilt OTP Verified](../../storyboards/009/DESIGN.md) · [Video](../../../library/by-app/Tilt/shots/0244-tilt-otp-verified/video.mp4)

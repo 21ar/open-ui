@@ -79,8 +79,3 @@
 - Shots · [Shazam Listening to Music Interaction](shots-90.md#entry-0069)
 - Shots · [Arc Search Fidget Spinner](shots-38.md#entry-0064)
 - Shots · [Mileways Passbook](shots-88.md#entry-0049)
-- Snippets · [Listening Capsule Waveform Bars Interaction](snippets.md#entry-146)
-- Snippets · [Voice Composer Orbiting Stroke Interaction](snippets-4.md#entry-083)
-- Snippets · [Hold to Commit Fill Glow Interaction](snippets-6.md#entry-033)
-- Storyboards · [FocusFlight Boarding Pass Check in Scroll Interaction](storyboards-3.md#entry-060)
-- Storyboards · [Airbnb Rare Find Pop Animation](storyboards-2.md#entry-027)

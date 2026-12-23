@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 0305 · Fold Accounts Discovered Check Animation](../../shots/0305/DESIGN.md)
-- Poster · [Storyboards 003 · Fold Accounts Discovered Check Animation](../../storyboards/003/DESIGN.md)
 
 During a bank account discovery process, an abstract illustration made of vertical bars representing accounts explodes outwards into tiny colored particles. As these particles drift and fade away, a clean green success circle draws itself in the center of the screen, signaling the completion of the discovery phase.
 

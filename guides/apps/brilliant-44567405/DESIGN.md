@@ -10,16 +10,16 @@ Brilliant is a personalized math and coding learning app for students. Its inter
 
 ## Interaction vocabulary
 
-15 distinct recordings · median clip length 8.58 s
+13 distinct recordings · median clip length 8.58 s
 
-Illustration (14) · Spring Physics (13) · Mascot (12) · Button (11) · Gamification (11) · Bounce (10) · Grow (9) · 3D (8) · Fade (8) · Color (7)
+Illustration (12) · Mascot (11) · Spring Physics (11) · Gamification (10) · Bounce (9) · Button (9) · Grow (8) · 3D (7) · Fade (7) · Sequence (7)
 
 ## Input and response
 
-- [Snippets 085](../../snippets/085/DESIGN.md) · Swipe left or right to change the level.
-- [Snippets 169](../../snippets/169/DESIGN.md) · Tapping a card drops the character onto a soft four part mark with a light bounce, and the card fills with a pale aqua glow.
 - [Shots 0224](../../shots/0224/DESIGN.md) · Users advance through setup steps where tapping cards triggers a springy scale and border highlight.
 - [Shots 0983](../../shots/0983/DESIGN.md) · Upon tapping the continue button on the lesson completion screen, the interface transitions to a streak celebration.
+- [Shots 0984](../../shots/0984/DESIGN.md) · A speech bubble tooltip scales up with a springy bounce saying &#x27;Hi, I&#x27;m Koji.&#x27; Tapping the continue button triggers a transition where the tooltip disappears, Koji spins and morphs, and a new tooltip scales up with a personalized message while Koji&#x27;s face expression updates.
+- [Shots 0990](../../shots/0990/DESIGN.md) · This subtle movement draws attention to the positive user review below it without distracting from the readability of the text.
 
 ## Patterns to study
 
@@ -43,7 +43,7 @@ Upon lesson completion, a structured sequence reveals individual XP rewards. Eac
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#FCFCFE` `#EEEEEE` `#FAF7F3` `#415346`. Median sampled brightness is 229/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#FCFCFE` `#FAF7F3` `#415346` `#FBF9FD`. Median sampled brightness is 229/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -66,6 +66,3 @@ Frequently sampled colors across the clips include `#FDFDFD` `#FDFBFE` `#FCFCFE`
 - [Shots 0984 · Brilliant Koji Intro Animation](../../shots/0984/DESIGN.md) · [Video](../../../library/by-app/Brilliant/shots/0984-brilliant-koji-intro-animation/video.mp4)
 - [Shots 0983 · Brilliant Lesson Complete Animation](../../shots/0983/DESIGN.md) · [Video](../../../library/by-app/Brilliant/shots/0983-brilliant-lesson-complete-animation/video.mp4)
 - [Shots 0224 · Brilliant Onboarding](../../shots/0224/DESIGN.md) · [Video](../../../library/by-app/Brilliant/shots/0224-brilliant-onboarding/video.mp4)
-- [Snippets 169 · Voice Cards Character Drop](../../snippets/169/DESIGN.md) · [Video](../../../library/by-app/Brilliant/snippets/169-voice-cards-character-drop-speak-interaction/video.mp4)
-- [Snippets 085 · Level Artwork Swipe Carousel Interaction](../../snippets/085/DESIGN.md) · [Video](../../../library/by-app/Brilliant/snippets/085-level-artwork-swipe-carousel-interaction/video.mp4)
-- [Storyboards 040 · Brilliant Streak Charge Animation](../../storyboards/040/DESIGN.md) · [Video](../../../library/by-app/Brilliant/shots/0988-brilliant-streak-charge-animation/video.mp4)

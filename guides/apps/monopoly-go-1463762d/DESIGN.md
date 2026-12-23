@@ -16,10 +16,10 @@ Gamification (22) · Reward (17) · Button (16) · Grow (16) · Tap (16) · Reve
 
 ## Input and response
 
-- [Shots 0147](../../shots/0147/DESIGN.md) · Tapping the pulsing &#x27;SPIN&#x27; button triggers a rapid rotation of the wheel, which gradually slows down and lands on a prize.
 - [Shots 0126](../../shots/0126/DESIGN.md) · Tapping the button triggers a dense, colorful confetti explosion that sprays upward and rains down across the interface.
 - [Shots 0127](../../shots/0127/DESIGN.md) · Upon tapping a free reward pack, the background dims as a massive burst of colorful, stylized Monopoly cash bills explodes from the center of the screen.
 - [Shots 0128](../../shots/0128/DESIGN.md) · Upon tapping the rewards button, the leaderboard modal scales down as a massive burst of custom-themed confetti explodes from the center of the screen.
+- [Shots 0129](../../shots/0129/DESIGN.md) · Upon tapping a free sticker pack, the background dims as a playful confetti explosion launches the pack to the center of the screen.
 
 ## Patterns to study
 
@@ -75,4 +75,3 @@ Frequently sampled colors across the clips include `#4B3E38` `#121113` `#1C1A1A`
 - [Shots 0128 · Monopoly Go Event Rewards](../../shots/0128/DESIGN.md) · [Video](../../../library/by-app/Monopoly%20Go/shots/0128-monopoly-go-event-rewards/video.mp4)
 - [Shots 0127 · Monopoly Go Free Cash](../../shots/0127/DESIGN.md) · [Video](../../../library/by-app/Monopoly%20Go/shots/0127-monopoly-go-free-cash/video.mp4)
 - [Shots 0126 · Monopoly Go Daily Treats](../../shots/0126/DESIGN.md) · [Video](../../../library/by-app/Monopoly%20Go/shots/0126-monopoly-go-daily-treats/video.mp4)
-- [Storyboards 025 · Monopoly Go Color Wheel Spin](../../storyboards/025/DESIGN.md) · [Video](../../../library/by-app/Monopoly%20Go/shots/0147-monopoly-go-color-wheel-spin/video.mp4)

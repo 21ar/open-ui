@@ -53,8 +53,3 @@
 - Shots · [Apple Health Watch Section Scroll](shots-48.md#entry-0426)
 - Shots · [Shazam Dynamic Island Listening](shots-33.md#entry-0232)
 - Shots · [How We Feel Onboarding](shots-2.md#entry-0153)
-- Snippets · [Hourly Graph Vertical Scrub Interaction](snippets.md#entry-150)
-- Snippets · [Listening Capsule Waveform Bars Interaction](snippets.md#entry-146)
-- Snippets · [Widget Size Carousel Swipe Interaction](snippets-3.md#entry-109)
-- Snippets · [Setup Card Ring Check Collapse Interaction](snippets-4.md#entry-080)
-- Storyboards · [Countly Intro Widget Card Stack Swipe Interaction](storyboards-2.md#entry-029)

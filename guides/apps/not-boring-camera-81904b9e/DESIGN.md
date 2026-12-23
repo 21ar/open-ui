@@ -10,16 +10,16 @@ Not Boring Camera is a photo capture app focused on natural grain and profession
 
 ## Interaction vocabulary
 
-6 distinct recordings · median clip length 8.65 s
+5 distinct recordings · median clip length 8.98 s
 
-3D (5) · Button (5) · Picker (5) · Skeuomorphic (5) · Spring Physics (5) · Tap (5) · Color (4) · Sound (4) · Spin (4) · Theme (4)
+3D (4) · Button (4) · Color (4) · Picker (4) · Skeuomorphic (4) · Spring Physics (4) · Tap (4) · Sound (3) · Spin (3) · Theme (3)
 
 ## Input and response
 
-- [Snippets 123](../../snippets/123/DESIGN.md) · A swipe across the drum rolls it, and the ribs slide around the curve as if it were a real cylinder.
 - [Shots 1281](../../shots/1281/DESIGN.md) · Tapping a colorway card triggers a responsive, springy scale-down and scale-up press state, providing instant tactile feedback to the user&#x27;s selection.
 - [Shots 1282](../../shots/1282/DESIGN.md) · This continuous idle animation keeps the screen dynamic and premium while the user decides to tap the prominent &#x27;Build&#x27; button.
 - [Shots 1287](../../shots/1287/DESIGN.md) · Tapping the main shutter button reveals a large, rotating 3D dial for manual exposure adjustments, utilizing realistic depth, shadows, and spring physics.
+- [Shots 1328](../../shots/1328/DESIGN.md) · The interaction starts with a tap on the customize option, triggering a complex shared-element transition where the functional camera UI components, including the lens, shutter button, and dials, collapse and morph into a stylized 3D camera illustration in the center of the screen.
 
 ## Patterns to study
 
@@ -29,11 +29,11 @@ Not Boring Camera is a photo capture app focused on natural grain and profession
 
 The interaction starts with a tap on the customize option, triggering a complex shared-element transition where the functional camera UI components, including the lens, shutter button, and dials, collapse and morph into a stylized 3D camera illustration in the center of the screen. A bottom sheet simultaneously slides up, presenting a color picker and segmented tabs for different camera parts. Selecting a color instantly updates the 3D model. When &#x27;Done&#x27; is tapped, the 3D illustration expands, rotates, and scales back into the full-screen camera interface with a pronounced bouncy spring effect, maintaining visual continuity throughout the process.
 
-### [Ribbed Style Drum Swipe Interaction](../../snippets/123/DESIGN.md)
+### [Not Boring Camera Dial Swipe Interaction](../../shots/1287/DESIGN.md)
 
-[<img src="../../../library/by-app/Not%20Boring%20Camera/snippets/123-ribbed-style-drum-swipe-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Not%20Boring%20Camera/snippets/123-ribbed-style-drum-swipe-interaction/video.mp4)
+[<img src="../../../library/by-app/Not%20Boring%20Camera/shots/1287-not-boring-camera-dial-swipe-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Not%20Boring%20Camera/shots/1287-not-boring-camera-dial-swipe-interaction/video.mp4)
 
-A violet drum with raised ribs sits under a dark viewfinder strip with faint grid lines. A swipe across the drum rolls it, and the ribs slide around the curve as if it were a real cylinder. While it turns, the grid fades out and a row of white ticks and a large style name like Nights, Mono or Chrome appear above. Letting go snaps the drum onto the nearest style with a small spring, and the name fades back into the grid. Swipe left or right across the violet drum to roll through the styles.
+This camera app interface relies on physical-feeling controls. Swiping the top purple dial scrubs through shutter speeds and styles with a snappy ticker effect and clicking sounds. Tapping the main shutter button reveals a large, rotating 3D dial for manual exposure adjustments, utilizing realistic depth, shadows, and spring physics.
 
 ### [Not Boring Camera Get Started Background Animation](../../shots/1282/DESIGN.md)
 
@@ -43,7 +43,7 @@ An elegant onboarding splash screen featuring a dark grid background with a shad
 
 ## Visual evidence
 
-Frequently sampled colors across the clips include `#010002` `#030104` `#1C1A1F` `#040206` `#000001` `#380C81`. Median sampled brightness is 34/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
+Frequently sampled colors across the clips include `#010002` `#030104` `#040206` `#0D0A0D` `#211824` `#2B251E`. Median sampled brightness is 34/255. Treat these as references for visual comparison. Product imagery, shadows and device chrome can affect them.
 
 ## Implementation checks
 
@@ -58,4 +58,3 @@ Frequently sampled colors across the clips include `#010002` `#030104` `#1C1A1F`
 - [Shots 1287 · Not Boring Camera Dial Swipe Interaction](../../shots/1287/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Camera/shots/1287-not-boring-camera-dial-swipe-interaction/video.mp4)
 - [Shots 1282 · Not Boring Camera Get Started Background Animation](../../shots/1282/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Camera/shots/1282-not-boring-camera-get-started-background-animation/video.mp4)
 - [Shots 1281 · Not Boring Camera Colorway Picker Interaction](../../shots/1281/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Camera/shots/1281-not-boring-camera-colorway-picker-interaction/video.mp4)
-- [Snippets 123 · Ribbed Style Drum Swipe Interaction](../../snippets/123/DESIGN.md) · [Video](../../../library/by-app/Not%20Boring%20Camera/snippets/123-ribbed-style-drum-swipe-interaction/video.mp4)

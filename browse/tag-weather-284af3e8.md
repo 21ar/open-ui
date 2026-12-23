@@ -38,5 +38,3 @@
 - Shots · [Not Boring Apps Splash](shots-29.md#entry-0108)
 - Shots · [Unwind Rain Drops Effect](shots-17.md#entry-0093)
 - Shots · [Apple Weather Moon Slider](shots-37.md#entry-0004)
-- Snippets · [Hourly Graph Vertical Scrub Interaction](snippets.md#entry-150)
-- Snippets · [List Fade Up from Down Interaction](snippets-7.md#entry-015)

@@ -9,7 +9,6 @@
 ## Context
 
 - Poster · [Shots 0396 · Talky Onboarding Swipes](../../shots/0396/DESIGN.md)
-- Poster · [Storyboards 017 · Talky Onboarding Swipes](../../storyboards/017/DESIGN.md)
 
 This onboarding sequence guides the user through the app&#x27;s core value proposition using a series of interactive steps triggered by tapping a next button. The first transition moves from an illustrated card stack to a single text card, utilizing smooth sliding and rotating animations. The second transition introduces the brand logo surrounded by playful, floating icons (emojis, hearts, and mini-cards) that spring into place with a bouncy, energetic feel. Throughout the flow, the supporting text below crossfades and slides vertically with a subtle stagger, while the page indicator dots update dynamically.
 
