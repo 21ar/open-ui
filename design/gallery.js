@@ -73,7 +73,7 @@ function matches(r){
 function render(){
  const q=input.value.toLowerCase().trim()
  const compare={'A – Z':(a,b)=>a.n.localeCompare(b.n)||a.t.localeCompare(b.t),Newest:(a,b)=>b.date-a.date,Oldest:(a,b)=>a.date-b.date,Shortest:(a,b)=>(a.s??Infinity)-(b.s??Infinity),Longest:(a,b)=>(b.s||0)-(a.s||0),'Most entries':(a,b)=>b.total-a.total}
- results=catalog.filter(r=>matches(r)&&(!app||app===r.n)&&(!category.selectedIndex||category.value===r.c)&&(!tag.selectedIndex||r.tags.includes(tag.value))&&[r.n,r.t,r.id,r.c,r.tags,r.d,r.psy,r.impact].join(' ').toLowerCase().includes(q)).sort(compare[order.value])
+ results=catalog.filter(r=>matches(r)&&(!app||app===r.n)&&(!category.selectedIndex||category.value===r.c)&&(!tag.selectedIndex||r.tags.includes(tag.value))&&[r.n,r.t,r.id,r.reference_code,r.c,r.tags,r.d,r.psy,r.impact].join(' ').toLowerCase().includes(q)).sort(compare[order.value])
  $('#count').textContent=results.length.toLocaleString()+' '+(results.length===1?'item':'items')+(app&&section!=='app'?' · '+app:'')
  for(const b of document.querySelectorAll('#logos button'))b.classList.toggle('chosen',b.dataset.app===app)
  grid.innerHTML=results.slice(0,limit).map((r,i)=>{
@@ -99,7 +99,7 @@ grid.onclick=e=>{
  }
  if(!r.v){browse('app',r.n);window.scrollTo(0,0);return}
  a.querySelector('video')?.remove()
- $('#detail').innerHTML='<video autoplay controls playsinline loop poster="'+url(r.p)+'" src="'+url(r.v)+'"></video><aside>'+icon(r.n)+'<button id="related">'+esc(r.n)+'</button><small>'+sections[r.k]+' · #'+esc(r.id)+' · '+r.w+' × '+r.h+'</small><h2>'+esc(r.t)+'</h2><p>'+esc(r.d)+'</p><div class="frames">'+r.frames.map(p=>'<a href="'+url(p)+'" target="_blank"><img alt="Storyboard frame" src="'+url(p)+'"></a>').join('')+'</div>'+[r.psy&&'Psychology',r.impact&&'Impacts'].map((x,i)=>x?'<strong>'+x+'</strong><p>'+esc(i?r.impact:r.psy)+'</p>':'').join('')+'<p>'+esc([r.c,...r.tags].filter(Boolean).join(' · '))+'</p><a href="'+url(r.v)+'" download>Download video ↓</a>'+(r.code?'<a href="'+url(r.code)+'" download>Swift source ↓</a>':'')+'</aside>'
+ $('#detail').innerHTML='<video autoplay controls playsinline loop poster="'+url(r.p)+'" src="'+url(r.v)+'"></video><aside>'+icon(r.n)+'<button id="related">'+esc(r.n)+'</button><small>'+sections[r.k]+' · Ref '+esc(r.reference_code||r.id)+' · '+r.w+' × '+r.h+'</small><h2>'+esc(r.t)+'</h2><p>'+esc(r.d)+'</p><div class="frames">'+r.frames.map(p=>'<a href="'+url(p)+'" target="_blank"><img alt="Storyboard frame" src="'+url(p)+'"></a>').join('')+'</div>'+[r.psy&&'Psychology',r.impact&&'Impacts'].map((x,i)=>x?'<strong>'+x+'</strong><p>'+esc(i?r.impact:r.psy)+'</p>':'').join('')+'<p>'+esc([r.c,...r.tags].filter(Boolean).join(' · '))+'</p><a href="'+url(r.v)+'" download>Download video ↓</a>'+(r.code?'<a href="'+url(r.code)+'" download>Swift source ↓</a>':'')+'</aside>'
  const docs='https://github.com/21ar/open-ui/blob/main/guides/'
  const aside=$('#detail aside')
  for(const [title,path] of [['Design guide',r.k+'/'+r.id],['App guide','apps/'+guidePaths[r.n]]]){

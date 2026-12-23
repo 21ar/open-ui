@@ -26,6 +26,17 @@ for k in ['shots','appsites','motion']:
 for r in data['apps']:
  n=r['app'];rows.append(dict(k='apps',n=n,id=r['id'],t=n,c=names[n],d=r['fields']['Intro'],tags=[],total=count[n],date=r['fields']['Updated']))
 import hashlib
+import csv
+reference_prefix={'shots':'1','apps':'2','appsites':'3','motion':'4'}
+for row in rows:
+    key=f"OpenUI:v1:{row['k']}:{row['id']}"
+    row['reference_code']=reference_prefix[row['k']]+str(int(hashlib.sha256(key.encode()).hexdigest()[:16],16)%1000000000).zfill(9)
+if len({row['reference_code'] for row in rows})!=len(rows):
+    raise ValueError('Reference code collision; resolve before building')
+with Path('library/index/reference-codes.csv').open('w',newline='') as f:
+    writer=csv.writer(f,lineterminator='\n')
+    writer.writerow(['reference_code','section','source_id'])
+    writer.writerows(sorted((r['reference_code'],r['k'],r['id']) for r in rows))
 sections={'shots':'Shots','apps':'Apps','appsites':'App Sites','motion':'Motion'}
 notes=['App interactions and transitions','Logos and categories','Website interactions','Brand and product animation']
 browse=Path('browse')
