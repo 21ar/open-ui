@@ -1,0 +1,113 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Open UI search API",
+    "version": "0.1.0",
+    "description": "Read-only ranked search over the Open UI interaction library (catalog.jsonl). Serves agents without cloning the repository. Demo server: serve_search.py (stdlib)."
+  },
+  "servers": [
+    { "url": "http://127.0.0.1:8765", "description": "Local reference server (serve_search.py)" }
+  ],
+  "paths": {
+    "/health": {
+      "get": {
+        "summary": "Service health and record count",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": { "application/json": { "schema": { "type": "object", "properties": { "ok": { "type": "boolean" }, "entries": { "type": "integer" } } } } }
+          }
+        }
+      }
+    },
+    "/search": {
+      "get": {
+        "summary": "Ranked full-text search (field-weighted BM25, synonyms, AND with OR fallback)",
+        "parameters": [
+          { "name": "q", "in": "query", "required": true, "schema": { "type": "string" }, "description": "e.g. 'bottom sheet button', 'onboarding carousel'" },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "minimum": 1, "maximum": 50, "default": 10 } },
+          { "name": "section", "in": "query", "schema": { "type": "string", "enum": ["shots", "apps", "appsites", "motion"] } },
+          { "name": "app", "in": "query", "schema": { "type": "string" } },
+          { "name": "category", "in": "query", "schema": { "type": "string" } },
+          { "name": "tag", "in": "query", "schema": { "type": "string" }, "description": "Controlled interaction tag, e.g. 'Bottom Sheet'" }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ranked results",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/SearchResponse" } } }
+          },
+          "400": { "description": "Missing q", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Error" } } } }
+        }
+      }
+    },
+    "/entries/{reference_code}": {
+      "get": {
+        "summary": "Full record for one reference_code",
+        "parameters": [{ "name": "reference_code", "in": "path", "required": true, "schema": { "type": "string" } }],
+        "responses": {
+          "200": { "description": "Record", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Entry" } } } },
+          "404": { "description": "Not found", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Error" } } } }
+        }
+      }
+    },
+    "/apps": {
+      "get": {
+        "summary": "Apps with entry counts",
+        "parameters": [
+          { "name": "q", "in": "query", "schema": { "type": "string" } },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "default": 30 } }
+        ],
+        "responses": {
+          "200": {
+            "description": "Apps",
+            "content": { "application/json": { "schema": { "type": "object", "properties": { "apps": { "type": "array", "items": { "type": "object", "properties": { "app": { "type": "string" }, "count": { "type": "integer" } } } } } } } }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "SearchResult": {
+        "type": "object",
+        "properties": {
+          "ref": { "type": "string", "description": "10-digit reference_code" },
+          "section": { "type": "string" },
+          "title": { "type": "string" },
+          "app": { "type": "string" },
+          "category": { "type": "string" },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "description": { "type": "string" },
+          "video": { "type": "string" },
+          "guide": { "type": "string", "description": "Relative path to DESIGN.md" },
+          "score": { "type": "number" },
+          "snippet": { "type": "string" }
+        }
+      },
+      "SearchResponse": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string" },
+          "count": { "type": "integer" },
+          "results": { "type": "array", "items": { "$ref": "#/components/schemas/SearchResult" } }
+        }
+      },
+      "Entry": {
+        "type": "object",
+        "properties": {
+          "ref": { "type": "string" }, "section": { "type": "string" }, "title": { "type": "string" },
+          "app": { "type": "string" }, "category": { "type": "string" },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "description": { "type": "string" }, "psychology": { "type": "string" }, "impacts": { "type": "string" },
+          "video": { "type": "string" }, "w": { "type": "integer" }, "h": { "type": "integer" },
+          "fps": { "type": "string" }, "dur": { "type": "number" }, "sha": { "type": "string" },
+          "src": { "type": "string" }, "guide": { "type": "string" }
+        }
+      },
+      "Error": {
+        "type": "object",
+        "properties": { "error": { "type": "string" } }
+      }
+    }
+  }
+}
