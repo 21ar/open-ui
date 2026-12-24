@@ -111,13 +111,13 @@ CREATE TABLE entry_tags (
 CREATE INDEX entry_tags_ref ON entry_tags(ref);
 CREATE INDEX entry_tags_tag ON entry_tags(tag);
 CREATE VIRTUAL TABLE fts USING fts5(
-  ref UNINDEXED, title, tags, category, app, description,
+  ref UNINDEXED, title, tags, category, app, description, psychology, impacts,
   tokenize='porter unicode61 remove_diacritics 2'
 );
 """
 
-# bm25() weights follow column order: ref, title, tags, category, app, description
-BM25_WEIGHTS = (0.0, 10.0, 5.0, 4.0, 4.0, 2.0)
+# bm25() weights follow column order: ref, title, tags, category, app, description, psychology, impacts
+BM25_WEIGHTS = (0.0, 10.0, 5.0, 4.0, 4.0, 2.0, 2.0, 2.0)
 
 
 def fold(text):
@@ -156,10 +156,11 @@ def build_db(catalog_path, db_path):
         )
         rid = cur.lastrowid
         con.execute(
-            "INSERT INTO fts(rowid, ref, title, tags, category, app, description)"
-            " VALUES (?,?,?,?,?,?,?)",
+            "INSERT INTO fts(rowid, ref, title, tags, category, app, description, psychology, impacts)"
+            " VALUES (?,?,?,?,?,?,?,?,?)",
             (rid, ref or "", r.get("title") or "", " ".join(tags), r.get("category") or "",
-             r.get("app") or "", r.get("description") or ""),
+             r.get("app") or "", r.get("description") or "", r.get("psychology") or "",
+             r.get("impacts") or ""),
         )
         if ref:
             for t in tags:
