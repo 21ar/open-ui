@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "relevance": "A query is relevant to an entry when the whole query string is a substring of the entry title (case-insensitive). Taxonomy rows (app = _taxonomy) are excluded.",
+  "queries": [
+    "bottom sheet",
+    "onboarding carousel",
+    "card stack",
+    "swipe",
+    "spring physics",
+    "modal",
+    "tooltip",
+    "confetti",
+    "duolingo year in review",
+    "airbnb",
+    "3d mascot",
+    "chatgpt onboarding",
+    "drag dial",
+    "paywall",
+    "shimmer",
+    "skeleton",
+    "pagination dots",
+    "search bar",
+    "toast",
+    "voice waveform",
+    "live activity",
+    "lock screen",
+    "haptic",
+    "apple watch"
+  ]
+}

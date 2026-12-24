@@ -1,0 +1,42 @@
+name: openui-search checks
+
+on:
+  push:
+    paths:
+      - "openui-search/**"
+      - "library/index/inventory.csv"
+  pull_request:
+    paths:
+      - "openui-search/**"
+      - "library/index/inventory.csv"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build canonical catalog and validate
+        run: |
+          python openui-search/build_catalog.py --inventory library/index/inventory.csv --out openui-search/data
+          python openui-search/validate_data.py
+
+      - name: Build FTS5 index and run golden-set evaluation
+        run: |
+          python openui-search/search_core.py build --catalog openui-search/data/catalog.jsonl --db openui-search/data/search.db
+          python openui-search/eval_search.py
+
+      - name: API, MCP and upload smoke tests
+        run: |
+          python openui-search/test_api.py
+          python openui-search/test_mcp.py
+          python openui-search/test_upload.py
+
+      - name: Client-side search test on design/catalog.js
+        run: node openui-search/web/test_search.js design/catalog.js

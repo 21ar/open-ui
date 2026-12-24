@@ -47,6 +47,7 @@ document.addEventListener('load',event=>{
  img.classList.toggle('inverse',backgrounds.get(img.src))
 },true)
 let section='shots',app='',limit=36,results=[],favorites=new Set()
+const searchIndex=typeof OpenUISearch==='undefined'?null:OpenUISearch.createIndex(catalog)
 try{favorites=new Set(JSON.parse(localStorage.openUI||'[]'))}catch{}
 const id=r=>r.k+'-'+r.id
 const options=(el,arr)=>el.innerHTML=arr.map(x=>'<option>'+esc(x)+'</option>').join('')
@@ -73,7 +74,13 @@ function matches(r){
 function render(){
  const q=input.value.toLowerCase().trim()
  const compare={'A – Z':(a,b)=>a.n.localeCompare(b.n)||a.t.localeCompare(b.t),Newest:(a,b)=>b.date-a.date,Oldest:(a,b)=>a.date-b.date,Shortest:(a,b)=>(a.s??Infinity)-(b.s??Infinity),Longest:(a,b)=>(b.s||0)-(a.s||0),'Most entries':(a,b)=>b.total-a.total}
- results=catalog.filter(r=>matches(r)&&(!app||app===r.n)&&(!category.selectedIndex||category.value===r.c)&&(!tag.selectedIndex||r.tags.includes(tag.value))&&[r.n,r.t,r.id,r.reference_code,r.c,r.tags,r.d,r.psy,r.impact].join(' ').toLowerCase().includes(q)).sort(compare[order.value])
+ const base=catalog.filter(r=>matches(r)&&(!app||app===r.n)&&(!category.selectedIndex||category.value===r.c)&&(!tag.selectedIndex||r.tags.includes(tag.value)))
+ if(q&&searchIndex){
+  const allowed=new Set(base)
+  results=searchIndex.search(q,{limit:catalog.length}).map(x=>x.record).filter(r=>allowed.has(r))
+ }else{
+  results=(q?base.filter(r=>[r.n,r.t,r.id,r.reference_code,r.c,r.tags,r.d,r.psy,r.impact].join(' ').toLowerCase().includes(q)):base).sort(compare[order.value])
+ }
  $('#count').textContent=results.length.toLocaleString()+' '+(results.length===1?'item':'items')+(app&&section!=='app'?' · '+app:'')
  for(const b of document.querySelectorAll('#logos button'))b.classList.toggle('chosen',b.dataset.app===app)
  grid.innerHTML=results.slice(0,limit).map((r,i)=>{
