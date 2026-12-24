@@ -32,10 +32,11 @@ jobs:
           python openui-search/search_core.py build --catalog openui-search/data/catalog.jsonl --db openui-search/data/search.db
           python openui-search/eval_search.py
 
-      - name: API and MCP smoke tests
+      - name: API, MCP and upload smoke tests
         run: |
           python openui-search/test_api.py
           python openui-search/test_mcp.py
+          python openui-search/test_upload.py
 
       - name: Client-side search test on design/catalog.js
         run: node openui-search/web/test_search.js design/catalog.js
