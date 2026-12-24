@@ -1,5 +1,5 @@
 [![Open UI · 500+ apps](design/cover.svg)](https://openui.lol/)
-
+<a href="https://upstar.dev/r/21ar/open-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="https://upstar.dev/badge/21ar/open-ui/rank-card-dark.svg"><img alt="Upstar" src="https://upstar.dev/badge/21ar/open-ui/rank-card.svg" width="250" height="55"></picture></a>
 **Open UI is a library of 2,400+ UI interactions from 500+ apps for designers and AI agents.** Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying `DESIGN.md` guide to adapt the pattern to your project.
 
 **[Open the gallery](https://openui.lol/)**　 ·　 [Browse apps](APPS.md)　 ·　 [Find an interaction](browse/tags.md)　 ·　 [AI guide](AI.md)
