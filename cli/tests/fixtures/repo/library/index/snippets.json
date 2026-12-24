@@ -1,0 +1,20 @@
+[
+  {
+    "section": "snippets",
+    "id": "001",
+    "cms_id": "snip001",
+    "title": "Swipe to commit",
+    "app": "Bevel",
+    "app_id": "bevel1",
+    "Category": "Health",
+    "Interaction": ["Drag"],
+    "Psychology": null,
+    "Impacts": null,
+    "app_inferred": false,
+    "motion_tags": ["drag", "gesture"],
+    "fields": {"id": "001", "Title": "Swipe to commit", "Description": "Drag preview then commit on release."},
+    "media": [],
+    "interaction_groups": {},
+    "source_path": "/snippets/001"
+  }
+]
