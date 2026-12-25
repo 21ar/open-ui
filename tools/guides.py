@@ -4,7 +4,7 @@ from pathlib import Path
 from urllib.parse import quote
 from statistics import median
 from html import escape
-import json,re
+import hashlib,json,re
 
 rules=[
  ('Carousel Swipe','Keep the selected item centered as the list settles. Offer next and previous controls. Test a short drag that should cancel and a fast flick that should commit.'),
@@ -26,7 +26,7 @@ def tests(tags):
     return [v for keys,v in rules if any(x.replace('_',' ') in tags for x in keys.split())][:3]
 def link(p):return '../../../library/'+quote(p)
 def thumb(p,w):return f'<img src="{link(p)}" width="{w}" alt="Reference">'
-def imagepath(p):return 'images/'+__import__('hashlib').sha256(p.encode()).hexdigest()[:16]+'/DESIGN.md'
+def imagepath(p):return 'images/'+hashlib.sha256(p.encode()).hexdigest()[:16]+'/DESIGN.md'
 def guide(r):return 'references/'+str(r['reference_code'])+'/DESIGN.md'
 def legacyguide(r):return str(r['k'])+'/'+str(r['id'])+'/DESIGN.md'
 def build(data,rows,byapp,icons,slug,sections):
@@ -123,7 +123,9 @@ def build(data,rows,byapp,icons,slug,sections):
         body+=f'[Play recording]({link(r["v"])}) · {r["w"]} × {r["h"]} · {r["s"]:.2f} s · '+ref(r['p'])+'\n\n'
         body+='## Behavior\n\n'+escape(r['d'] or shot_desc.get(record['fields'].get('Shot'),''))+'\n\n'
         body+=' · '.join(r['tags'])+'\n\n'
-        if r['code']:body+=f'[Inspect the Swift implementation]({link(r["code"])}) · '+escape(str(record['fields'].get('Built With','')))+'\n\n'
+        built_with=record['fields'].get('Built With')
+        built_label=', '.join(str(x) for x in built_with) if isinstance(built_with,list) else (str(built_with) if built_with else '')
+        if r['code']:body+=f'[Inspect the Swift implementation]({link(r["code"])})'+(' · '+escape(built_label) if built_label else '')+'\n\n'
         for x in ['psy','impact']:
             if r[x]:body+=('**Psychology** ' if x=='psy' else '**Impact** ')+escape(r[x])+'\n\n'
         frames=samples(r)
@@ -131,8 +133,9 @@ def build(data,rows,byapp,icons,slug,sections):
             body+='## Video observations\n\nTime | Mean brightness | Change from prior sample | Sampled colors\n---|---:|---:|---\n'
             for t,l,d,colors in frames:
                 body+=f'{t:g} s | {l} | {d if d is not None else "—"} | '+ ' '.join('`'+c+'`' for c in colors)+'\n'
-            if len(frames)>1:
-                i=max(range(1,len(frames)),key=lambda j:frames[j][2])
+            deltas=[j for j in range(1,len(frames)) if frames[j][2] is not None]
+            if deltas:
+                i=max(deltas,key=lambda j:frames[j][2])
                 body+=f'\nReview {frames[i-1][0]:g}–{frames[i][0]:g} s first. This interval has the largest sampled pixel difference. Scrub the clip to locate the actual transition boundaries.\n'
             else:body+='\nOnly one keyframe was available. Check the full clip before choosing transition timing.\n'
             body+='\n[Measurement method](../../../AI.md#measurements)\n\n'
@@ -176,5 +179,9 @@ def build(data,rows,byapp,icons,slug,sections):
         elif 'icon' in uses[0][2]:body+='\nCheck silhouette and internal spacing at small sizes. Keep the icon palette separate from surface and text tokens.\n'
         else:body+='\nUse the image to check composition, relative scale and negative space. Inspect the linked recording before deciding which layers move.\n'
         write(path,body)
-    Path('guides/index.json').write_text(json.dumps(index,ensure_ascii=False,indent=1,sort_keys=True))
+    index_path=Path('guides/index.json')
+    index_payload=json.dumps(index,ensure_ascii=False,indent=1,sort_keys=True)
+    if not index_path.exists() or index_path.read_text(encoding='utf-8')!=index_payload:
+        index_path.write_text(index_payload,encoding='utf-8')
     print('Design guides',len(files),{k:len(v) for k,v in index.items()})
+    return files

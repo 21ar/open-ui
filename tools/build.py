@@ -1,7 +1,10 @@
 import json,glob,collections,re,html
 from pathlib import Path
 from urllib.parse import quote
-data={Path(f).stem:json.load(open(f)) for f in ['library/index/'+k+'.json' for k in ('apps','shots','appsites','motion','categories','filters','tags')]}
+data={}
+for k in ('apps','shots','appsites','motion','categories','filters','tags'):
+ with open('library/index/'+k+'.json',encoding='utf-8') as fh:
+  data[k]=json.load(fh)
 variants={r["id"]:"Queue · "+r["fields"]["Slug"].split("-")[-1].title() for r in data["apps"] if r["app"]=="Queue"}
 for a in data.values():
  for r in a:
@@ -12,7 +15,10 @@ for r in data['apps']:
 for k in ['shots','appsites','motion']:
  for r in data[k]:
   n=r['app'];m=r['media'];v=next(x for x in m if x['file'].endswith('.mp4'));q=v['quality'];f=r['fields']
-  poster=[x['file'] for x in m if 'thumbnail' in x.get('url','') or x.get('derived') or x['file'].endswith('image-0.png')][-1]
+  posters=[x['file'] for x in m if 'thumbnail' in x.get('url','') or x.get('derived') or x['file'].endswith('image-0.png')]
+  if not posters:
+   raise ValueError(f'Missing poster for {k}/{r["id"]}')
+  poster=posters[-1]
   # Empty media URLs used by generated posters must never match an icon.
   if n not in icons:
    for field in ('Product Icon', 'Favicon', 'Studio Icon'):
@@ -22,7 +28,7 @@ for k in ['shots','appsites','motion']:
      break
   paths.setdefault(n,next((x['file'].split('/')[1] for x in m if '/'+k+'/' in x['file']),n))
   count[n]+=1
-  rows.append(dict(k=k,n=n,id=r['id'],t=r['title'],c=r['Category'] or names.get(n),tags=r['Interaction']+r['motion_tags'],d=f.get('Long Description') or f.get('Short Description') or '',p=poster,v=v['file'],w=q['width'],h=q['height'],s=float(q['duration']),frames=[x['file'] for x in m if re.search('/S[0-9]+.png',x['file'])],code=r.get('code_file'),psy=r['Psychology'],impact=r['Impacts'],date=f.get('Updated',0)))
+  rows.append(dict(k=k,n=n,id=r['id'],t=r['title'],c=r['Category'] or names.get(n),tags=r['Interaction']+r['motion_tags'],d=f.get('Long Description') or f.get('Short Description') or '',p=poster,v=v['file'],w=q['width'],h=q['height'],s=float(q['duration']),frames=[x['file'] for x in m if re.search(r'/S[0-9]+\.png$',x['file'])],code=r.get('code_file'),psy=r['Psychology'],impact=r['Impacts'],date=f.get('Updated',0)))
 for r in data['apps']:
  n=r['app'];rows.append(dict(k='apps',n=n,id=r['id'],t=n,c=names[n],d=r['fields']['Intro'],tags=[],total=count[n],date=r['fields']['Updated']))
 import hashlib
@@ -40,23 +46,23 @@ for k in reference_prefix:
         record['reference_code']=code_by_key[k,record['id']]
     # Preserve the stored raw records (Queue variants are normalized in memory only).
     path=Path('library/index')/(k+'.json')
-    stored=json.loads(path.read_text())
+    stored=json.loads(path.read_text(encoding='utf-8'))
     for record in stored:
         record['reference_code']=code_by_key[k,record['id']]
     payload=json.dumps(stored,ensure_ascii=False,indent=1)+'\n'
-    if path.read_text()!=payload:path.write_text(payload)
+    if path.read_text(encoding='utf-8')!=payload:path.write_text(payload,encoding='utf-8')
 inventory_path=Path('library/index/inventory.csv')
-with inventory_path.open(newline='') as f:
+with inventory_path.open(newline='',encoding='utf-8') as f:
     reader=csv.DictReader(f)
     fieldnames=reader.fieldnames or []
     inventory=list(reader)
 if 'reference_code' not in fieldnames:fieldnames=['reference_code']+fieldnames
 for record in inventory:
     record['reference_code']=code_by_key.get((record['section'],record['ID']),'')
-with inventory_path.open('w',newline='') as f:
+with inventory_path.open('w',newline='',encoding='utf-8') as f:
     writer=csv.DictWriter(f,fieldnames=fieldnames,lineterminator='\n')
     writer.writeheader();writer.writerows(inventory)
-with Path('library/index/reference-codes.csv').open('w',newline='') as f:
+with Path('library/index/reference-codes.csv').open('w',newline='',encoding='utf-8') as f:
     writer=csv.writer(f,lineterminator='\n')
     writer.writerow(['reference_code','section','source_id','guide_path'])
     writer.writerows(sorted((r['reference_code'],r['k'],r['id'],f'guides/references/{r["reference_code"]}/DESIGN.md') for r in rows))
@@ -146,7 +152,9 @@ for x in sorted(letters):
     directory+=f'\n\n## {x}\n\nIcon | App | Reference | Category | Design | Entries\n---|---|---|---|---|---:\n'
     for n in letters[x]:
         target='browse/'+appfile(n)
-        directory+=f'[{logo(n)}]({target}) | [{html.escape(n)}]({target}) | {app_code[n]} | {names[n]} | [Guide](guides/references/{app_code[n]}/DESIGN.md) | {count[n]}\n'
+        safe_name=html.escape(n).replace('|','&#124;')
+        safe_cat=html.escape(str(names[n] or '')).replace('|','&#124;')
+        directory+=f'[{logo(n)}]({target}) | [{safe_name}]({target}) | {app_code[n]} | {safe_cat} | [Guide](guides/references/{app_code[n]}/DESIGN.md) | {count[n]}\n'
 Path('APPS.md').write_text(directory)
 featured=['ChatGPT','Instagram','YouTube','Spotify','Netflix','TikTok','WhatsApp','Uber','Airbnb','Duolingo','Pinterest','Slack','X']
 top=[n for n in featured if n in names]+sorted(set(names)-set(featured),key=str.casefold)
@@ -199,5 +207,8 @@ for file in browse.glob('*.md'):
 import sys
 sys.dont_write_bytecode=True
 from guides import build
-build(data,rows,byapp,icons,slug,sections)
-Path('design/catalog.js').write_text('const featured='+json.dumps(featured)+';\n'+'const catalog='+json.dumps(rows,ensure_ascii=False)+';\nconst icons='+json.dumps(icons)+';\nconst guidePaths='+json.dumps({n:slug(n) for n in sorted(set(names)|set(byapp))})+';')
+written_guides=build(data,rows,byapp,icons,slug,sections)
+for guide_file in Path('guides').rglob('DESIGN.md'):
+    if guide_file not in written_guides:
+        guide_file.unlink()
+Path('design/catalog.js').write_text('const featured='+json.dumps(featured)+';\n'+'const catalog='+json.dumps(rows,ensure_ascii=False)+';\nconst icons='+json.dumps(icons)+';\nconst guidePaths='+json.dumps({n:slug(n) for n in sorted(set(names)|set(byapp))})+';',encoding='utf-8')
