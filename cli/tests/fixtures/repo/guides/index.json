@@ -1,0 +1,14 @@
+{
+  "apps": {
+    "Bevel": "guides/apps/bevel-1234abcd/DESIGN.md",
+    "ChatGPT": "guides/apps/chatgpt-49526526/DESIGN.md"
+  },
+  "entries": {
+    "shots/0001": "guides/shots/0001/DESIGN.md",
+    "shots/2202": "guides/shots/2202/DESIGN.md",
+    "snippets/001": "guides/snippets/001/DESIGN.md"
+  },
+  "images": {
+    "by-app/Bevel/shots/2202-bevel-personality-picker/image-0.png": "guides/images/abc123/DESIGN.md"
+  }
+}

@@ -1,0 +1,3 @@
+[mcp_servers.openui]
+command = "openui"
+args = ["mcp", "serve"]

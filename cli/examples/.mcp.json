@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "openui": {
+      "command": "openui",
+      "args": ["mcp", "serve"]
+    }
+  }
+}
