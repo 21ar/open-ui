@@ -86,7 +86,7 @@ def build(data,rows,byapp,icons,slug,sections):
         common=sorted(tags,key=lambda t:(-tags[t],t))
         durations=[r['s'] for r in unique.values()]
         body+='## Interaction vocabulary\n\n'
-        body+=f'{len(unique)} distinct recordings · median clip length {median(durations):.2f} s\n\n'
+        body+=f'{len(unique)} distinct recording{"" if len(unique)==1 else "s"} · median clip length {median(durations):.2f} s\n\n'
         body+=' · '.join(f'{t} ({tags[t]})' for t in common[:10])+'\n\n'
         seen=set()
         notes=motion_notes(list(unique.values()))
