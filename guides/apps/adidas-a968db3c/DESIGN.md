@@ -26,7 +26,7 @@ Fade (3) · Onboarding (3) · Button (2) · Intro (2) · Progress (2) · Sequenc
 
 [<img src="../../../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/image-0.png" width="184" alt="Reference">](../../../library/by-app/Adidas/shots/1897-adidas-onboarding-story-stepper-interaction/video.mp4)
 
-The onboarding flow uses a segmented progress bar at the top, reminiscent of social media stories, to guide users through permissions and preferences. When a user taps the primary action button, the current screen&#x27;s content fades out completely before the next screen&#x27;s elements fade in. This sequential fade-out and fade-in transition keeps the interface clean and focused, preventing visual overlap. System permission dialogs are triggered seamlessly between these transitions, and the final step presents a clean list of shopping preferences that instantly advances the user upon selection.
+The onboarding flow uses a segmented progress bar at the top, reminiscent of social media stories, to guide users through permissions and preferences. When a user taps the primary action button, the current screen&#x27;s content fades out completely before the next screen&#x27;s elements fade in. This sequential fade-out and fade-in transition keeps the interface clean and focused, preventing visual overlap. System permission dialogs are triggered seamlessly between these transitions, and the final step presents a clean list of shopping preferences that instantly advance the user upon selection.
 
 ### [Adidas Logo Splash to Intro Message Swipe Animation](../../references/1938604008/DESIGN.md)
 
