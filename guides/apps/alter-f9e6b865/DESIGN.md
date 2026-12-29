@@ -22,7 +22,7 @@
 
 [<img src="../../../library/by-app/Alter/appsites/017-alter-3d-book-interaction/image-1.png" width="184" alt="Reference">](../../../library/by-app/Alter/appsites/017-alter-3d-book-interaction/video.mp4)
 
-On an editorial article page, a 3D book representation invites exploration with a floating &#x27;Double tap to interact&#x27; prompt. Once double-tapped, the widget activates an inspection mode revealing a close button, letting the user touch and drag horizontally to freely rotate the 3D book model along its vertical axis. The WebGL rendering reveals the photorealistic front cover, realistic spine thickness, back jacket details, and paper edges with realistic lighting and smooth inertial damping upon release.
+On an editorial article page, a 3D book representation invites exploration with a floating &#x27;Double tap to interact&#x27; prompt. Once double-tapped, the widget activates an inspection mode revealing a close button, letting the user touch and drag horizontally to freely rotate the 3D book model around its vertical axis. The WebGL rendering reveals the photorealistic front cover, realistic spine thickness, back jacket details, and paper edges with realistic lighting and smooth inertial damping upon release.
 
 ## Visual evidence
 
