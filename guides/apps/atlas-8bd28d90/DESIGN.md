@@ -6,7 +6,7 @@
 
 512 × 512 · `#5A5A51` `#A6A495` `#A49C8E` · 22% dark pixels · [Image notes](../../images/67016ad7c081448f/DESIGN.md)
 
-Atlas is a finance app that helps members book hard to get tables at restaurants and secure tickets to sold out events. The app features a 3D intro sequence that transitions through portals into a reflective metallic credit card.
+Atlas is a finance app that helps members book hard-to-get tables at restaurants and secure tickets to sold-out events. The app features a 3D intro sequence that transitions through portals into a reflective metallic credit card.
 
 **OpenUI reference:** 2807879062
 
