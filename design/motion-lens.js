@@ -235,10 +235,10 @@ function createLens(r,video){
   frameRequest=requestAnimationFrame(follow)
  }
 
- function showResult(){
+ function showResult(rate){
   const segments=result.segments,sparse=M.sparse(result)
   const found=segments.length?segments.length+(segments.length===1?' transition':' transitions')+' found':'No transitions above the noise floor'+(sparse?'':': this clip barely changes')
-  say(found+' · '+result.fps.toFixed(1)+' fps sampled · '+result.dropped+' frames skipped'+(sparse?'. Many frames were missed: keep this window visible and analyze again.':''))
+  say(found+' · '+result.fps.toFixed(1)+' fps sampled · '+result.dropped+' frames skipped'+(rate<1?' · measured at '+rate+'×':'')+(sparse?'. Many frames were missed: keep this window visible and analyze again.':''))
   if(!segments.length){table.replaceChildren();return}
   const ms=t=>Math.round(t*1000)
   const rows=segments.map((s,i)=>{
@@ -252,71 +252,91 @@ function createLens(r,video){
   table.replaceChildren(make('table',{},make('thead',{},head),make('tbody',{},...rows)))
  }
 
- // One muted pass at 1×; every presented frame is compared with the one before it.
- async function measure(){
+ // A muted pass that compares each frame the browser presents with the one before it.
+ // If too many are skipped, it starts over at a slower rate; sample times stay in clip time.
+ async function measure(rate=1){
   job?.abort()
   if(!canMeasure){say('This browser cannot read video frame by frame (requestVideoFrameCallback). Try a current Chrome, Edge, Safari or Firefox.');return}
   const own=job=new AbortController(),signal=own.signal
   const on=(target,type,fn)=>target.addEventListener(type,fn,{signal})
   const muted=video.muted
-  let handle=0,timer=0
-  signal.addEventListener('abort',()=>{video.cancelVideoFrameCallback(handle);clearTimeout(timer);video.pause();video.muted=muted})
+  const measuring=rate<1?'Frames were being skipped, so it started again at '+rate+'× speed. Measuring…':'Measuring… the clip plays muted.'
+  let handle=0,timer=0,ticker=0
+  signal.addEventListener('abort',()=>{video.cancelVideoFrameCallback(handle);clearTimeout(timer);clearInterval(ticker);video.pause();video.muted=muted;video.playbackRate=+speed.value})
   const stop=message=>{if(job!==own)return;own.abort();job=null;run.textContent='Analyze again';say(message)}
   // resolves when the event fires, or never once this run is cancelled
   const wait=type=>new Promise(resolve=>on(video,type,resolve))
   result=null;points=[];selected=-1;pending=null
   enable(false);table.replaceChildren();panel.querySelector('textarea')?.remove()
-  run.textContent='Restart';say('Loading the clip…');draw()
+  run.textContent='Restart';say(rate<1?measuring:'Loading the clip…');draw()
   video.autoplay=false;video.loop=false;video.pause()
   on(video,'error',()=>{if(video.dataset.failed)stop('The video could not be loaded. Check your connection and try again.')})
   if(video.dataset.failed){stop('The video could not be loaded. Reopen the entry to retry.');return}
   if(video.readyState<2)await wait('loadeddata')
-  video.muted=true;video.playbackRate=1
+  video.muted=true;video.playbackRate=rate
   if(video.currentTime>0||video.seeking){const done=wait('seeked');video.currentTime=0;await done}
   if(signal.aborted)return
 
   const work=make('canvas',{width:M.GRID,height:M.GRID})
   const ctx=work.getContext('2d',{willReadFrequently:true})
   const area=M.regionFor(r.k,video.videoWidth,video.videoHeight)
-  const grab=()=>{
-   ctx.drawImage(video,area.sx,area.sy,area.sw,area.sh,0,0,M.GRID,M.GRID)
-   return ctx.getImageData(0,0,M.GRID,M.GRID).data
-  }
+  const crop=[area.sx,area.sy,area.sw,area.sh].map(Math.round)
+  const size={resizeWidth:M.GRID,resizeHeight:M.GRID,resizeQuality:'low'}
   const unreadable=e=>stop(e.name==='SecurityError'?'The browser does not allow reading this video’s pixels (cross-origin). Serve the gallery over HTTP and try again.':'Could not read the video frames: '+e.message)
   // the first presented frame is the baseline: a video that has not played yet can draw a different image
-  let last=null
+  let last=null,seen=-1,waiting=0,queue=Promise.resolve()
   const samples=[]
+  // createImageBitmap crops and downscales off the main thread; drawing a large video to a canvas can take a whole frame
   const sample=(now,meta)=>{
    if(signal.aborted)return
-   if(!samples.length||meta.mediaTime>samples.at(-1).t){
-    let data
-    try{data=grab()}catch(e){unreadable(e);return}
-    const s={t:meta.mediaTime,presented:meta.presentedFrames,diff:last&&M.frameDiff(last,data)}
-    samples.push(s);last=data
-    points=M.normalize(samples).points
-    draw()
-   }
    handle=video.requestVideoFrameCallback(sample)
+   const t=meta.mediaTime,presented=meta.presentedFrames
+   if(t<=seen||waiting>3)return
+   seen=t;waiting++
+   const shot=createImageBitmap(video,...crop,size)
+   shot.catch(()=>{})
+   queue=queue.then(async()=>{
+    const bitmap=await shot
+    if(signal.aborted)return bitmap.close()
+    ctx.drawImage(bitmap,0,0,M.GRID,M.GRID);bitmap.close()
+    const data=ctx.getImageData(0,0,M.GRID,M.GRID).data
+    samples.push({t,presented,diff:last&&M.frameDiff(last,data)});last=data
+   }).catch(unreadable).finally(()=>waiting--)
+  }
+  const slowDown=measured=>{
+   const slower=M.slowerRate(rate,measured.dropped,measured.points.length-1,duration())
+   if(slower)measure(slower)
+   return slower
+  }
+  // the live curve and the skipped-frame check stay out of the frame callback
+  const update=()=>{
+   if(video.paused||samples.length<2)return
+   const measured=M.normalize(samples)
+   points=measured.points
+   if(!slowDown(measured))draw()
+  }
+  const finish=()=>{
+   if(signal.aborted)return
+   if(samples.length<3){stop('No frames were captured. Keep this tab visible and try again.');return}
+   const measured=M.analyze(samples)
+   if(slowDown(measured))return
+   result=measured;points=result.points
+   own.abort();job=null
+   run.textContent='Analyze again'
+   enable(true);showResult(rate);video.currentTime=0;describe()
   }
   const resume=()=>video.play().catch(()=>say('Press play on the video to continue the analysis.'))
-  on(video,'ended',()=>{
-   // leave a moment for the last frame callback
-   timer=setTimeout(()=>{
-    if(samples.length<3){stop('No frames were captured. Keep this tab visible and try again.');return}
-    result=M.analyze(samples);points=result.points
-    own.abort();job=null
-    run.textContent='Analyze again'
-    enable(true);showResult();video.currentTime=0;describe()
-   },100)
-  })
+  // leave a moment for the last frame callback
+  on(video,'ended',()=>{timer=setTimeout(()=>queue.then(finish),100)})
   on(video,'seeking',()=>stop('Analysis stopped because the video was moved.'))
   on(video,'pause',()=>{if(!video.ended&&!document.hidden)say('Analysis paused. Press play on the video to continue.')})
-  on(video,'play',()=>say('Measuring… the clip plays once, muted.'))
+  on(video,'play',()=>say(measuring))
   on(document,'visibilitychange',()=>{
    if(document.hidden){video.pause();say('Analysis paused while the tab is hidden.')}
    else resume()
   })
   handle=video.requestVideoFrameCallback(sample)
+  ticker=setInterval(update,100)
   if(document.hidden)say('Analysis starts when the tab is visible.')
   else resume()
  }
@@ -358,10 +378,10 @@ function createLens(r,video){
  })
  const resize=new ResizeObserver(draw);resize.observe(curve)
  const theme=new MutationObserver(draw);theme.observe(document.documentElement,{attributeFilter:['data-theme']})
- say(canMeasure?'Press Analyze: the clip plays once, muted, and every frame is measured.':'This browser cannot read video frame by frame.')
+ say(canMeasure?'Press Analyze: the clip plays muted and the frames the browser presents are measured. If many are skipped, it starts again more slowly.':'This browser cannot read video frame by frame.')
  describe()
  return {
-  run:measure,
+  run:()=>measure(),
   reveal:()=>panel.scrollIntoView({block:'nearest',behavior:calm()?'auto':'smooth'}),
   destroy(){job?.abort();job=null;life.abort();cancelAnimationFrame(frameRequest);resize.disconnect();theme.disconnect();panel.remove();$('#detail').classList.remove('has-lens')}
  }

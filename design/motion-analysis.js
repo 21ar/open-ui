@@ -95,6 +95,14 @@ function analyze(samples){
 }
 // More than a quarter of the frames missing means short transitions may be missed or mistimed.
 const sparse=result=>result.dropped>(result.dropped+result.points.length-1)*.25
+const RATES=[1,.5,.25]
+const MAX_PASS=120   // seconds of wall time a slowed pass may take
+// The playback rate to start over at when a pass is skipping more than 5% of its frames, or 0 to carry on.
+function slowerRate(rate,dropped,measured,duration){
+ if(dropped<6||dropped<=(dropped+measured)*.05)return 0
+ const next=RATES[RATES.indexOf(rate)+1]
+ return next&&duration/next<=MAX_PASS?next:0
+}
 const ms=t=>Math.round(t*1000)+' ms'
 function formatSpec(info,result){
  const rows=result.segments.map((s,i)=>'| '+[i+1,ms(s.start),ms(s.peak),ms(s.settle),ms(s.duration),Math.round(s.intensity*100)+'%'].join(' | ')+' |')
@@ -116,7 +124,7 @@ function formatSpec(info,result){
   'Limits: these numbers describe how much the pixels changed over time, measured in a browser from the recording. They are not easing curves or spring parameters, and they do not separate gesture tracking from release animation. Intensity is relative to the strongest segment of this clip.'
  ].join('\n')
 }
-const api={GRID,regionFor,frameDiff,normalize,detectSegments,analyze,sparse,formatSpec}
+const api={GRID,regionFor,frameDiff,normalize,detectSegments,analyze,sparse,slowerRate,formatSpec}
 if(typeof module==='object'&&module.exports)module.exports=api
 else root.MotionAnalysis=api
 })(globalThis)

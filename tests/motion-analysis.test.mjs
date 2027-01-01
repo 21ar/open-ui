@@ -125,6 +125,15 @@ test('a badly under-sampled run is called out',()=>{
  assert.equal(M.sparse(M.analyze(clip({}))),false)
  assert.match(M.formatSpec({title:'t',code:'1',width:1,height:1,duration:3,region:'entire frame'},result),/Many frames were skipped/)
 })
+test('a pass that skips frames starts over more slowly, within limits',()=>{
+ assert.equal(M.slowerRate(1,300,500,14),.5)
+ assert.equal(M.slowerRate(.5,40,700,14),.25)
+ assert.equal(M.slowerRate(.25,300,500,14),0)
+ assert.equal(M.slowerRate(1,12,810,14),0)
+ assert.equal(M.slowerRate(1,4,40,14),0)
+ assert.equal(M.slowerRate(1,900,900,131),0)
+ assert.equal(M.slowerRate(.5,100,900,45),0)
+})
 test('spec lists segments in milliseconds with limits',()=>{
  const result=M.analyze(clip({moves:[{from:1,to:1.4,size:8}]}))
  const info={title:'Demo | Picker',app:'Bevel',code:'1641945550',width:2160,height:2160,duration:3,region:'central phone region'}

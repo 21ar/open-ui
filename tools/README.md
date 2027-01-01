@@ -14,9 +14,9 @@ The original inventory lacked 25 shot IDs, one app site and four app records com
 
 ## Motion Lens
 
-In the gallery, **Analyze motion** in an entry dialog plays the recording once, muted, and measures the change between the frames the browser presents, using the grid and regions described under Measurements in [the agent manual](../AI.md). It marks the start, peak and settle of each transition, loops a transition on request and copies the result as Markdown. `#entry=<reference_code>` links to an entry and `&lens=1` opens the panel without starting. Nothing is stored or uploaded, and media missing from a sparse checkout loads from GitHub.
+In the gallery, **Analyze motion** in an entry dialog plays the recording muted and measures the change between the frames the browser presents, using the grid and regions described under Measurements in [the agent manual](../AI.md). It marks the start, peak and settle of each transition, loops a transition on request and copies the result as Markdown. `#entry=<reference_code>` links to an entry and `&lens=1` opens the panel without starting. Nothing is stored or uploaded, and media missing from a sparse checkout loads from GitHub.
 
-It needs `requestVideoFrameCallback` and measures pixel change only, not easing curves or spring parameters. Results depend on the browser keeping up, so keep the window visible; the panel warns when many frames were skipped. The detector is in `design/motion-analysis.js`; run its tests with `node --test`.
+If more than 5% of the frames are being skipped, the pass starts again at 0.5× and then 0.25× (while that takes under two minutes); times are always those of the recording. It needs `requestVideoFrameCallback` and measures pixel change only, not easing curves or spring parameters. Results depend on the browser keeping up, so keep the window visible; the panel warns when many frames were skipped. The detector is in `design/motion-analysis.js`; run its tests with `node --test`.
 
 ## Design evidence
 
