@@ -4,7 +4,8 @@ textarea.lens-copy{display:block;width:100%;font:12px ui-monospace,monospace;col
 #detail.has-lens{grid-template-columns:minmax(0,55fr) minmax(0,45fr);grid-template-rows:auto 1fr;align-items:start}
 #detail.has-lens>video{grid-area:1/1;max-height:44vh}
 #detail.has-lens>.lens{grid-area:2/1}
-#detail.has-lens>aside{grid-area:1/2/3/3;max-height:88vh}
+/* the dialog is the only scroller while the lens is open, so two scrollbars never sit side by side */
+#detail.has-lens>aside{grid-area:1/2/3/3;max-height:none;overflow:visible}
 .lens{min-width:0;padding:14px 18px 18px;font-size:13px;line-height:1.45}
 .lens-head,.lens-tools,.lens-legend{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
 .lens-head{justify-content:space-between}
